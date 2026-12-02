@@ -6411,22 +6411,36 @@ function motGenre(m){ return m.type==="regle"?"regle":"mot"; }
 /* La file : les retards d'abord (le plus ancien en tête), les découvertes
    ensuite. Si tout est à jour, on autorise la révision en avance plutôt que
    d'afficher une porte fermée — c'est le propre d'un deck qu'on farme. */
+const SES_MIN=10;   // une session plus courte ne vaut pas le détour
 function motFile(o){
   const t=today(), V=mts().v, f=o.f||"tout", n=o.n|0;
   const dk=motDeck().filter(m=>f==="tout"||motGenre(m)===f);
-  const dues=dk.filter(m=>{ const c=V[m.id]; return c&&c.n>0&&c.due<=t; })
-               .sort((a,b)=>String(V[a.id].due).localeCompare(String(V[b.id].due)));
+  const parDue=(a,b)=>String(V[a.id].due).localeCompare(String(V[b.id].due));
+  const dues=dk.filter(m=>{ const c=V[m.id]; return c&&c.n>0&&c.due<=t; }).sort(parDue);
   const neufs=dk.filter(motEstNeuf);
   let file=dues.concat(neufs);
-  if(!file.length&&o.avance)
-    file=dk.filter(m=>V[m.id]&&V[m.id].n>0)
-           .sort((a,b)=>String(V[a.id].due).localeCompare(String(V[b.id].due)));
-  return n>0?file.slice(0,n):file; }
+  if(n>0) file=file.slice(0,n);
+  /* Le plancher : si les retards et les découvertes ne suffisent pas à faire
+     dix cartes, on complète avec celles qui approchent de leur échéance.
+     Réviser trois mots en avance vaut mieux que fermer l'écran après trois
+     cartes — c'est tout l'intérêt d'un deck qu'on enchaîne. */
+  const bas=Math.min(n>0?Math.min(SES_MIN,n):SES_MIN,dk.length);
+  if(file.length<bas){
+    const dedans={}; file.forEach(m=>dedans[m.id]=1);
+    const avance=dk.filter(m=>!dedans[m.id]&&V[m.id]&&V[m.id].n>0).sort(parDue);
+    file=file.concat(avance.slice(0,bas-file.length));
+  }
+  return file; }
+/* Ce que la file contient vraiment, pour l'annoncer avant de partir. */
+function motFileLot(file){ const t=today(), V=mts().v;
+  const neuf=file.filter(motEstNeuf).length;
+  const due=file.filter(m=>{ const c=V[m.id]; return c&&c.n>0&&c.due<=t; }).length;
+  return {n:file.length, neuf, due, av:file.length-neuf-due}; }
 
 /* L'écran de lancement : ce qui attend, et avec quoi on part. */
 function motSesSheet(){
   const st=motStats(), o=mts().opt;
-  const dispo=motFile({n:0,f:o.f}).length, prev=Math.min(dispo,o.n||dispo);
+  const lot=motFileLot(motFile({n:o.n,f:o.f,avance:true}));
   const seg=(k,v,l)=>`<button class="${o[k]===v?"on":""}" onclick="motSesOpt('${k}',${typeof v==="string"?`'${v}'`:v})">${l}</button>`;
   sheet(`<h3>🎴 Réviser</h3>
     <div class="sesstat">
@@ -6439,18 +6453,19 @@ function motSesSheet(){
     <div class="sesseg">${seg("f","tout","Tout")}${seg("f","mot","Les mots")}${seg("f","regle","Les règles")}</div>
     <span class="seslbl">Combien de cartes</span>
     <div class="sesseg">${seg("n",10,"10")}${seg("n",20,"20")}${seg("n",40,"40")}${seg("n",0,"Tout")}</div>
-    ${dispo?`<button class="sesvoir" style="margin-top:19px" onclick="motSesStart()">Commencer · ${prev} carte${prev>1?"s":""}</button>`
-      :`<div class="sesnote" style="margin-top:19px">Rien n'est dû dans ce paquet, et tout a été vu au moins une fois. Tu peux réviser en avance : les cartes les plus proches de leur échéance repartiront d'aujourd'hui.</div>
-        <button class="sesvoir" onclick="motSesStart(1)">Réviser en avance</button>`}
+    ${lot.n?`<button class="sesvoir" style="margin-top:19px" onclick="motSesStart()">Commencer · ${lot.n} carte${lot.n>1?"s":""}</button>
+      ${lot.av?`<div class="sesnote">${lot.due||lot.neuf?`${lot.due?`${lot.due} en retard`:""}${lot.due&&lot.neuf?", ":""}${lot.neuf?`${lot.neuf} à découvrir`:""}, complété par ${lot.av} en avance`:`${lot.av} carte${lot.av>1?"s":""} révisée${lot.av>1?"s":""} en avance`} — leur échéance repartira d'aujourd'hui.</div>`:""}`
+      :`<div class="sesnote" style="margin-top:19px">Ce paquet est vide.</div>`}
     <div class="motrow"><button onclick="motListe()">📚 Toutes les cartes</button>
       <button onclick="closeOv();render()">Fermer</button></div>`); }
 
 function motSesOpt(k,v){ mts().opt[k]=v; save0(); motSesSheet(); }
 
-function motSesStart(avance){
+function motSesStart(){
   const o=mts().opt, file=motFile({n:o.n,f:o.f,avance:true});
   if(!file.length){ motSesSheet(); return; }
-  window.__SES={file:file.map(m=>m.id),i:0,g:[0,0,0],rej:[],av:!!avance,t0:Date.now()};
+  const lot=motFileLot(file);
+  window.__SES={file:file.map(m=>m.id),i:0,g:[0,0,0],rej:[],av:!lot.due&&!lot.neuf,t0:Date.now()};
   motSesCarte(); }
 
 /* Recto : le mot seul, et le temps de chercher. Verso : tout le reste et
