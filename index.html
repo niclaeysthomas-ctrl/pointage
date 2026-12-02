@@ -306,6 +306,15 @@
   /* ---- LA SESSION : le deck se farme, recto puis verso ---- */
   .motrow button.sesgo{border-color:transparent;background:var(--accent);color:var(--on-accent,#fff);font-weight:850}
   .motrow button.sesgo small{font-weight:800;opacity:.8}
+  .sesdecks{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-top:8px}
+  .sesdk{border:1.5px solid var(--line2);border-radius:14px;background:var(--card2);color:var(--ink);
+    padding:12px 13px;text-align:left;cursor:pointer;font-family:inherit}
+  .sesdk:active{transform:scale(.99)}
+  .sesdk.att{border-color:color-mix(in srgb,var(--accent) 50%,transparent)}
+  .sesdk i{display:block;font-size:10.5px;font-weight:850;letter-spacing:.06em;text-transform:uppercase;
+    color:var(--muted);font-style:normal;margin-bottom:5px}
+  .sesdk b{display:block;font-size:14.5px;font-weight:800;line-height:1.15}
+  .sesdk small{display:block;font-size:11px;font-weight:650;color:var(--muted);margin-top:3px}
   .sesh{margin-bottom:15px}
   .sesh b{font-size:11px;font-weight:850;letter-spacing:.08em;text-transform:uppercase;color:var(--muted)}
   .sesh span{float:right;font-family:var(--mono);font-size:12px;font-weight:800;color:var(--muted);
@@ -6293,7 +6302,11 @@ function motDeck(){
 function mts(){ if(!S.mots) S.mots={v:{},jour:{}}; if(!S.mots.v) S.mots.v={}; if(!S.mots.jour) S.mots.jour={};
   /* Les réglages de la session vivent avec le reste : on ne veut pas
      redire « 20 cartes, tout le deck » à chaque ouverture. */
-  if(!S.mots.opt||typeof S.mots.opt!=="object") S.mots.opt={n:20,f:"tout"};
+  if(!S.mots.opt||typeof S.mots.opt!=="object") S.mots.opt={};
+  if(!S.mots.opt.n&&S.mots.opt.n!==0) S.mots.opt.n=20;
+  /* « f » était le filtre de l'ancien deck unique ; « k » est le deck ouvert. */
+  if(!S.mots.opt.k) S.mots.opt.k="mot";
+  if(S.mots.opt.f) delete S.mots.opt.f;
   return S.mots; }
 function motCarte(id){ const M=mts().v; if(!M[id]) M[id]={n:0,iv:0,ef:2.5,due:today(),vu:0}; return M[id]; }
 function motDues(){ const t=today();
@@ -6320,35 +6333,41 @@ function motNote(id,g){ const c=motCarte(id), t=today();
   if(SE){ SE.g[g]=(SE.g[g]||0)+1;
     if(g===0&&SE.rej.indexOf(id)<0&&SE.file.length<90){ SE.rej.push(id); SE.file.push(id); }
     SE.i++; return motSesCarte(); }
-  const reste=motDues().filter(m=>m.id!==id);
+  /* Hors session, l'enchaînement reste cantonné au deck de la carte notée :
+     passer d'un mot à une règle de grammaire n'aurait plus de sens depuis
+     que les deux decks sont comptés séparément. */
+  const k=motGenre(motDeck().filter(m=>m.id===id)[0]||{});
+  const reste=motDues().filter(m=>m.id!==id&&motGenre(m)===k);
   if(reste.length) motFiche(reste[0].id,true); else { closeOv(); render(); } }
-function motStats(){ const V=mts().v, ids=Object.keys(V);
-  const su=ids.filter(i=>V[i].n>=3).length;
-  const neufs=motDeck().filter(m=>!V[m.id]||!V[m.id].n).length;
-  return {vus:ids.length, su, total:motDeck().length, dus:motDues().length, neufs,
-          auj:motFaitsAuj()}; }
+function motStats(){ const V=mts().v, dk=motDeck();
+  const vus=dk.filter(m=>V[m.id]&&V[m.id].n>0).length;
+  const su=dk.filter(m=>V[m.id]&&V[m.id].n>=3).length;
+  const neufs=dk.filter(m=>!V[m.id]||!V[m.id].n).length;
+  return {vus, su, total:dk.length, dus:motDues().length, neufs, auj:motFaitsAuj()}; }
 /* Combien de cartes notées aujourd'hui — la seule mesure qui compte quand on
    farme : le deck ne se mesure pas en mots connus mais en passages faits. */
 function motFaitsAuj(){ const t=today(), V=mts().v;
   return Object.keys(V).filter(i=>V[i].vu&&new Date(V[i].vu).toISOString().slice(0,10)===t).length; }
 function motHtml(){ const m=motDuJour(); if(!m) return "";
-  const st=motStats(), c=mts().v[m.id], neuf=!c||!c.n;
-  /* Une fois noté aujourd'hui, le mot reste affiché — on peut le relire —
-     mais il ne se présente plus comme une carte qui attend une réponse. */
+  const c=mts().v[m.id], neuf=!c||!c.n;
+  /* Une fois notée aujourd'hui, la carte reste affichée — on peut la relire —
+     mais elle ne se présente plus comme une carte qui attend une réponse. */
   const fait=c&&c.vu&&new Date(c.vu).toISOString().slice(0,10)===today();
   const titre=fait?"Vu aujourd'hui ✓":(neuf?(m.type==="regle"?"La règle du jour":"Le mot du jour"):"À revoir");
-  /* Le bouton de session porte le nombre de cartes qui attendent vraiment :
-     les retards plus les découvertes. À zéro, il reste là — on peut toujours
-     réviser en avance, c'est à ça que sert un deck. */
-  const att=st.dus+st.neufs;
+  const auj=motFaitsAuj();
+  /* Un bloc par deck, avec ce qui y attend. C'est l'entrée des sessions :
+     la carte du jour reste le rituel, les decks sont là pour en enchaîner. */
+  const bloc=d=>{ const st=motStatsK(d.k);
+    return `<button class="sesdk${st.att?" att":""}" onclick="motSesSheet('${d.k}')">
+      <i>${d.emo} ${d.nom}</i>
+      <b>${st.att?`${st.att} à faire`:"à jour"}</b>
+      <small>${st.su}/${st.total} acquises${st.dus?` · ${st.dus} en retard`:""}</small></button>`; };
   return `<button class="kmot" onclick="motFiche('${m.id}')">
-    <i>${titre}${st.dus?` · ${st.dus} en attente`:""}</i>
+    <i>${titre}</i>
     <b>${esc(m.mot)}</b>
-    <small>${esc(m.nat||"")}${m.reg?" · "+esc(m.reg):""} — ${st.vus}/${st.total} vus · ${st.su} acquis${st.auj?` · ${st.auj} notée${st.auj>1?"s":""} aujourd'hui`:""}</small>
+    <small>${esc(m.nat||"")}${m.reg?" · "+esc(m.reg):""}${auj?` — ${auj} carte${auj>1?"s":""} notée${auj>1?"s":""} aujourd'hui`:""}</small>
     ${neuf&&!fait?`<span class="kmot-du">découvrir</span>`:""}</button>
-    <div class="motrow" style="margin-top:8px">
-      <button class="sesgo" onclick="motSesSheet()">🎴 Réviser${att?` <small>${att}</small>`:""}</button>
-      <button onclick="motListe()">📚 Toutes les cartes</button></div>`; }
+    <div class="sesdecks">${DECKS.map(bloc).join("")}</div>`; }
 function motFiche(id,enchaine){ const m=motDeck().find(x=>x.id===id); if(!m) return;
   motCarte(id); save0();
   const st=motStats();
@@ -6364,66 +6383,84 @@ function motFiche(id,enchaine){ const m=motDeck().find(x=>x.id===id); if(!m) ret
       <button onclick="motNote('${m.id}',1)">Hésité<small>bientôt</small></button>
       <button class="g2" onclick="motNote('${m.id}',2)">Je le tiens<small>plus tard</small></button>
     </div>
-    <div class="motrow"><button onclick="motSesSheet()">🎴 Réviser le deck</button>
-      <button onclick="motListe()">📚 Toutes les cartes</button></div>
+    <div class="motrow"><button onclick="motSesSheet('${motGenre(m)}')">🎴 Réviser ${motDeckDef(motGenre(m)).art}${motDeckDef(motGenre(m)).nom.toLowerCase()}</button>
+      <button onclick="motListe('','${motGenre(m)}')">📚 Les ${motDeckDef(motGenre(m)).uns}</button></div>
     <button class="btn ghost" style="margin-top:8px" onclick="closeOv();render()">Fermer</button>
   </div>`); }
 
-/* La liste : pour retrouver une regle quand on en a besoin, sans attendre
-   qu'elle revienne d'elle-meme. Les cartes du jour restent le chemin normal. */
-function motListe(q){ const dk=motDeck(), V=mts().v, t=today();
+/* ═══════════════════════════════════════════════════════════════════
+   🗂 DEUX DECKS — le vocabulaire et la grammaire.
+   Demandé le 02/12/2026 : « deux decks anki différents ». Un mot et une
+   règle ne se révisent pas de la même façon et n'ont rien à faire dans
+   le même compteur. Chacun sa file, ses échéances, sa progression.
+   Les cartes elles-mêmes ne bougent pas : c'est toujours le même
+   S.mots.v, donc rien n'est perdu de ce qui était déjà acquis, et LE
+   COFFRE n'a pas une ligne de plus à sauvegarder.
+   ═══════════════════════════════════════════════════════════════════ */
+const DECKS=[{k:"mot",  nom:"Vocabulaire",emo:"✒️",uns:"mots",  e:"", a:"au ",   art:"le "},
+             {k:"regle",nom:"Grammaire",  emo:"✍️",uns:"règles",e:"e",a:"à la ",art:"la "}];
+function motDeckDef(k){ return DECKS.filter(d=>d.k===k)[0]||DECKS[0]; }
+function motAutre(k){ return k==="mot"?"regle":"mot"; }
+function motGenre(m){ return m.type==="regle"?"regle":"mot"; }
+function motEstNeuf(m){ const c=mts().v[m.id]; return !c||!c.n; }
+function motCartes(k){ return motDeck().filter(m=>motGenre(m)===k); }
+/* Les compteurs d'un deck. « att » est ce qui attend vraiment : les
+   retards plus les découvertes — le seul nombre qu'on met sur un bouton. */
+function motStatsK(k){ const V=mts().v, t=today(), dk=motCartes(k);
+  const vus=dk.filter(m=>V[m.id]&&V[m.id].n>0).length;
+  const su=dk.filter(m=>V[m.id]&&V[m.id].n>=3).length;
+  const dus=dk.filter(m=>{ const c=V[m.id]; return c&&c.n>0&&c.due<=t; }).length;
+  const neufs=dk.filter(motEstNeuf).length;
+  const auj=dk.filter(m=>{ const c=V[m.id];
+    return c&&c.vu&&new Date(c.vu).toISOString().slice(0,10)===t; }).length;
+  return {k,total:dk.length,vus,su,dus,neufs,auj,att:dus+neufs}; }
+
+/* La liste d'un deck : pour retrouver une règle quand on en a besoin,
+   sans attendre qu'elle revienne d'elle-même. */
+function motListe(q,k){ k=k||mts().opt.k||"mot";
+  const D=motDeckDef(k), V=mts().v, t=today(), st=motStatsK(k);
   const f=(q||"").trim().toLowerCase();
-  const vus=dk.filter(m=>{ if(!f) return true;
-    return (m.mot+" "+(m.def||"")+" "+(m.nat||"")).toLowerCase().includes(f); });
+  const vus=motCartes(k).filter(m=>!f||(m.mot+" "+(m.def||"")+" "+(m.nat||"")).toLowerCase().includes(f));
   const etat=m=>{ const c=V[m.id]; if(!c||!c.n) return {e:"○",t:"jamais vue"};
     if(c.due<=t) return {e:"◐",t:"à revoir"};
     return {e:"✓",t:"revoir le "+new Date(c.due+"T12:00:00").toLocaleDateString("fr-FR",{day:"numeric",month:"short"})}; };
-  const st=motStats();
-  sheet(`<h3>📚 Les cartes <small style="font-weight:650;color:var(--muted)">· ${st.vus}/${st.total}</small></h3>
-    <input class="motq" id="motQ" placeholder="Chercher un mot, une règle…" value="${esc(q||"")}">
+  const seg=d=>`<button class="${d.k===k?"on":""}" onclick="motListe('','${d.k}')">${d.emo} ${d.nom}</button>`;
+  sheet(`<h3>📚 ${D.nom} <small style="font-weight:650;color:var(--muted)">· ${st.vus}/${st.total} vues · ${st.su} acquises</small></h3>
+    <div class="sesseg">${DECKS.map(seg).join("")}</div>
+    <input class="motq" id="motQ" style="margin-top:9px" placeholder="Chercher dans les ${D.uns}…" value="${esc(q||"")}">
     <div class="krows" style="margin-top:12px">${vus.map(m=>{ const e=etat(m);
       return `<div class="krow" data-m="${m.id}" style="cursor:pointer"><span class="ke">${e.e}</span>
-        <div class="kn">${esc(m.mot)}<small style="display:block;color:var(--muted);font-weight:500">${m.type==="regle"?"règle · ":""}${esc(m.nat||"")} · ${e.t}</small></div><b>›</b></div>`; }).join("")
+        <div class="kn">${esc(m.mot)}<small style="display:block;color:var(--muted);font-weight:500">${esc(m.nat||"")} · ${e.t}</small></div><b>›</b></div>`; }).join("")
       ||`<div class="ksub">Rien ne correspond.</div>`}</div>
-    <div class="motrow" style="margin-top:14px"><button class="sesgo" onclick="motSesSheet()">🎴 Réviser</button>
+    <div class="motrow" style="margin-top:14px"><button class="sesgo" onclick="motSesSheet('${k}')">🎴 Réviser</button>
       <button onclick="closeOv();render()">Fermer</button></div>`);
   const i=document.getElementById("motQ");
-  if(i){ i.addEventListener("input",()=>{ const v=i.value; motListe(v);
+  if(i){ i.addEventListener("input",()=>{ const v=i.value; motListe(v,k);
     const n=document.getElementById("motQ"); if(n){ n.focus(); n.setSelectionRange(v.length,v.length); } }); }
   document.querySelectorAll("[data-m]").forEach(el=>el.addEventListener("click",()=>motFiche(el.dataset.m)));
 }
 
-
 /* ═══════════════════════════════════════════════════════════════════
-   🎴 LA SESSION — le deck se farme, il ne se feuillette pas.
-   Demandé le 02/12/2026 : « un format deck anki avec les cartes où je
-   mets su / non / à revoir, et ça revient pas juste le mot du jour ».
-   La carte du jour reste sur l'onglet Aujourd'hui ; la session, elle,
-   enchaîne autant de cartes qu'on veut, recto puis verso, avec une file
-   et un récapitulatif.
-   La file est volatile (window.__SES) : chaque note est écrite dans
-   S.mots au moment où elle est donnée, donc une session interrompue
-   — ou un téléphone qui se verrouille — ne perd rien d'acquis.
+   🎴 LA SESSION — un deck se farme, il ne se feuillette pas.
+   Recto (la carte seule, le temps de chercher) puis verso sur « Voir la
+   réponse » ; les trois notes ; une carte ratée revient à la fin du
+   paquet, une fois, pas en boucle.
+   La file vit dans window.__SES, donc hors de l'état sauvegardé : chaque
+   note est écrite dans S.mots au moment où elle est donnée, un téléphone
+   qui se verrouille en pleine session ne perd rien d'acquis.
    ═══════════════════════════════════════════════════════════════════ */
-function motEstNeuf(m){ const c=mts().v[m.id]; return !c||!c.n; }
-function motGenre(m){ return m.type==="regle"?"regle":"mot"; }
+const SES_MIN=10;   // une session plus courte ne vaut pas l'écran qu'on allume
 
-/* La file : les retards d'abord (le plus ancien en tête), les découvertes
-   ensuite. Si tout est à jour, on autorise la révision en avance plutôt que
-   d'afficher une porte fermée — c'est le propre d'un deck qu'on farme. */
-const SES_MIN=10;   // une session plus courte ne vaut pas le détour
+/* La file d'un deck : les retards d'abord — le plus ancien en tête — les
+   découvertes ensuite. Si les deux ne font pas dix cartes, on complète
+   avec celles qui approchent de leur échéance : réviser trois mots en
+   avance vaut mieux que fermer l'écran après trois cartes. */
 function motFile(o){
-  const t=today(), V=mts().v, f=o.f||"tout", n=o.n|0;
-  const dk=motDeck().filter(m=>f==="tout"||motGenre(m)===f);
+  const t=today(), V=mts().v, n=o.n|0, dk=motCartes(o.k);
   const parDue=(a,b)=>String(V[a.id].due).localeCompare(String(V[b.id].due));
   const dues=dk.filter(m=>{ const c=V[m.id]; return c&&c.n>0&&c.due<=t; }).sort(parDue);
-  const neufs=dk.filter(motEstNeuf);
-  let file=dues.concat(neufs);
+  let file=dues.concat(dk.filter(motEstNeuf));
   if(n>0) file=file.slice(0,n);
-  /* Le plancher : si les retards et les découvertes ne suffisent pas à faire
-     dix cartes, on complète avec celles qui approchent de leur échéance.
-     Réviser trois mots en avance vaut mieux que fermer l'écran après trois
-     cartes — c'est tout l'intérêt d'un deck qu'on enchaîne. */
   const bas=Math.min(n>0?Math.min(SES_MIN,n):SES_MIN,dk.length);
   if(file.length<bas){
     const dedans={}; file.forEach(m=>dedans[m.id]=1);
@@ -6437,52 +6474,48 @@ function motFileLot(file){ const t=today(), V=mts().v;
   const due=file.filter(m=>{ const c=V[m.id]; return c&&c.n>0&&c.due<=t; }).length;
   return {n:file.length, neuf, due, av:file.length-neuf-due}; }
 
-/* L'écran de lancement : ce qui attend, et avec quoi on part. */
-function motSesSheet(){
-  const st=motStats(), o=mts().opt;
-  const lot=motFileLot(motFile({n:o.n,f:o.f,avance:true}));
-  const seg=(k,v,l)=>`<button class="${o[k]===v?"on":""}" onclick="motSesOpt('${k}',${typeof v==="string"?`'${v}'`:v})">${l}</button>`;
-  sheet(`<h3>🎴 Réviser</h3>
+function motSesSheet(k){ k=k||mts().opt.k||"mot";
+  mts().opt.k=k; save0();
+  const D=motDeckDef(k), o=mts().opt, st=motStatsK(k);
+  const A=motDeckDef(motAutre(k)), sa=motStatsK(motAutre(k));
+  const lot=motFileLot(motFile({k,n:o.n,avance:true}));
+  const seg=v=>`<button class="${o.n===v?"on":""}" onclick="motSesOpt(${v})">${v||"Tout"}</button>`;
+  sheet(`<h3>${D.emo} ${D.nom}</h3>
     <div class="sesstat">
       <div><b>${st.dus}</b><small>à revoir</small></div>
       <div><b>${st.neufs}</b><small>jamais vues</small></div>
       <div><b>${st.su}</b><small>acquises</small></div>
     </div>
-    <div class="sesnote">${st.auj?`${st.auj} carte${st.auj>1?"s":""} notée${st.auj>1?"s":""} aujourd'hui. `:""}${st.vus}/${st.total} cartes du deck ont été vues au moins une fois.</div>
-    <span class="seslbl">Le paquet</span>
-    <div class="sesseg">${seg("f","tout","Tout")}${seg("f","mot","Les mots")}${seg("f","regle","Les règles")}</div>
+    <div class="sesnote">${st.auj?`${st.auj} carte${st.auj>1?"s":""} notée${st.auj>1?"s":""} aujourd'hui dans ce deck. `:""}${st.vus}/${st.total} ${D.uns} ont été vu${D.e}s au moins une fois.</div>
     <span class="seslbl">Combien de cartes</span>
-    <div class="sesseg">${seg("n",10,"10")}${seg("n",20,"20")}${seg("n",40,"40")}${seg("n",0,"Tout")}</div>
-    ${lot.n?`<button class="sesvoir" style="margin-top:19px" onclick="motSesStart()">Commencer · ${lot.n} carte${lot.n>1?"s":""}</button>
+    <div class="sesseg">${seg(10)}${seg(20)}${seg(40)}${seg(0)}</div>
+    ${lot.n?`<button class="sesvoir" style="margin-top:19px" onclick="motSesStart('${k}')">Commencer · ${lot.n} carte${lot.n>1?"s":""}</button>
       ${lot.av?`<div class="sesnote">${lot.due||lot.neuf?`${lot.due?`${lot.due} en retard`:""}${lot.due&&lot.neuf?", ":""}${lot.neuf?`${lot.neuf} à découvrir`:""}, complété par ${lot.av} en avance`:`${lot.av} carte${lot.av>1?"s":""} révisée${lot.av>1?"s":""} en avance`} — leur échéance repartira d'aujourd'hui.</div>`:""}`
-      :`<div class="sesnote" style="margin-top:19px">Ce paquet est vide.</div>`}
-    <div class="motrow"><button onclick="motListe()">📚 Toutes les cartes</button>
-      <button onclick="closeOv();render()">Fermer</button></div>`); }
+      :`<div class="sesnote" style="margin-top:19px">Ce deck est vide.</div>`}
+    <div class="motrow"><button onclick="motListe('','${k}')">📚 Les ${D.uns}</button>
+      <button onclick="closeOv();render()">Fermer</button></div>
+    <button class="btn ghost" style="margin-top:8px" onclick="motSesSheet('${A.k}')">${A.emo} Passer ${A.a}${A.nom.toLowerCase()}${sa.att?` · ${sa.att} à faire`:" · à jour"} ›</button>`); }
 
-function motSesOpt(k,v){ mts().opt[k]=v; save0(); motSesSheet(); }
+function motSesOpt(v){ mts().opt.n=v; save0(); motSesSheet(mts().opt.k); }
 
-function motSesStart(){
-  const o=mts().opt, file=motFile({n:o.n,f:o.f,avance:true});
-  if(!file.length){ motSesSheet(); return; }
+function motSesStart(k){ k=k||mts().opt.k||"mot";
+  const o=mts().opt, file=motFile({k,n:o.n,avance:true});
+  if(!file.length){ motSesSheet(k); return; }
   const lot=motFileLot(file);
-  window.__SES={file:file.map(m=>m.id),i:0,g:[0,0,0],rej:[],av:!lot.due&&!lot.neuf,t0:Date.now()};
+  window.__SES={k,file:file.map(m=>m.id),i:0,g:[0,0,0],rej:[],av:!lot.due&&!lot.neuf,t0:Date.now()};
   motSesCarte(); }
 
-/* Recto : le mot seul, et le temps de chercher. Verso : tout le reste et
-   les trois notes. On ne juge pas une carte qu'on vient de lire — c'est
-   toute la différence entre réviser et relire. */
 function motSesCarte(verso){
   const SE=window.__SES; if(!SE) return;
   if(SE.i>=SE.file.length) return motSesFin();
-  const m=motDeck().find(x=>x.id===SE.file[SE.i]);
+  const m=motDeck().filter(x=>x.id===SE.file[SE.i])[0];
   if(!m){ SE.i++; return motSesCarte(); }
   motCarte(m.id); save0();
-  const tot=SE.file.length, pos=SE.i+1, reg=m.type==="regle";
-  const tete=`<div class="sesh"><b>${SE.av?"Révision en avance":"Session"}${reg?" · règle":""}</b>
+  const D=motDeckDef(SE.k), tot=SE.file.length, pos=SE.i+1, reg=SE.k==="regle";
+  const tete=`<div class="sesh"><b>${D.emo} ${D.nom}${SE.av?" · en avance":""}</b>
       <span>${pos} / ${tot}</span>
       <div class="sesbar"><em style="width:${Math.round((SE.i/tot)*100)}%"></em></div></div>`;
-  if(!verso){
-    sheet(`<div class="motfiche">${tete}
+  if(!verso) return sheet(`<div class="motfiche">${tete}
       <h4>${esc(m.mot)}</h4>
       <div class="mnat">${esc(m.nat||"")}${m.reg?" · "+esc(m.reg):""}</div>
       <div class="sesq">${reg?"Quelle est la règle, et le truc pour ne plus s'y tromper ?"
@@ -6491,7 +6524,6 @@ function motSesCarte(verso){
       <div class="motrow"><button onclick="motSesSauter()">Passer</button>
         <button onclick="motSesStop()">Arrêter</button></div>
     </div>`);
-    return; }
   sheet(`<div class="motfiche">${tete}
     <h4>${esc(m.mot)}</h4>
     <div class="mnat">${esc(m.nat||"")}${m.reg?" · "+esc(m.reg):""}</div>
@@ -6504,7 +6536,7 @@ function motSesCarte(verso){
       <button class="g2" onclick="motNote('${m.id}',2)">Je le tiens<small>plus tard</small></button>
     </div>
     <div class="motrow"><button onclick="motSesStop()">Arrêter la session</button>
-      <button onclick="motListe()">📚 Toutes les cartes</button></div>
+      <button onclick="motListe('','${SE.k}')">📚 Les ${D.uns}</button></div>
   </div>`); }
 
 /* Passer ne note rien : la carte garde son échéance et reviendra. */
@@ -6516,20 +6548,23 @@ function motSesStop(){ const SE=window.__SES;
 function motSesFin(){
   const SE=window.__SES; window.__SES=null;
   if(!SE){ closeOv(); render(); return; }
+  const D=motDeckDef(SE.k), A=motDeckDef(motAutre(SE.k));
   const n=SE.g[0]+SE.g[1]+SE.g[2], min=Math.max(1,Math.round((Date.now()-SE.t0)/60000));
-  const st=motStats();
+  const st=motStatsK(SE.k), sa=motStatsK(A.k);
   sheet(`<h3>✓ ${n} carte${n>1?"s":""} en ${min} min</h3>
+    <div class="sesnote" style="margin-top:-6px">${D.emo} ${D.nom}</div>
     <div class="sesstat">
       <div><b>${SE.g[2]}</b><small>tenues</small></div>
       <div><b>${SE.g[1]}</b><small>hésitées</small></div>
       <div><b>${SE.g[0]}</b><small>à revoir</small></div>
     </div>
-    <div class="sesnote">${st.dus?`${st.dus} carte${st.dus>1?"s":""} encore en retard${st.neufs?`, ${st.neufs} jamais vue${st.neufs>1?"s":""}`:""}.`
+    <div class="sesnote">${st.dus?`${st.dus} carte${st.dus>1?"s":""} encore en retard${st.neufs?`, ${st.neufs} jamais vue${st.neufs>1?"s":""}`:""} dans ce deck.`
       :st.neufs?`Rien en retard. ${st.neufs} carte${st.neufs>1?"s":""} du deck n'${st.neufs>1?"ont":"a"} encore jamais été vue${st.neufs>1?"s":""}.`
-      :"Le deck est à jour : plus rien à revoir aujourd'hui."}
-      ${st.auj} notée${st.auj>1?"s":""} depuis ce matin, ${st.su}/${st.total} acquises.</div>
-    <button class="sesvoir" style="margin-top:18px" onclick="motSesSheet()">Enchaîner</button>
-    <div class="motrow"><button onclick="motListe()">📚 Toutes les cartes</button>
+      :"Ce deck est à jour : plus rien à revoir aujourd'hui."}
+      ${st.auj} notée${st.auj>1?"s":""} ici depuis ce matin, ${st.su}/${st.total} acquises.</div>
+    <button class="sesvoir" style="margin-top:18px" onclick="motSesSheet('${SE.k}')">Enchaîner</button>
+    ${sa.att?`<button class="btn ghost" style="margin-top:8px" onclick="motSesSheet('${A.k}')">${A.emo} Passer ${A.a}${A.nom.toLowerCase()} · ${sa.att} à faire ›</button>`:""}
+    <div class="motrow"><button onclick="motListe('','${SE.k}')">📚 Les ${D.uns}</button>
       <button onclick="closeOv();render()">Fermer</button></div>`);
   render(); }
 
