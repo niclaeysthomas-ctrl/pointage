@@ -1112,6 +1112,272 @@ corps: `
 `,
 question: "Un gérant te présente une continuation à la NAV, avec une opinion d'équité favorable, un délai d'élection de douze jours ouvrés et un carry cristallisé encaissé. Trois de ces quatre éléments s'écartent de la doctrine ILPA d'octobre 2026. Identifie-les, et dis lequel des trois tu soulèverais en premier en comité.",
 plus: "ILPA, <em>Continuation Vehicles: Advancing Alignment Through Best Practices</em> (20 octobre 2026) — le texte de référence, à lire en entier · ILPA, <em>Continuation Funds: Considerations for Limited Partners and General Partners</em> (mai 2023), pour mesurer ce qui a bougé · SEC Private Fund Adviser Rules (août 2023), annulées par le cinquième circuit le 5 juin 2024 · ILPA, guidance sur les facilités adossées à la NAV (2024), l'autre fabrique de DPI"
+},
+{
+id: "tk-mackie",
+titre: "Y a-t-il des faits moraux",
+sous: "Mackie contre Parfit : la question qui se cache derrière tous tes débats, et que personne ne pose",
+note: "Suite des sujets philosophiques : la métaéthique, là où tes discussions finissent toujours par buter.",
+src: "Ta demande du 4 décembre 2026",
+min: 14,
+corps: `
+<p>C'est la lecture à faire avant les autres, parce qu'elle décide de ce que signifient toutes les autres. Quand tu discutes de l'avortement, de l'élevage ou de l'exigence d'une théorie morale, tu supposes qu'il y a quelque chose à avoir raison <em>sur</em>. Cette supposition est précisément ce qui est en jeu ici — et c'est la vraie question que tu posais, maladroitement, avec ton « effet ontologique ».</p>
+
+<h4>La thèse de Mackie</h4>
+<p>John Mackie ouvre <em>Ethics: Inventing Right and Wrong</em> (1977) par une phrase qu'il sait provocante : il n'y a pas de valeurs objectives. Sa position s'appelle la <strong>théorie de l'erreur</strong>, et il faut en voir la structure, qui est plus subtile qu'un relativisme de salon.</p>
+<p>Mackie accorde deux choses à l'adversaire. D'abord que le discours moral <em>prétend</em> à l'objectivité : quand on dit que la torture est mauvaise, on ne rapporte pas un goût, on affirme un fait. Ensuite que cette prétention est intelligible. Son désaccord porte sur un troisième point : cette prétention est <strong>fausse</strong>. Les énoncés moraux ont un contenu, et ce contenu n'est satisfait par rien. Non pas « cela dépend », mais : tous faux.</p>
+<p>Deux arguments le soutiennent.</p>
+<p><strong>L'argument de la relativité.</strong> La variation des codes moraux à travers les sociétés s'explique mieux par la diversité des modes de vie que par un accès inégal à des vérités objectives. Mackie est honnête sur la portée : l'argument n'est pas décisif, puisqu'il existe aussi des désaccords scientifiques. C'est un argument par la meilleure explication, pas une démonstration.</p>
+<p><strong>L'argument de l'étrangeté</strong>, qui est le vrai. Il a deux volets. Métaphysiquement, des valeurs objectives seraient des entités d'un type très singulier, différentes de tout le reste de l'univers, puisqu'elles devraient être à la fois des <em>faits</em> et <em>intrinsèquement prescriptives</em> — un état de choses qui contiendrait en lui-même l'exigence d'être poursuivi. Rien d'autre ne fonctionne ainsi. Épistémologiquement, il faudrait pour les connaître une faculté spéciale, distincte de la perception et du raisonnement, dont personne n'a jamais rendu compte.</p>
+<p>Mackie ajoute une explication positive, et c'est ce qui rend sa position redoutable : nous <strong>objectivons</strong>. Nos réactions d'approbation et de dégoût, qui sont des faits psychologiques réels, sont projetées sur le monde et nous reviennent comme des propriétés des choses. La morale est une institution utile et une description fausse.</p>
+
+<h4>La réponse de Parfit</h4>
+<p>Derek Parfit consacre <em>On What Matters</em> (2011) à la position inverse, et sa manœuvre centrale est de refuser le terrain sur lequel Mackie l'attend.</p>
+<p>Il existe des vérités normatives irréductibles, dit Parfit, mais elles n'ont <strong>aucune implication ontologique</strong>. Elles ne portent pas sur des entités causalement efficaces logées quelque part dans l'univers. Il appelle sa position un cognitivisme non métaphysique, et il l'éclaire par analogie : les vérités mathématiques et logiques sont objectives, contraignantes, et personne n'exige qu'on localise le nombre sept. L'argument de l'étrangeté suppose que des vérités objectives devraient être des <em>choses</em> ; elles ne le doivent pas.</p>
+<p>Parfit soutient par ailleurs sa fameuse <strong>thèse de convergence</strong> : le conséquentialisme des règles, le contractualisme kantien et celui de Scanlon, correctement formulés, escaladent la même montagne par des faces différentes. L'enjeu est stratégique — si les grandes théories convergent, l'argument du désaccord perd sa force.</p>
+<p>Il était par ailleurs très clair sur ce qui était en jeu pour lui : si Mackie a raison, alors rien n'importe. Parfit considérait cette conséquence comme un désastre, et le disait.</p>
+<p><strong>L'objection à Parfit</strong>, et elle est sérieuse : il veut le beurre et l'argent du beurre. Des vérités suffisamment robustes pour obliger et suffisamment légères pour ne rien coûter en métaphysique — ses critiques lui reprochent de nommer un problème plutôt que de le résoudre. Dire qu'une vérité est objective sans rien dire de ce qui la rend vraie n'est pas une position, c'est un vœu.</p>
+
+<h4>Les deux meilleurs arguments du débat</h4>
+<p>Retiens ceux-là, ils sont au-dessus du reste et peu de gens les connaissent.</p>
+<p><strong>Pour le réalisme : le compagnon d'infortune.</strong> Si l'argument de l'étrangeté élimine les faits moraux, il élimine aussi les faits <em>épistémiques</em> — le fait qu'une observation soit une raison de croire quelque chose. Une raison de croire est, elle aussi, un état de choses intrinsèquement normatif, et aussi étrange que n'importe quelle valeur. Terence Cuneo en a fait un argument complet dans <em>The Normative Web</em> (2007) : l'antiréaliste moral doit soit avaler le nihilisme épistémique, et alors il n'a plus de raison de croire sa propre thèse, soit expliquer l'asymétrie, et personne n'y est parvenu de façon convaincante. C'est l'objection la plus difficile à contourner.</p>
+<p><strong>Contre le réalisme : le dilemme darwinien.</strong> Sharon Street, dans un article de 2006, construit la meilleure attaque contemporaine. Nos tendances évaluatives ont une explication évolutionnaire : nous jugeons mauvais ce qui a nui à la survie de nos ancêtres. Soit cette sélection a par chance épousé des vérités morales indépendantes — coïncidence énorme, que rien n'explique ; soit elle ne les a pas suivies, et nos jugements n'ont aucune autorité. Le réaliste doit soutenir la coïncidence. L'antiréaliste, lui, n'a aucun problème : il n'attendait rien d'autre.</p>
+
+<h4>La carte, pour t'orienter</h4>
+<p>Quatre familles, qu'il faut savoir distinguer sous peine de parler dans le vide.</p>
+<p><strong>Le réalisme non naturaliste</strong> — Parfit, Scanlon : il y a des vérités morales, irréductibles aux faits naturels.</p>
+<p><strong>Le réalisme naturaliste</strong> — Railton, Brink : les propriétés morales sont des propriétés naturelles, identifiables comme l'eau est H₂O. Problème connu sous le nom de la Terre jumelle morale : deux communautés pourraient utiliser « bon » pour désigner des propriétés naturelles différentes, et sembleraient alors ne pas se contredire, ce qui est manifestement faux.</p>
+<p><strong>L'expressivisme</strong> — Ayer dans sa version brutale, puis le quasi-réalisme de Blackburn et l'expressivisme normatif de Gibbard : les énoncés moraux n'affirment rien, ils expriment des attitudes — et il s'agit ensuite d'expliquer pourquoi ils se comportent grammaticalement comme des affirmations.</p>
+<p><strong>Le constructivisme</strong> — Korsgaard : la normativité ne vient ni du monde ni de nos goûts, mais de la structure réflexive de l'action. Un agent qui délibère s'impose à lui-même des contraintes dont il ne peut pas se passer sans cesser d'agir.</p>
+
+<h4>Ce que cela change pour tes discussions</h4>
+<p>Trois conséquences pratiques, et c'est pour elles que tu lis ce texte.</p>
+<p><strong>Un.</strong> Beaucoup de débats moraux sont en réalité des désaccords métaéthiques déguisés. Quand ton interlocuteur dit « mais ce n'est que ton opinion », il ne conteste pas ton argument, il conteste qu'il puisse y avoir un argument. Repère-le et nomme-le : tant que la question n'est pas posée, l'échange tournera.</p>
+<p><strong>Deux.</strong> L'antiréalisme est plus difficile à vivre qu'à soutenir. Mackie lui-même écrit la seconde moitié de son livre comme un traité de morale pratique, parce qu'une institution utile reste à construire même si elle ne décrit rien. Celui qui t'annonce qu'il n'y a pas de faits moraux continue d'être indigné, et son indignation est une donnée.</p>
+<p><strong>Trois.</strong> Le point que tu cherchais avec « l'exigence d'une théorie fait-elle quelque chose à sa portée » se formule maintenant proprement. Si la morale est découverte, son exigence est sans pertinence — une vérité ne se négocie pas. Si elle est construite pour rendre la coopération possible entre des agents réels, alors l'impraticabilité est un défaut de fabrication. <strong>Ta question n'était pas ontologique, elle était métaéthique</strong>, et elle a une réponse conditionnelle : cela dépend de ce qu'on croit faire en faisant de la morale.</p>
+`,
+question: "Prends une conviction morale que tu tiens pour évidente. Demande-toi si tu crois qu'elle serait encore vraie dans un monde où personne ne l'aurait jamais pensée. Si oui, tu es réaliste et tu dois répondre à Street ; si non, tu es constructiviste et tu dois expliquer pourquoi elle t'oblige.",
+plus: "J. L. Mackie, <em>Ethics: Inventing Right and Wrong</em> (1977), les deux premiers chapitres suffisent · Derek Parfit, <em>On What Matters</em> (2011), vol. II, partie VI · Sharon Street, « A Darwinian Dilemma for Realist Theories of Value » (2006) · Terence Cuneo, <em>The Normative Web</em> (2007) · Christine Korsgaard, <em>The Sources of Normativity</em> (1996)"
+},
+
+{
+id: "tk-paul",
+titre: "Ce qu'on ne peut pas savoir avant",
+sous: "L. A. Paul : pourquoi les grandes décisions de la vie échappent au calcul, et ce qu'il faut faire à la place",
+note: "Suite des sujets philosophiques : l'expérience transformatrice, et la limite du raisonnement par espérance de valeur.",
+src: "Ta demande du 4 décembre 2026",
+min: 13,
+corps: `
+<p>La thèse de L. A. Paul, dans <em>Transformative Experience</em> (2014), est qu'une classe entière de décisions — avoir un enfant, se convertir, émigrer, changer de métier — <strong>ne peut pas être prise rationnellement par la méthode standard</strong>, et cela pour une raison structurelle, non par manque d'information. C'est l'un des rares résultats récents de philosophie qui attaque directement la théorie de la décision sur son terrain.</p>
+
+<h4>Le problème</h4>
+<p>La méthode standard est connue : liste les issues possibles, attribue à chacune une valeur subjective, pondère par sa probabilité, maximise l'espérance. Elle suppose deux choses qu'on ne remarque pas parce qu'elles sont presque toujours satisfaites : que tu puisses <em>évaluer</em> les issues, et que le <em>même</em> évaluateur soit encore là après le choix.</p>
+<p>Certaines expériences cassent les deux. Paul les appelle transformatrices, et distingue soigneusement deux sens.</p>
+<p><strong>Épistémiquement transformatrice</strong> : l'expérience apporte une connaissance qu'il était impossible d'obtenir autrement que par elle. Goûter le durian, voir une couleur, devenir parent. Aucune quantité de témoignages ne te donne l'effet que ça fait.</p>
+<p><strong>Personnellement transformatrice</strong> : l'expérience modifie tes préférences, tes valeurs, ce qui compte pour toi. Après, tu ne juges plus avec les critères d'avant.</p>
+<p>Quand les deux se cumulent, le calcul devient impossible non par difficulté mais par défaut de données. Tu ne peux pas attribuer de valeur aux issues, puisque la valeur n'est accessible que par l'expérience. Et tu ne sais pas <em>pour qui</em> tu décides, puisque celui qui vivra l'issue aura d'autres préférences que celui qui choisit. <strong>Le problème n'est pas probabiliste, il est axiologique.</strong> C'est pourquoi ni plus d'information ni une meilleure estimation n'y changent rien.</p>
+
+<h4>Le vampire</h4>
+<p>Son expérience de pensée, et elle est bien construite.</p>
+<p>On te propose, une nuit seulement, de devenir vampire. Tous ceux qui ont accepté en sont enchantés et ne reviendraient pas en arrière. Tu ne peux pas savoir ce que c'est avant de l'être, et tu sais que l'opération changera ce que tu valorises, de sorte que tu approuveras ensuite ton choix quel qu'il ait été.</p>
+<p>Le dispositif isole exactement la variable. Le témoignage unanime des anciens est sans valeur, parce qu'ils ont les préférences de vampires. Ton jugement actuel est sans valeur pour la vie d'après, parce qu'il a les préférences d'un humain. Et l'approbation future est garantie dans les deux sens : si tu refuses, tu seras un humain content d'être humain. Il n'y a aucun point de vue neutre depuis lequel comparer.</p>
+<p>Paul note que le cas n'est pas exotique : décider d'avoir un enfant a exactement cette forme, et c'est pourtant la décision que le plus grand nombre de personnes prennent.</p>
+
+<h4>Sa solution</h4>
+<p>Elle est élégante, et il faut comprendre qu'elle ne sauve pas le calcul mais change l'objet du choix.</p>
+<p>Puisque tu ne peux pas choisir entre deux issues dont tu ignores la valeur, choisis sur un critère auquel tu as accès : <strong>veux-tu découvrir ce que c'est ?</strong> Paul appelle cela choisir pour la révélation. Le désir de savoir ce que serait cette vie, ou au contraire le désir de rester dans celle que tu connais, est une préférence du second ordre, et celle-là t'est disponible maintenant.</p>
+<p>La reformulation a deux vertus. Elle rend le choix rationnel, parce qu'elle porte sur quelque chose d'évaluable. Et elle rend la décision <em>honnête</em> : elle interdit de prétendre qu'on a estimé des issues qu'on ne pouvait pas estimer, ce qui est pourtant la forme que prennent presque tous les discours sur ces décisions.</p>
+
+<h4>Les objections</h4>
+<p>Elles sont bonnes, prends-les au sérieux.</p>
+<p><strong>Le témoignage suffit</strong> — Dougherty, Horowitz et Sliwa : tu n'as pas besoin de connaître l'effet que ça fait pour estimer une valeur. On décide tous les jours de choses qu'on n'a pas vécues, en s'appuyant sur des rapports et sur une connaissance structurelle. Un médecin estime la valeur d'une intervention sans l'avoir subie.</p>
+<p><strong>On peut borner les issues</strong> — Richard Pettigrew : même sans connaître la valeur exacte, on peut souvent établir des bornes suffisantes pour décider. L'incertitude radicale est plus rare que Paul ne le prétend.</p>
+<p><strong>Ce n'est pas le bon problème</strong> — Ruth Chang, sur les choix difficiles : la vraie difficulté n'est pas l'ignorance mais l'<em>incommensurabilité</em>. Deux options peuvent être « à parité », sans que l'une soit meilleure, pire ou égale. Dans ce cas, la réponse rationnelle n'est pas un calcul mais un engagement par lequel on se définit : on ne découvre pas la réponse, on devient quelqu'un qui a choisi cela. Sa position est, à mon avis, le meilleur complément à celle de Paul — Paul explique l'absence de données, Chang explique l'absence de commune mesure.</p>
+<p>Il y a enfin une difficulté que Paul hérite de Parfit : si celui qui vivra l'issue a d'autres valeurs que celui qui choisit, de quel droit le second décide-t-il pour le premier ? C'est le problème de l'identité personnelle, et il n'a pas de solution propre.</p>
+
+<h4>Pourquoi cela te concerne directement</h4>
+<p>Deux usages, l'un théorique, l'autre immédiat.</p>
+<p>Le théorique : tu vas passer dix ans à construire des modèles qui reposent sur l'espérance de valeur. Paul identifie une classe de décisions où la méthode ne s'applique pas — non parce que les probabilités sont mal connues, mais parce que les <em>valeurs</em> ne sont pas accessibles à celui qui décide. Savoir reconnaître ces cas est une compétence rare, et elle vaut mieux qu'un modèle de plus.</p>
+<p>L'immédiat : choisir un métier, une ville, une spécialisation a cette structure. Personne ne sait ce qu'est le travail d'investisseur avant de l'avoir fait, et l'avoir fait change les critères par lesquels on juge si l'on aime cela. Les témoignages que tu recueilles viennent de gens déjà transformés par l'expérience dont ils te parlent. Ce n'est pas une raison de ne rien demander ; c'est une raison de savoir ce que tu obtiens — des rapports de vampires.</p>
+<p>La conséquence pratique est contre-intuitive mais assez libératrice : sur ces décisions, cesse de chercher la réponse qui maximise une valeur que tu ne peux pas connaître, et demande-toi laquelle des deux vies tu veux <strong>découvrir</strong>. La question est répondable, et c'est la seule qui le soit.</p>
+`,
+question: "Prends la décision de carrière la plus lourde qui t'attende. Écris les raisons que tu te donnes, puis demande-toi lesquelles supposent de savoir quel effet ça fait. Ce qui reste est la base réelle de ton choix — et elle est généralement plus courte, et plus honnête, que la liste de départ.",
+plus: "L. A. Paul, <em>Transformative Experience</em> (2014), et « What You Can't Expect When You're Expecting » pour la version courte · Ruth Chang, « Hard Choices » (2017), sur la parité · Edna Ullmann-Margalit, « Big Decisions », sur le changement de soi comme objet du choix · Derek Parfit, <em>Reasons and Persons</em> (1984), partie III, pour le problème de l'identité en arrière-plan"
+},
+
+{
+id: "tk-pari",
+titre: "Le pari, correctement réfuté",
+sous: "Pascal : ce que l'argument dit vraiment, et pourquoi ce sont les mathématiques qui le tuent",
+note: "Suite des sujets philosophiques : le pari de Pascal et ses vraies réfutations.",
+src: "Ta demande du 4 décembre 2026",
+min: 13,
+corps: `
+<p>Deux choses à savoir avant de discuter du pari. La première : les objections courantes sont celles que Pascal a lui-même anticipées, et les sortir te fait perdre l'échange. La seconde : la réfutation qui fonctionne est technique, et elle vient de la théorie de la décision, non de la théologie.</p>
+
+<h4>Ce que l'argument est réellement</h4>
+<p>Le fragment des <em>Pensées</em> connu sous le nom d'« Infini rien » est, historiquement, l'un des premiers raisonnements d'espérance de valeur jamais écrits — Pascal est par ailleurs l'un des fondateurs du calcul des probabilités, et le texte s'en ressent.</p>
+<p>Sa structure, en trois temps. <strong>Un</strong> : la raison ne peut pas trancher l'existence de Dieu, ce qui est accordé à l'interlocuteur — un libertin cultivé qui tient déjà la question pour indécidable. <strong>Deux</strong> : l'abstention n'existe pas, « il faut parier », parce que vivre est déjà engager sa vie dans un sens ou dans l'autre. <strong>Trois</strong> : si la probabilité est non nulle et le gain infini, l'espérance de l'option croyante est infinie, et domine toute mise finie.</p>
+<p>Ce n'est donc pas une preuve de l'existence de Dieu, et le lui reprocher est hors sujet. C'est un argument sur ce qu'il est rationnel de <em>faire</em> en situation d'indécidabilité.</p>
+
+<h4>Les deux objections à ne pas faire</h4>
+<p><strong>« On ne choisit pas de croire. »</strong> Pascal le dit avant toi, et explicitement. Sa conclusion ne porte pas sur l'assentiment mais sur la pratique : prends les habitudes, les gestes, l'entourage et les rites qui disposent à la foi — c'est le sens de son fameux « abêtissez-vous », qui n'est pas une insulte au lecteur mais une méthode. L'objection vise une thèse qu'il ne soutient pas.</p>
+<p><strong>« Dieu punirait une foi intéressée. »</strong> Elle est recevable, mais remarque ce qu'elle fait : elle accepte entièrement le cadre décisionnel et se contente de modifier la matrice des gains. Tu ne réfutes rien, tu renseignes une case autrement. Pascal pourrait répondre qu'une pratique commencée par calcul finit par devenir sincère, ce qui est une thèse psychologique discutable mais pas absurde.</p>
+
+<h4>Les réfutations qui tiennent</h4>
+<p><strong>Les dieux multiples.</strong> Diderot l'a formulée en une ligne : un imam peut raisonner exactement de même. Si plusieurs hypothèses religieuses incompatibles promettent chacune un gain infini, l'espérance de chacune est infinie, et le critère ne discrimine plus. Pire : on peut inventer à volonté des hypothèses à gain infini, y compris une divinité qui damnerait les parieurs. L'argument, s'il est valide, prouve trop.</p>
+<p><strong>L'infini casse l'arithmétique</strong>, et c'est la réfutation décisive. Alan Hájek l'a établie proprement en 2003 : si le gain est infini, alors <em>toute</em> stratégie qui laisse une probabilité non nulle au salut a une espérance infinie. Y compris une stratégie mixte : décider de se convertir avec une probabilité d'un millième, par exemple en lançant un dé. Son espérance est un millième de l'infini, c'est-à-dire l'infini. Elle est donc aussi recommandable que la dévotion entière.</p>
+<p>Le résultat est fatal, parce qu'il ne conteste pas la validité du raisonnement : il l'<strong>applique</strong>, et obtient que le raisonnement ne distingue plus la piété d'une loterie. Un critère qui classe tout au même rang ne guide rien.</p>
+<p><strong>La probabilité elle-même.</strong> Pascal a besoin d'un <em>P</em>(Dieu) strictement positif. L'athée qui attribue zéro n'est pas atteint, et Pascal n'a pas d'argument pour l'en empêcher. Plus profondément, l'espace des hypothèses n'est pas défini : sur une infinité d'hypothèses religieuses concevables, il n'existe pas de façon privilégiée de répartir la probabilité.</p>
+<p><strong>L'objection morale.</strong> William James, puis une longue tradition : fonder un engagement religieux sur l'intérêt est corrupteur, et c'est aussi un argument kantien — une action faite pour la récompense n'a aucune valeur morale. James propose d'ailleurs autre chose dans <em>The Will to Believe</em> (1896) : non un calcul, mais un droit à croire sans preuve lorsque la question est forcée, vivante et importante, et que l'évidence reste insuffisante. Position plus défendable, et souvent confondue avec celle de Pascal.</p>
+
+<h4>Ce que le pari apprend au-delà de la théologie</h4>
+<p>C'est la partie qui te servira le plus, et elle n'a rien de religieux.</p>
+<p>Le pari est le premier cas documenté d'un raisonnement qui déraille parce qu'on a introduit une <strong>valeur non bornée</strong> dans une espérance mathématique. Les mêmes pathologies reviennent partout où cela se produit.</p>
+<p>Le paradoxe de Saint-Pétersbourg : un jeu dont l'espérance de gain est infinie, et auquel personne de sensé ne mise une grosse somme. La structure est identique, et sa résolution — par l'utilité marginale décroissante chez Bernoulli, ou par le refus des utilités non bornées — indique la bonne leçon : <strong>une espérance infinie n'est pas un argument, c'est le signe que le modèle est mal posé.</strong></p>
+<p>Et le même problème te poursuivra professionnellement. Tout raisonnement de type « le risque est faible mais la perte serait totale, donc il faut payer n'importe quoi pour l'éviter » a la forme du pari, et hérite de ses défauts : il justifie des dépenses illimitées, il ne permet plus de hiérarchiser des risques également catastrophiques, et il est manipulable par celui qui choisit quelle catastrophe mettre dans la matrice. Le remède est le même que pour Pascal : borner les valeurs, ou cesser de raisonner par espérance. Dans la discussion sur les risques extrêmes — le climat, les pandémies, l'intelligence artificielle — c'est exactement la question qui divise les auteurs sérieux.</p>
+<p>Un dernier mot sur Pascal, parce qu'il mérite mieux que l'usage qu'on fait de lui. Le pari occupe quelques pages d'un livre qui soutient tout autre chose : que la foi n'est pas affaire de raison, que « le cœur a ses raisons », et que l'homme sans Dieu est dans une condition dont il se distrait plutôt qu'il ne la pense. L'argument du pari est un dispositif destiné à un interlocuteur précis, pas le centre de sa pensée — et le réduire à cela, c'est faire à Pascal ce que les manuels font à Descartes avec le cogito.</p>
+`,
+question: "Reprends un raisonnement que tu as déjà entendu sous la forme « la probabilité est faible mais l'enjeu est infini, donc il faut agir ». Applique-lui la réfutation de Hájek : existe-t-il une stratégie minimale, presque sans coût, qui obtient la même espérance ? Si oui, l'argument ne recommandait pas ce qu'il prétendait recommander.",
+plus: "Pascal, <em>Pensées</em>, fragment « Infini rien » (Lafuma 418) — trois pages, à lire dans le texte · Alan Hájek, « Waging War on Pascal's Wager », <em>Philosophical Review</em> (2003) · William James, <em>The Will to Believe</em> (1896) · Ian Hacking, <em>The Emergence of Probability</em> (1975), sur Pascal comme fondateur de la théorie de la décision"
+},
+{
+id: "tk-nonidentite",
+titre: "Personne n'a été lésé",
+sous: "Le problème de la non-identité : l'argument qui démolit la morale fondée sur les personnes, et qu'aucune théorie n'a résolu",
+note: "Suite des sujets philosophiques : le problème de la non-identité de Parfit.",
+src: "Ta demande du 4 décembre 2026",
+min: 14,
+corps: `
+<p>Voici un problème qui a la particularité d'être <strong>officiellement non résolu</strong> : non pas débattu, mais démontré insoluble sous certaines conditions. Parfit l'a formulé en 1984 dans <em>Reasons and Persons</em>, a passé le reste de sa vie à chercher la théorie qui s'en sortirait, l'a appelée Théorie X faute de pouvoir l'écrire, et ne l'a jamais trouvée.</p>
+
+<h4>Le problème</h4>
+<p>La morale ordinaire repose sur un principe qu'on appelle <strong>affectant-les-personnes</strong> : un acte est mauvais parce qu'il rend quelqu'un plus mal. Le principe paraît inattaquable. Il échoue dès que l'identité des personnes concernées dépend de l'acte lui-même.</p>
+<p>Le cas de Parfit. Une adolescente de quatorze ans décide d'avoir un enfant. Elle sait qu'elle lui donnera un mauvais départ ; en attendant dix ans, elle aurait élevé un enfant dans de bien meilleures conditions. Nous jugeons spontanément qu'elle a mal agi.</p>
+<p>Mais examinons qui est lésé. L'enfant qu'elle a eu ? Il a une vie qui vaut la peine d'être vécue — pas excellente, mais préférable à l'inexistence. Et surtout : si elle avait attendu, <em>ce n'est pas lui</em> qui serait né, c'est un autre enfant, issu d'un autre gamète à une autre date. Le choix d'attendre ne l'aurait pas amélioré, il l'aurait supprimé. Il ne peut donc pas se plaindre : l'alternative qui l'aurait prétendument protégé est celle où il n'existe pas.</p>
+<p><strong>Personne n'a été rendu plus mal que ce qu'il aurait été.</strong> Et pourtant le jugement moral subsiste intact. C'est tout le problème.</p>
+
+<h4>Pourquoi ce n'est pas un casse-tête de séminaire</h4>
+<p>Parce que la structure se retrouve dans trois des plus grandes questions politiques contemporaines.</p>
+<p><strong>Le climat et les ressources.</strong> Parfit construit le cas de l'épuisement : une politique qui consomme les ressources produit un niveau de vie élevé aujourd'hui et bas dans deux siècles ; une politique de conservation fait l'inverse. Mais les personnes qui vivront dans deux siècles ne sont pas les mêmes dans les deux scénarios — les naissances dépendent des migrations, des revenus, des rencontres, et il suffit d'un écart infime pour que tous les individus soient différents. Les gens qui nous reprocheraient l'épuisement n'existeraient pas si nous avions conservé. Ils ne peuvent pas être les victimes d'une politique qui est la condition de leur existence.</p>
+<p>Conséquence qu'il faut oser lire : si tu tiens au principe affectant-les-personnes, <strong>tu ne peux pas condamner moralement une politique climatique destructrice</strong> au nom des générations futures. Elle ne lèse personne.</p>
+<p><strong>La sélection génétique et le conseil génétique.</strong> Choisir un embryon plutôt qu'un autre ne lèse pas celui qui naît. Les arguments contre la sélection doivent donc être impersonnels, et ils le sont rarement.</p>
+<p><strong>L'élevage.</strong> Et c'est le lien avec ta lecture sur la souffrance animale, que peu de gens font. Le meilleur argument en faveur de l'élevage est un argument de non-identité : ces animaux n'existeraient pas sans l'élevage, leur vie — même médiocre — vaut mieux que l'inexistence, donc l'élevage leur bénéficie. Henry Salt l'avait baptisé en 1914 la logique du garde-manger, et le réfutait ainsi : il suppose qu'un être inexistant peut être avantagé par sa venue à l'existence, ce qui n'est pas une relation intelligible. Mais remarque le piège : la même réfutation, appliquée symétriquement, invalide aussi l'argument selon lequel nous devrions éviter de faire naître des animaux dans de mauvaises conditions.</p>
+
+<h4>La sortie, et son prix</h4>
+<p>La seule issue cohérente est d'abandonner le principe affectant-les-personnes pour une morale <strong>impersonnelle</strong> : ce qui compte est la qualité des vies qui existeront, non l'identité de ceux qui les vivront. L'épuisement est alors condamnable parce qu'il produit un monde moins bon, peu importe qui l'habite.</p>
+<p>Le prix est immédiat, et c'est le second grand résultat de Parfit : la <strong>conclusion répugnante</strong>.</p>
+<p>Si ce qui compte est la quantité totale de bien-être, alors pour toute population de dix milliards de personnes ayant une vie excellente, il existe une population plus nombreuse dont chaque vie vaut tout juste la peine d'être vécue et dont le total est supérieur. Cette seconde population serait donc meilleure. En répétant l'opération, on aboutit à un monde surpeuplé de vies à peine supportables, qu'il faudrait préférer à un monde de vies accomplies.</p>
+<p>Parfit a trouvé cela répugnant — le mot est de lui — et a cherché trente ans une axiologie qui éviterait à la fois la non-identité et la conclusion répugnante.</p>
+
+<h4>Le résultat qui clôt la question</h4>
+<p>Il n'a pas échoué par maladresse. <strong>Gustaf Arrhenius a démontré une série de théorèmes d'impossibilité</strong> : il n'existe aucune axiologie des populations qui satisfasse simultanément un petit ensemble de conditions toutes très plausibles — éviter la conclusion répugnante, éviter la conclusion sadique, respecter la dominance, l'anonymat, et quelques autres.</p>
+<p>Ce n'est pas un aveu d'ignorance, c'est une preuve. Toute théorie que tu adopteras violera l'une de ces conditions ; la question n'est donc pas « quelle est la bonne théorie » mais <strong>« quelle intuition acceptes-tu de sacrifier »</strong>. Et cela change la nature du débat : celui qui t'oppose un cas répugnant ne réfute pas ta position, il te montre laquelle de tes intuitions tu as sacrifiée. Tu peux lui demander la sienne.</p>
+
+<h4>Les positions tenables</h4>
+<p>Quatre, et aucune n'est confortable.</p>
+<p><strong>Avaler la conclusion répugnante</strong> — c'est la position de Torbjörn Tännsjö : notre répugnance vient d'une mauvaise représentation de ce qu'est une vie « à peine digne d'être vécue », qui est tout de même une vie bonne.</p>
+<p><strong>Passer à la moyenne</strong> plutôt qu'au total : on évite la répugnante et on tombe sur la conclusion sadique — ajouter quelques vies atroces peut améliorer la moyenne si elle était très basse. Pire encore.</p>
+<p><strong>Les vues critiques</strong> : seules comptent les vies au-dessus d'un seuil. Le seuil est arbitraire, et c'est là que se logent toutes les objections.</p>
+<p><strong>L'antinatalisme</strong> — David Benatar, <em>Better Never to Have Been</em> (2006) : il y a une asymétrie entre l'absence de plaisir, qui n'est pas mauvaise pour un inexistant, et l'absence de souffrance, qui est bonne. Il en conclut que venir à l'existence est toujours un dommage. Position minoritaire, construite avec soin, et dont la réfutation n'est pas aussi facile qu'on le croit.</p>
+
+<h4>Ce qu'il faut en retenir</h4>
+<p>Trois choses, et la troisième est celle qui te servira en discussion.</p>
+<p><strong>Un.</strong> « Qui est lésé ? » est une question qui paraît neutre et qui est en réalité l'adoption d'une position métaéthique contestée. Quand on te la pose, tu peux refuser le cadre.</p>
+<p><strong>Deux.</strong> Les arguments en faveur du statu quo tirent très souvent leur force de la non-identité sans le dire. L'élevage, le travail dans des conditions dégradées, l'exploitation des ressources : à chaque fois, « ils n'existeraient pas sans cela » fait silencieusement le travail. Nomme-le, et l'argument doit se défendre explicitement.</p>
+<p><strong>Trois.</strong> C'est l'un des rares domaines de la philosophie où l'on dispose d'une démonstration d'impossibilité. Cela devrait modifier ton attitude : non pas renoncer à juger, mais cesser de croire qu'une théorie cohérente et complète nous attend quelque part. Dans un domaine où le résultat est prouvé, l'honnêteté consiste à dire quelle intuition on abandonne — et à exiger de l'adversaire la même déclaration.</p>
+`,
+question: "Décide si tu condamnes une politique qui enrichit le présent au prix d'un appauvrissement dans deux siècles. Puis dis au nom de qui. Si tu ne trouves personne, tu viens de choisir une morale impersonnelle, et tu dois assumer la conclusion répugnante — ou nommer l'intuition que tu sacrifies pour y échapper.",
+plus: "Derek Parfit, <em>Reasons and Persons</em> (1984), partie IV, chapitres 16 à 19 · Gustaf Arrhenius, <em>Population Ethics: The Challenge of Future Generations</em> — les théorèmes d'impossibilité · David Benatar, <em>Better Never to Have Been</em> (2006) · l'entrée « The Repugnant Conclusion » de la Stanford Encyclopedia, pour la carte du débat"
+},
+
+{
+id: "tk-desaccord",
+titre: "Combien vaut l'avis de l'autre",
+sous: "Le désaccord entre pairs : ce que dit le théorème d'Aumann, et pourquoi les comités convergent mal",
+note: "Suite des sujets philosophiques : le désaccord entre pairs épistémiques, Aumann, Elga, Christensen.",
+src: "Ta demande du 4 décembre 2026",
+min: 14,
+corps: `
+<p>Un résultat de 1976 affirme que <strong>deux agents rationnels et honnêtes ne peuvent pas rester en désaccord</strong>. Nous le restons tous, en permanence. L'écart entre le théorème et l'expérience est l'un des problèmes les plus utiles de l'épistémologie contemporaine, et il a une application directe en comité d'investissement.</p>
+
+<h4>Le théorème d'Aumann</h4>
+<p>Robert Aumann, dans un article de deux pages, « Agreeing to Disagree », démontre ceci : si deux agents bayésiens partent des mêmes probabilités <em>a priori</em>, et si chacun connaît la probabilité <em>a posteriori</em> de l'autre, et sait que l'autre connaît la sienne, et ainsi de suite, alors leurs probabilités a posteriori sont identiques. Le désaccord entre bayésiens en connaissance commune est impossible.</p>
+<p>L'intuition est simple et elle vaut mieux que le formalisme. Si j'apprends que tu évalues la probabilité à 70 % quand je l'évalue à 30 %, ton chiffre est une <strong>information sur les données que tu détiens</strong>. Un agent rationnel l'intègre, révise, et m'annonce son nouveau chiffre, que je réintègre à mon tour. Geanakoplos et Polemarchakis ont montré que ce va-et-vient converge. Persister dans son chiffre revient à traiter l'opinion de l'autre comme du bruit, ce qui n'est rationnel que si l'on tient l'autre pour incompétent — auquel cas ce n'est pas un pair.</p>
+<p>Les hypothèses sont fortes, et c'est par elles qu'on s'échappe : les a priori communs, et la connaissance commune. Mais remarque que l'échappatoire est coûteuse. Dire « nos a priori diffèrent » revient à dire que notre désaccord est antérieur à toute donnée, donc qu'aucune donnée ne le résoudra. C'est une reddition déguisée en explication.</p>
+
+<h4>Le débat philosophique</h4>
+<p>Deux camps, formés dans les années 2000, et il faut connaître les deux.</p>
+<p><strong>Le conciliationnisme</strong>, ou vue du poids égal — Adam Elga, David Christensen. Apprendre qu'un pair épistémique, également informé et également compétent, est arrivé à la conclusion inverse est une raison de réduire ta confiance et de te déplacer vers lui.</p>
+<p>Le cas de Christensen est l'intuition la plus nette du débat. Vous partagez une addition au restaurant, vous calculez mentalement chacun votre part, tu obtiens 43 euros et ton ami 45. Vous êtes tous deux bons en calcul mental et également sobres. Que faire ? Manifestement : devenir incertain. Ton calcul te paraît évident, mais le sien lui paraît tout aussi évident, et tu n'as aucune raison de privilégier le tien — sauf le fait qu'il est le tien, ce qui n'est pas une raison.</p>
+<p><strong>Les vues fermes</strong> — Thomas Kelly. Les données que tu possèdes sont des données ; le simple fait qu'un autre en juge autrement ne les dilue pas. Si tu as effectivement bien raisonné, pourquoi la mauvaise inférence d'autrui devrait-elle t'affaiblir ? Kelly aboutit à une vue de l'évidence totale : le désaccord est une donnée de plus, de second ordre, qu'il faut intégrer sans lui accorder un poids automatique.</p>
+
+<h4>Les trois difficultés du conciliationnisme</h4>
+<p>Prends-les au sérieux, parce que la position est séduisante et qu'elle a de vrais défauts.</p>
+<p><strong>Elle s'autodétruit.</strong> Les épistémologues sont en désaccord sur le conciliationnisme. Par conciliationnisme, il faut donc réduire sa confiance dans le conciliationnisme, donc moins se concilier, donc... Elga a répondu qu'une théorie de ce type doit faire exception pour elle-même, ce qui est cohérent mais inélégant.</p>
+<p><strong>Elle produit l'apathie</strong> — Elga emploie lui-même le mot d'absence d'épine dorsale. Sur l'avortement, la religion, la politique, il existe des pairs informés et compétents de chaque côté. Le conciliationnisme conséquent impose donc la suspension du jugement sur la quasi-totalité des questions qui importent. Certains l'acceptent ; la plupart constatent que personne ne vit ainsi.</p>
+<p><strong>Elle est manipulable.</strong> Si le désaccord affaiblit mécaniquement, il suffit de fabriquer du désaccord. C'est la stratégie documentée des industries du tabac et des hydrocarbures : non pas réfuter, mais produire des voix dissidentes afin de déclencher chez l'auditeur la révision à la baisse. Un critère épistémique exploitable à si bas coût a un problème.</p>
+<p>Et la difficulté de fond, qui frappe les deux camps : <strong>comment identifie-t-on un pair ?</strong> Juger quelqu'un également compétent exige d'évaluer son raisonnement, donc d'utiliser le raisonnement même qui est en litige. Celui qui n'est pas d'accord avec moi me paraît toujours, de ce fait, un peu moins fiable — et il est très difficile de montrer que cette impression est injustifiée.</p>
+
+<h4>L'application qui t'intéresse</h4>
+<p>Voilà la raison pour laquelle ce texte existe, et le point à retenir si tu ne retiens rien d'autre.</p>
+<p>En comité, la question n'est jamais « qui a raison ». C'est : <strong>de combien dois-je bouger en apprenant l'avis de l'autre ?</strong> Et la réponse dépend d'une seule variable, qui n'est ni l'ancienneté ni l'assurance : <strong>l'indépendance des informations</strong>.</p>
+<p>Le théorème du jury de Condorcet le dit depuis 1785, et sa condition est toujours oubliée : la probabilité qu'une majorité ait raison croît avec le nombre de votants <em>à condition que les jugements soient indépendants</em>. Cinq personnes qui ont lu la même note d'analyste ne constituent pas cinq jugements, mais un seul, répété cinq fois. L'accord d'un comité dont les membres partagent leurs sources n'est presque pas une information.</p>
+<p>D'où une règle opérationnelle, et elle est contre-intuitive : <strong>recueille les avis avant la discussion, pas après.</strong> Une fois la réunion commencée, les opinions se contaminent et perdent leur valeur probante. Les travaux sur les cascades informationnelles — Bikhchandani, Hirshleifer et Welch, 1992 — montrent qu'une séquence d'agents parfaitement rationnels peut converger vers la mauvaise conclusion, chacun rationnellement, parce que chacun observe les décisions des précédents plutôt que leurs données. Le premier avis exprimé pèse alors anormalement lourd, et le groupe se verrouille sans qu'aucun participant ait été irrationnel.</p>
+<p>Trois conséquences pratiques.</p>
+<p><strong>Un.</strong> Demande la donnée, pas la conclusion. « Pourquoi penses-tu cela » a une valeur probante ; « es-tu d'accord » n'en a presque aucune.</p>
+<p><strong>Deux.</strong> Pondère par l'indépendance, non par le nombre. Un avis contraire fondé sur une source que personne d'autre n'a vue vaut plus que trois avis concordants issus du même document.</p>
+<p><strong>Trois.</strong> Méfie-toi de l'unanimité rapide, et du désaccord fabriqué. Les deux signalent la même chose : que la structure d'information n'est pas celle qu'on croit.</p>
+<p>Le mérite philosophique du théorème d'Aumann n'est finalement pas de décrire ce qui arrive, c'est de dire ce qui <em>devrait</em> arriver, et donc de forcer la question : puisque nous restons en désaccord, laquelle de ses hypothèses tombe dans mon cas ? Les a priori ? La connaissance commune ? Ou l'honnêteté ? Les trois réponses sont instructives, et la troisième est celle qu'on ne dit pas à voix haute.</p>
+`,
+question: "Reprends un désaccord professionnel récent où tu n'as pas bougé. Demande-toi si tu as retenu la donnée de l'autre ou seulement sa conclusion. Si tu n'arrives pas à reconstituer son raisonnement, tu ne l'as pas traité comme un pair — et ta fermeté n'a pas la justification que tu lui prêtais.",
+plus: "Robert Aumann, « Agreeing to Disagree », <em>Annals of Statistics</em> (1976) — deux pages · David Christensen, « Epistemology of Disagreement: The Good News » (2007) · Adam Elga, « Reflection and Disagreement », <em>Noûs</em> (2007) · Thomas Kelly, « Peer Disagreement and Higher-Order Evidence » (2010) · Bikhchandani, Hirshleifer &amp; Welch, « A Theory of Fads, Fashion, Custom and Cultural Change as Informational Cascades » (1992)"
+},
+
+{
+id: "tk-universalisme",
+titre: "Que tous soient sauvés",
+sous: "L'enfer éternel contre l'universalisme : le triangle inconsistant, et pourquoi ta porte verrouillée de l'intérieur ne suffit pas",
+note: "Suite des sujets philosophiques : l'universalisme contre l'enfer éternel, en prolongement de la lecture sur l'enfer verrouillé de l'intérieur.",
+src: "Ta demande du 4 décembre 2026",
+min: 14,
+corps: `
+<p>Ta lecture sur l'enfer verrouillé de l'intérieur défend la position majoritaire chez les philosophes de la religion contemporains. Celle-ci présente l'attaque, qui est plus forte qu'on ne le croit — et commence par un fait historique qui déplace le débat : <strong>l'universalisme n'est pas une invention libérale moderne, il a une ascendance patristique en bonne et due forme.</strong></p>
+
+<h4>Le triangle inconsistant</h4>
+<p>Thomas Talbott, dans <em>The Inescapable Love of God</em> (1999), donne au problème sa forme la plus nette. Trois propositions, chacune soutenue par une tradition chrétienne majeure, et dont deux quelconques impliquent la négation de la troisième.</p>
+<p><strong>Un.</strong> Dieu veut sincèrement le salut de tous.<br>
+<strong>Deux.</strong> Dieu accomplit ce qu'il veut.<br>
+<strong>Trois.</strong> Certains ne sont jamais sauvés.</p>
+<p>La répartition est éclairante. Le <strong>calvinisme</strong> nie la première : Dieu ne veut pas sauver tous, il élit. L'<strong>arminianisme</strong> et la position du libre arbitre nient la seconde : Dieu veut sauver tous et se heurte à des volontés libres qui refusent. L'<strong>universalisme</strong> nie la troisième.</p>
+<p>Chaque branche paie. Le calvinisme conserve la toute-puissance au prix d'un Dieu qui crée des êtres destinés à la damnation. La position du libre arbitre — la tienne — conserve la bonté divine au prix d'un Dieu durablement vaincu par ses créatures. L'universalisme conserve les deux au prix de la liberté de refuser définitivement.</p>
+<p>La vertu de cette présentation : elle interdit de se croire du côté du bon sens. Il n'y a pas de position sans coût, seulement trois factures différentes.</p>
+
+<h4>L'argument de Hart, et il est redoutable</h4>
+<p>David Bentley Hart, dans <em>That All Shall Be Saved</em> (2019), ne conteste pas que l'enfer soit choisi. Il conteste qu'un tel choix soit <strong>intelligible</strong>.</p>
+<p>Son raisonnement. La volonté est, par nature, orientée vers le bien — c'est une thèse classique, platonicienne puis thomiste, que personne dans cette tradition ne rejette. Nul ne poursuit le mal en tant que mal ; on poursuit un bien apparent, sous une description trompeuse. Si l'on admet cela, alors une créature ne peut rejeter Dieu, qui est le bien même, qu'<em>à la faveur d'une ignorance ou d'une illusion</em>. Mais un choix fondé sur l'illusion n'est pas un choix libre — c'est précisément la définition d'une volonté entravée. Et un choix qui serait fait en pleine connaissance du bien réel ne pourrait pas être un rejet.</p>
+<p>Conclusion : la damnation librement choisie est une notion contradictoire. Soit la créature voit clairement, et alors elle ne refuse pas ; soit elle refuse, et alors elle ne voyait pas clairement, et son refus ne l'engage pas éternellement.</p>
+<p>Hart ajoute un second argument, sur la création. Si Dieu crée librement en connaissant d'avance l'issue, alors toute âme perdue est un coût qu'il a <em>accepté</em> en créant. Il n'y a pas de place, dans un acte de création libre et omniscient, pour un résultat non voulu. L'enfer n'est donc pas un accident du plan, il en fait partie — et un plan qui inclut une souffrance sans terme ne peut pas être l'œuvre d'un amour infini. Le choix est entre renoncer à la bonté de Dieu et renoncer à l'enfer éternel.</p>
+<p>Il avance enfin un argument philologique, qu'il faut mentionner comme contesté : traducteur du Nouveau Testament, Hart soutient que l'adjectif grec <em>aiônios</em>, rendu par « éternel », signifie plutôt « de l'âge », « de la durée de l'éon », et n'implique pas une infinité. Les hellénistes sont divisés sur ce point, et il ne faut pas en faire le pivot d'une discussion.</p>
+
+<h4>Le fait historique qu'on ignore</h4>
+<p>C'est l'élément le plus utile du dossier, parce qu'il désarme l'objection d'innovation.</p>
+<p><strong>Origène</strong>, au III<sup>e</sup> siècle, soutient l'<em>apocatastase</em>, la restauration finale de toutes choses. L'origénisme a été condamné au VI<sup>e</sup> siècle, et les historiens continuent de débattre de ce qui a été exactement condamné en 553, et par quelle autorité — le concile lui-même ou des anathèmes associés.</p>
+<p>Mais voici le point : <strong>Grégoire de Nysse</strong>, l'un des trois grands Cappadociens, Père de l'Église en pleine communion, jamais condamné, tenu en très haute estime dans l'orthodoxie et le catholicisme, a soutenu une forme de restauration universelle. L'universalisme n'est donc pas une opinion marginale récupérée par la modernité : c'est une option qui a traversé la tradition, portée par un auteur dont personne ne contesterait l'autorité. Celui qui te dit que c'est « contraire à la tradition » se trompe sur la tradition.</p>
+<p>Il existe par ailleurs une troisième position qu'on oublie toujours, et qui a sa cohérence : l'<strong>annihilationnisme</strong>, ou immortalité conditionnelle — les perdus ne souffrent pas éternellement, ils cessent simplement d'exister. Edward Fudge en a donné l'exposé de référence. Elle résout le problème moral sans nier le texte, et sa faiblesse est de rendre la mort seconde assez difficile à distinguer d'un non-événement.</p>
+
+<h4>La défense, dans sa meilleure version</h4>
+<p>Il faut la prendre au sérieux, parce que c'est la tienne et qu'elle n'est pas sans ressources.</p>
+<p>Jerry Walls, dans <em>Hell: The Logic of Damnation</em> (1992), construit la réponse la plus complète. Il accorde à Hart que personne ne choisit le mal en tant que mal, et soutient qu'un agent peut néanmoins <strong>se former durablement</strong> en direction d'une préférence pour un bien inférieur — l'autonomie, l'auto-affirmation — au point de devenir incapable de vouloir autre chose. L'enfer n'est alors pas une sentence mais un état caractériel sédimenté, et la liberté y est préservée, non comme une délibération ponctuelle mais comme le produit d'une histoire. Walls ajoute, de façon notable, que cette position est compatible avec l'espoir que l'enfer soit vide.</p>
+<p>La réplique de Hart est brutale et pertinente : un être qui est devenu <em>incapable</em> de vouloir son bien est un être diminué, et punir éternellement une incapacité n'est plus de la justice. La liberté qu'on invoque pour sauver la justice de Dieu est précisément celle que la damnation suppose détruite.</p>
+<p>Reste une objection pratique à l'universalisme, souvent décisive dans les faits : il supprime le motif de la conversion. Réponse classique, et bonne : toute théologie de la grâce gratuite le supprime déjà, et — c'est le point kantien, qui recoupe la lecture sur le pari de Pascal — une adhésion motivée par la crainte du châtiment n'a de toute façon aucune valeur morale. Si l'enfer est nécessaire pour produire la foi, la foi qu'il produit ne vaut rien.</p>
+
+<h4>Où cela te laisse</h4>
+<p>Ta position initiale — les portes sont verrouillées de l'intérieur — est l'une des trois branches du triangle, et c'est celle qui sacrifie la souveraineté divine. C'est un prix assumable, et il faut l'assumer explicitement : tu soutiens que Dieu veut sauver tous et n'y parvient pas. Dit ainsi, cela cesse d'être une formule rassurante et redevient une thèse théologique lourde.</p>
+<p>La question à laquelle tu dois répondre, et c'est la seule qui compte dans ce débat, tient en une ligne : <strong>qu'est-ce qui rend un refus irrévocable ?</strong> Un être fini, faillible, mal informé, façonné par une histoire qu'il n'a pas choisie — pourquoi l'une de ses décisions, prise dans ces conditions, devrait-elle valoir sans appel et sans fin ? Si tu n'as pas de réponse, l'enfer éternel ne tient plus par la liberté, et il faut lui trouver un autre fondement.</p>
+`,
+question: "Décide ce qui, chez un agent fini, pourrait rendre un choix définitivement irrévocable. Puis demande-toi si tu accepterais le même raisonnement appliqué à une décision humaine prise à vingt ans. Si non, explique ce que la mort ajoute — c'est tout l'enjeu.",
+plus: "Thomas Talbott, <em>The Inescapable Love of God</em> (1999), pour le triangle inconsistant · David Bentley Hart, <em>That All Shall Be Saved</em> (2019) — polémique, et l'argument central est solide · Jerry Walls, <em>Hell: The Logic of Damnation</em> (1992), la meilleure défense · Grégoire de Nysse, <em>Discours catéchétique</em> · C. S. Lewis, <em>Le grand divorce</em>, pour la version littéraire de la porte verrouillée"
 }
 
 ];
