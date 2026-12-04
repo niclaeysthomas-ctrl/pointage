@@ -358,6 +358,30 @@ window.REGLES = [
 {id:"tempsautre", type:"regle", mot:"de temps à autre", nat:"expression", reg:"soutenu",
  def:"S'écrit au <b>singulier</b> : « de temps à autre », sans s. La forme « de temps à autres » est fautive.",
  hist:"<i>Autre</i> y est un pronom indéfini singulier reprenant <i>temps</i> : d'un temps à un autre temps. Le pluriel vient par contagion de <b>de temps en temps</b>, où le mot est répété, et de <b>d'autres fois</b>. Même logique pour <b>de part et d'autre</b> et <b>l'un et l'autre</b>, qui restent au singulier.",
- ex:"Il relit ses notes <b>de temps à autre</b>.<br>Mais : <b>de temps en temps</b>, <b>par moments</b>, <b>à l'occasion</b>."}
+ ex:"Il relit ses notes <b>de temps à autre</b>.<br>Mais : <b>de temps en temps</b>, <b>par moments</b>, <b>à l'occasion</b>."},
+{id:"pallier", type:"regle", mot:"pallier quelque chose", nat:"construction", reg:"soutenu",
+ def:"<b>Pallier</b> est transitif direct : on pallie <i>un</i> inconvénient, jamais « à » un inconvénient.",
+ hist:"Du latin <i>palliare</i>, « couvrir d'un manteau », de <i>pallium</i> — d'où le sens exact : masquer un mal sans le guérir, comme le font les soins <b>palliatifs</b>. La faute vient de l'attraction de <b>remédier à</b> et <b>obvier à</b>. Et puisque pallier c'est dissimuler, « pallier un déficit » suppose qu'on le camoufle : si l'on veut dire qu'on le corrige, le mot est mal choisi.",
+ ex:"<b>Pallier</b> un manque de trésorerie. · <b>Remédier à</b> un manque de trésorerie.<br>Jamais : pallier à un manque."},
+
+{id:"ignorer", type:"regle", mot:"ignorer", nat:"anglicisme", reg:"courant",
+ def:"En français, <b>ignorer</b> veut dire ne pas savoir. Il ne veut pas dire « ne pas tenir compte de » — c'est le sens de l'anglais <i>to ignore</i>.",
+ hist:"Du latin <i>ignorare</i>, ne pas connaître, de la même famille que <i>noscere</i>. L'emploi fautif s'est répandu par l'informatique et les traductions pressées. Le français dispose de tout ce qu'il faut : <b>négliger</b>, <b>passer outre</b>, <b>faire fi de</b>, <b>ne pas relever</b>, <b>écarter</b>. La nuance compte, parce que les deux sens s'excluent : on ne peut pas écarter volontairement ce qu'on ignore.",
+ ex:"J'<b>ignorais</b> cette clause. (= je ne la connaissais pas)<br>Il a <b>passé outre</b> l'avis du comité. · Il a <b>négligé</b> ce point.<br>Fautif : il a ignoré mon message."},
+
+{id:"notoire", type:"regle", mot:"notoire ou notable", nat:"vocabulaire", reg:"soutenu",
+ def:"<b>Notoire</b> : connu de tous, et le plus souvent en mauvaise part. <b>Notable</b> : digne d'être remarqué, important.",
+ hist:"Les deux viennent du latin <i>notus</i>, connu, mais par deux suffixes différents : <i>notorius</i>, « qui fait connaître », a d'abord été un terme de droit — un fait notoire est un fait dont la preuve est inutile, parce qu'il est de connaissance publique. <b>Notable</b> vient de <i>notabilis</i>, « qui mérite d'être noté ». D'où l'erreur à éviter : une amélioration notoire n'existe pas, elle est <b>notable</b>.",
+ ex:"Une incompétence <b>notoire</b>. · Un escroc <b>notoire</b>.<br>Une amélioration <b>notable</b>. · Un écart <b>notable</b>."},
+
+{id:"davantage", type:"regle", mot:"davantage ou d'avantage", nat:"orthographe", reg:"courant",
+ def:"<b>Davantage</b> en un mot : plus. <b>D'avantage</b> en deux mots : d'un bénéfice, d'un profit.",
+ hist:"Le test est simple : remplace par <b>plus</b>. Si la phrase tient, c'est en un mot. Sinon, c'est le nom <i>avantage</i> précédé de la préposition. Noter aussi que <b>davantage de</b> est correct et longtemps critiqué à tort, mais que <b>davantage que</b> reste lourd — préférer <i>plus que</i>.",
+ ex:"Il faudrait <b>davantage</b> de temps. (= plus de temps)<br>Je n'y vois pas <b>d'avantage</b>. (= pas de bénéfice)"},
+
+{id:"eponyme", type:"regle", mot:"éponyme", nat:"vocabulaire", reg:"soutenu",
+ def:"Est <b>éponyme</b> celui qui <b>donne</b> son nom, non celui qui le reçoit.",
+ hist:"Du grec <i>epônumos</i>, « qui donne son nom », employé pour les magistrats d'Athènes dont le nom servait à dater l'année. Donc : le héros Romulus est éponyme de Rome, et Rome ne l'est pas de Romulus. L'usage courant a largement inversé la chose — « l'album éponyme du groupe » — et plusieurs dictionnaires l'enregistrent désormais ; mais devant un lecteur attentif, l'emploi strict reste le seul sûr.",
+ ex:"Madame Bovary, <b>personnage éponyme</b> du roman.<br>Strictement fautif, bien que répandu : « le roman éponyme du personnage »."}
 
 ];
