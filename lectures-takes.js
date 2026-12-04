@@ -958,6 +958,160 @@ corps: `
 `,
 question: "Enregistre-toi deux minutes sur une question que tu connais — par exemple pourquoi tu veux faire du private equity. Compte les « euh », les « intéressant » et les intensificateurs sans objet. Les trois chiffres sont ta ligne de base, et c'est le seul exercice de cette série qui donne un résultat mesurable en une semaine.",
 plus: "Herbert Clark &amp; Jean Fox Tree, « Using <em>uh</em> and <em>um</em> in spontaneous speaking », <em>Cognition</em> (2002) · Jacqueline Picoche, <em>Dictionnaire étymologique du français</em>, pour sentir les niveaux de langue par l'origine des mots · Orwell, « Politics and the English Language » (1946), sur les adjectifs qui ne disent rien"
+},
+{
+id: "tk-schellenberg",
+titre: "L'argument de la dissimulation",
+sous: "Schellenberg : le symétrique exact de ton « Dieu est laïque », et pourquoi il le tient pour une mauvaise réponse",
+note: "Schellenberg, en lecture.",
+src: "Ta demande du 4 décembre 2026",
+min: 14,
+corps: `
+<p>Tu as déjà, sans le savoir, choisi ton camp dans ce débat. Ta note « Dieu veut qu'on le choisisse librement » est la <strong>réponse standard</strong> à l'argument de Schellenberg, elle porte un nom — la distance épistémique — et elle a son auteur, John Hick. L'intérêt de prendre l'argument par ce bout : tu ne découvres pas une position, tu découvres l'objection à la tienne.</p>
+
+<h4>L'argument</h4>
+<p>J. L. Schellenberg le publie en 1993 dans <em>Divine Hiddenness and Human Reason</em>, et en donne une version grand public en 2015. Sa forme mûre tient en quatre propositions.</p>
+<p><strong>Un.</strong> S'il existe un Dieu parfaitement aimant, alors il est toujours <em>ouvert</em> à une relation personnelle consciente avec tout être fini capable d'en avoir une.</p>
+<p><strong>Deux.</strong> Or une telle relation suppose la croyance en son existence : on ne peut pas entrer en relation consciente avec quelqu'un dont on ne croit pas qu'il existe.</p>
+<p><strong>Trois.</strong> Il existe donc, s'il existe un Dieu aimant, aucune <strong>non-croyance non résistante</strong> — aucun cas de quelqu'un qui n'oppose aucune résistance, qui serait disposé à croire, et qui ne croit pas.</p>
+<p><strong>Quatre.</strong> Mais de tels cas existent. Donc il n'existe pas de Dieu parfaitement aimant.</p>
+<p>Le concept porteur est celui de la prémisse trois, et il faut le tenir fermement : il ne s'agit pas de l'athée militant, ni de celui qui refuse d'examiner la question. Il s'agit de la personne <strong>ouverte</strong>, qui chercherait volontiers, qui n'a aucun intérêt à ne pas croire, et chez qui la croyance ne se forme pas. Le chercheur sincère qui échoue. Schellenberg soutient que cette figure est commune, et qu'elle n'a aucune place dans un monde gouverné par un amour parfait.</p>
+
+<h4>En quoi il est plus fort que le problème du mal</h4>
+<p>C'est le point à retenir si tu veux t'en servir, et il est structurel.</p>
+<p>Contre le problème du mal, le théiste dispose d'une manœuvre puissante : les biens de second ordre. La souffrance permet le courage, la compassion, la croissance morale ; on ne peut pas avoir un monde avec de la vertu réelle et sans adversité. L'argument devient alors une pesée de biens contre des maux, où chacun s'estime en position de juger — ce qui mène à l'impasse habituelle.</p>
+<p>La dissimulation ne s'argumente pas ainsi, parce qu'elle ne porte pas sur un mal mais sur l'<strong>absence du bien supposé suprême</strong>. Le théiste ne peut pas dire que l'absence de relation avec Dieu permet un bien supérieur, puisque cette relation est présentée comme le bien le plus élevé qui soit. Toute justification devra soutenir que le plus grand bien doit être retardé pour un bien plus grand encore — ce qui est, dans les termes de la position, difficile à écrire sans se contredire.</p>
+<p>Deuxième avantage : l'argument ne demande aucune quantification. Il suffit d'<strong>un seul</strong> non-croyant non résistant. Là où le problème du mal exige de montrer qu'il y a trop de souffrance, celui-ci ne demande qu'un cas.</p>
+
+<h4>Les réponses, par ordre de sérieux</h4>
+<p><strong>La distance épistémique</strong> — ta position. Hick, dans <em>Evil and the God of Love</em> (1966), soutient qu'une évidence écrasante de Dieu abolirait l'espace dans lequel une réponse libre est possible : il faut une ambiguïté du monde pour que la foi soit un acte et non une constatation. Michael Murray durcit l'argument : si l'existence de Dieu était manifeste, la motivation morale serait submergée par l'intérêt prudentiel — on serait bon par calcul.</p>
+<p>La réponse de Schellenberg est frontale, et c'est elle qu'il faut que tu encaisses. <strong>Croire que quelqu'un existe n'ôte rien à la liberté de le refuser.</strong> Un enfant sait que son père existe et peut lui tourner le dos toute sa vie. La croyance n'est pas la soumission ; la littérature biblique elle-même suppose des êtres qui savent et refusent. Si la liberté exigeait l'ignorance de l'existence de l'autre, aucune relation humaine ne serait libre.</p>
+<p><strong>Le théisme sceptique</strong> — Wykstra, Bergmann. Nous ne sommes pas en position d'évaluer les raisons d'un esprit infini ; de notre incapacité à voir un motif, il ne suit pas qu'il n'y en ait pas. C'est logiquement irréprochable, et le prix est élevé : le même mouvement interdit toute inférence théologique positive, et détruit par exemple les arguments du dessein.</p>
+<p><strong>Paul Moser</strong>, et c'est à mon avis la meilleure réponse. Il distingue la connaissance de spectateur et la connaissance filiale : Dieu ne se montre pas à l'enquête neutre, parce que ce qui est visé n'est pas un assentiment propositionnel mais une transformation de la volonté. La dissimulation est alors <em>intentionnelle et pédagogique</em> — elle filtre, non par caprice, mais parce que l'objet ne se livre qu'à qui est prêt à être changé par lui. L'objection : cela redéfinit la non-croyance non résistante hors d'existence par définition, et rend la thèse invérifiable.</p>
+<p><strong>Nier la prémisse quatre</strong> — personne n'est réellement non résistant. C'est la lecture de l'épître aux Romains, reprise par Calvin avec le <em>sensus divinitatis</em> et par Plantinga : la conscience de Dieu est innée et le péché l'étouffe. Position cohérente, et empiriquement très coûteuse : elle oblige à soutenir que tout chercheur sincère se trompe sur lui-même, ce qui ne se discute plus.</p>
+<p><strong>Les biens du doute</strong> — Dougherty, Poston : l'ambiguïté permet des biens propres, la quête, la confiance sans preuve, la solidarité des incertains. Réponse : ces biens sont réels et il faudrait montrer qu'ils excèdent le bien de la relation elle-même.</p>
+
+<h4>La prémisse que personne n'attaque, et qu'il faudrait attaquer</h4>
+<p>Le maillon faible n'est pas là où on le cherche habituellement. C'est la <strong>prémisse deux</strong> : la relation exige-t-elle la croyance ?</p>
+<p>Schellenberg l'estime évidente, et elle ne l'est pas tout à fait. On peut soutenir qu'une relation existe sans être reconnue — l'enfant adopté entretient un rapport réel avec un parent qu'il ignore. Surtout, on peut distinguer la <em>croyance</em> de la <strong>foi</strong> comprise comme un engagement pratique sous incertitude, position développée par Robert Audi et par les théoriciens de la <em>propositional faith</em> : on peut agir avec confiance sans assentiment doxastique, comme on peut miser sur un associé sans certitude. Si la foi n'exige pas la croyance, la prémisse deux tombe, et l'argument avec elle.</p>
+<p>Notons au passage l'appui que l'argument emprunte à Locke, dont tu as la lecture : la croyance n'est pas volontaire. C'est ce qui rend la non-croyance non coupable, donc non résistante, donc inexplicable. Les deux textes tiennent ensemble : la même prémisse sert à fonder la tolérance chez l'un et à réfuter l'existence de Dieu chez l'autre.</p>
+
+<h4>Comment t'en servir</h4>
+<p>Trois remarques de pratique.</p>
+<p><strong>Un.</strong> Si tu soutiens « Dieu veut un choix libre », on te répondra que la croyance n'est pas le choix. Anticipe-le : la version défendable de ta position n'est pas que l'évidence abolirait la liberté, mais qu'elle <em>modifierait la nature</em> de l'adhésion — ce qui est une thèse sur la qualité de la relation, non sur sa possibilité. C'est plus étroit, et c'est tenable.</p>
+<p><strong>Deux.</strong> L'argument est plus propre que celui du mal parce qu'il ne demande pas de pesée. Dans un débat, c'est un avantage décisif : il n'y a rien à quantifier, donc rien à noyer.</p>
+<p><strong>Trois.</strong> Le point vraiment intéressant n'est ni pour ni contre. C'est que les deux camps partagent une prémisse massive et non discutée : que le rapport à Dieu est de type <em>relationnel et personnel</em>. Un aristotélicien, un déiste ou un bouddhiste n'y sont pas engagés, et l'argument ne les atteint pas. Comme souvent, la force d'une objection mesure l'étroitesse de la cible qu'elle suppose.</p>
+`,
+question: "Essaie de décrire précisément ce que serait, pour toi, une évidence suffisante de l'existence de Dieu. Si tu n'arrives pas à l'écrire, l'argument de Schellenberg perd sa prise sur toi — et si tu y arrives, demande-toi pourquoi elle serait incompatible avec une réponse libre.",
+plus: "J. L. Schellenberg, <em>Divine Hiddenness and Human Reason</em> (1993), et <em>The Hiddenness Argument</em> (2015) pour la version courte · John Hick, <em>Evil and the God of Love</em> (1966), sur la distance épistémique · Paul Moser, <em>The Elusive God</em> (2008) — la réponse la plus sérieuse · Daniel Howard-Snyder &amp; Paul Moser (dir.), <em>Divine Hiddenness: New Essays</em> (2002), les deux camps dans un même volume"
+},
+
+{
+id: "tk-dpi",
+titre: "DPI contre TVPI",
+sous: "Pourquoi le TRI a cessé de compter, comment on le fabrique, et quoi regarder à la place",
+note: "DPI contre TVPI, en lecture.",
+src: "Ta demande du 4 décembre 2026",
+min: 14,
+corps: `
+<p>Le déplacement des trois dernières années se résume à une phrase : <strong>les LP sont passés d'une métrique de taux à une métrique de caisse</strong>, parce qu'une métrique de taux se construit et qu'un virement bancaire ne se construit pas. Mais le DPI se fabrique aussi, par trois canaux, et c'est la partie que l'on dit moins.</p>
+
+<h4>Les trois leviers du TRI</h4>
+<p>Le TRI est sensible au calendrier, non au montant. Cela ouvre trois manœuvres parfaitement légales.</p>
+<p><strong>Les lignes de souscription.</strong> Le fonds tire sur une facilité de crédit, finance l'acquisition, et n'appelle le capital des LP que plus tard. Le TRI démarre son horloge à l'appel de fonds : décaler l'appel de six à douze mois relève mécaniquement le TRI sans toucher d'un centime au multiple. L'ILPA recommande depuis 2017 de présenter le TRI <em>avec et sans</em> la facilité ; ce n'est pas systématiquement fait.</p>
+<p>Le test, et tu peux le faire en dix minutes sur n'importe quel reporting : repositionne chaque appel de fonds à la date du tirage réel sur la facilité, recalcule, et lis l'écart. C'est l'effet de la ligne, isolé.</p>
+<p><strong>L'ordre des sorties.</strong> Une sortie rapide en début de vie ancre le TRI à un niveau que la suite ne peut quasiment plus déplacer, parce que les flux tardifs sont fortement actualisés. D'où une pathologie réelle de gouvernance : un gérant qui optimise son TRI a intérêt à sortir tôt, y compris d'un actif dont la valeur continue de croître.</p>
+<p>Chiffre-le, l'écart surprend. Sur un deal unique, le TRI est le multiple annualisé : <code>TRI = MOIC^(1/n) − 1</code>.</p>
+<p>Un 2,0x en 3 ans : 2^(1/3) − 1 = 1,2599 − 1 = <strong>26,0 %</strong>.<br>
+Un 3,0x en 7 ans : 3^(1/7) − 1 = 1,1699 − 1 = <strong>17,0 %</strong>.</p>
+<p>Le premier affiche neuf points de TRI de plus et rend une fois et demie moins d'argent. Un LP qui classe ses gérants au TRI récompense la vitesse et finance la seconde ligne de son compte de résultat avec la première.</p>
+<p><strong>La non-additivité.</strong> On ne fait pas la moyenne de deux TRI, et le TRI agrégé d'un portefeuille n'est pas celui de ses lignes. Tout tableau qui présente un TRI moyen par gérant est faux par construction ; seul le TRI des flux consolidés a un sens.</p>
+
+<h4>Ce que mesure vraiment le TVPI</h4>
+<p>TVPI = DPI + RVPI. La seconde composante est une <strong>opinion</strong>, celle du gérant sur la valeur d'actifs non cotés, encadrée par une politique de valorisation et un auditeur, et par définition non testée par le marché. Dans une période sans sorties, la part non réalisée gonfle, le TVPI tient, et le LP ne reçoit rien.</p>
+<p>C'est exactement la configuration post-2022 : allongement des durées de détention, marché des sorties ralenti, appels de fonds qui continuent, distributions qui ne viennent pas. Les LP se sont retrouvés en flux de trésorerie net négatif pendant plusieurs exercices, incapables de financer leurs nouveaux engagements avec le produit des anciens. D'où le basculement : la seule question devenue discriminante est <em>combien avez-vous rendu</em>, et le DPI a pris la place que le TRI occupait dans les présentations.</p>
+
+<h4>Les trois façons de fabriquer du DPI</h4>
+<p>C'est la partie qu'on omet quand on célèbre le retour du cash-on-cash. Le DPI est plus difficile à construire que le TRI, pas impossible.</p>
+<p><strong>Les financements adossés à la valeur du portefeuille.</strong> Le fonds emprunte contre sa NAV et distribue le produit. Le LP reçoit un virement, le DPI monte, aucun actif n'a été cédé : on a converti du non réalisé en distribution au moyen d'un levier logé au niveau du fonds. L'ILPA a publié en 2024 une guidance sur ces facilités qui recommande, notamment, le consentement du comité consultatif préalablement à toute facilité destinée à financer des distributions, et la communication de la taille, du coût, de la structure et des obligations pesant sur les LP.</p>
+<p><strong>Les véhicules de continuation.</strong> Le gérant vend un actif à un véhicule qu'il sponsorise lui-même : la cession est réelle juridiquement, le DPI du fonds d'origine augmente, et l'exposition économique au même actif demeure dans la famille. C'est le sujet de l'autre lecture.</p>
+<p><strong>Les recapitalisations à effet de levier.</strong> On réendette la participation pour verser un dividende. Même mécanique : distribution aujourd'hui, risque accru demain, DPI amélioré pour la levée du fonds suivant.</p>
+<p>Le test est le même dans les trois cas, et il tient en une question : <strong>le DPI est-il adossé à une cession à un tiers non affilié ?</strong> Si non, on lit un transfert de calendrier, pas une performance.</p>
+
+<h4>La bonne mesure : la comparaison au marché coté</h4>
+<p>La réponse technique à « ce gérant a-t-il créé de la valeur » n'est ni le TRI ni le DPI, c'est le <strong>PME</strong> : qu'aurait rapporté le même échéancier de flux investi dans un indice coté ?</p>
+<p>La version de Kaplan et Schoar (2005) est un simple rapport de deux sommes capitalisées à la date finale :</p>
+<p><code>PME = Σ [ D_t × (I_T / I_t) ] / Σ [ C_t × (I_T / I_t) ]</code></p>
+<p>où C_t sont les appels de fonds, D_t les distributions, I_t le niveau de l'indice à la date du flux, I_T à la date d'arrêté. Au-dessus de 1, le fonds a battu l'indice. Deux points de méthode qui font toute la différence : la <strong>NAV résiduelle doit être traitée comme une distribution terminale</strong>, sans quoi un fonds jeune paraît catastrophique ; et le choix de l'indice n'est pas neutre — un small cap français se compare mal au S&amp;P 500.</p>
+<p>Les formules prêtes à coller, avec dates en A, appels en B (positifs), distributions en C, niveau d'indice en D, et l'indice d'arrêté en <code>$D$2</code> :</p>
+<p><code>DPI &nbsp;=SOMME(C:C)/SOMME(B:B)</code><br>
+<code>RVPI &nbsp;=NAV/SOMME(B:B)</code><br>
+<code>TRI &nbsp;=TRI.PAIEMENTS(flux;dates)</code> — en anglais <code>=XIRR(...)</code>, les appels en négatif<br>
+<code>PME &nbsp;=SOMMEPROD(C2:C500*($D$2/D2:D500))/SOMMEPROD(B2:B500*($D$2/D2:D500))</code></p>
+<p>Et le <strong>Direct Alpha</strong> (Gredil, Griffiths et Stucke, 2014), qui donne la surperformance en points de pourcentage annuels plutôt qu'en ratio : capitalise chaque flux par <code>I_T/I_t</code>, puis prends le TRI de la série ainsi ajustée.</p>
+<p><code>=TRI.PAIEMENTS(flux_ajustés;dates)</code></p>
+<p>Le résultat se lit directement : 400 points de base signifient quatre points d'excès annuel sur l'indice retenu. C'est la métrique à présenter quand on te demande si la prime d'illiquidité a été payée.</p>
+
+<h4>Ce qu'il faut regarder, dans l'ordre</h4>
+<p><strong>Le DPI par millésime</strong>, jamais en agrégé — un DPI global mélange des fonds de 2012 et de 2022 et ne dit rien.</p>
+<p><strong>La source du DPI</strong> : cessions à des tiers, ou facilités, continuations et recapitalisations. Pose la question explicitement ; elle est légitime et la réponse est instructive, y compris quand elle tarde.</p>
+<p><strong>Le TVPI décomposé</strong>, avec l'âge moyen de la part non réalisée. Un RVPI élevé sur des actifs détenus depuis sept ans n'est pas la même chose qu'un RVPI élevé sur des actifs de deux ans.</p>
+<p><strong>Le PME et le Direct Alpha</strong>, sur un indice que tu choisis, pas celui du gérant.</p>
+<p><strong>Le TRI en dernier</strong>, et avec la correction de la ligne de souscription. Non parce qu'il est faux — il répond correctement à une question précise, celle du rendement temporel des flux — mais parce que c'est la métrique la plus facile à présenter sous son meilleur jour, et donc la moins informative sur celui qui te la présente.</p>
+`,
+question: "Prends un reporting de fonds que tu peux consulter. Calcule le DPI par millésime, puis demande d'où vient le DPI du millésime le plus flatteur. Si la réponse mélange des cessions, une facilité adossée à la NAV et un véhicule de continuation, tu viens d'apprendre à lire un track record.",
+plus: "Steven Kaplan &amp; Antoinette Schoar, « Private Equity Performance: Returns, Persistence, and Capital Flows », <em>Journal of Finance</em> (2005) — l'article du PME · Oleg Gredil, Barry Griffiths, Rüdiger Stucke, « Benchmarking Private Equity: The Direct Alpha Method » (2014) · ILPA, guidance sur les lignes de souscription (2017) et sur les facilités adossées à la NAV (2024) · Ludovic Phalippou, <em>Private Equity Laid Bare</em> — hostile, et techniquement solide sur les métriques"
+},
+
+{
+id: "tk-continuation",
+titre: "Vendre à soi-même",
+sous: "Les fonds de continuation : la machinerie du conflit d'intérêts, et ce que l'ILPA vient d'en dire",
+note: "Les fonds de continuation, en lecture.",
+src: "Ta demande du 4 décembre 2026",
+min: 15,
+corps: `
+<p>Un véhicule de continuation est une opération dans laquelle <strong>le gérant est des deux côtés de la table</strong> : il conseille le vendeur, qui est son propre fonds, sponsorise l'acheteur, qui est son nouveau véhicule, choisit l'actif transféré, influence le prix et négocie ses futures conditions économiques. Tout le reste — gouvernance, opinion d'équité, processus concurrentiel — consiste à rendre ce conflit supportable. Il ne se supprime pas.</p>
+<p>Et le calendrier est bon pour toi : l'<strong>ILPA a publié le 20 octobre 2026</strong> une refonte complète de sa doctrine, <em>Continuation Vehicles: Advancing Alignment Through Best Practices</em>, qui remplace la guidance de mai 2023. Tu arrives chez un investisseur de plateforme six semaines après la publication du texte qui sert désormais de référence aux LP. C'est à lire avant mars.</p>
+
+<h4>Le mécanisme</h4>
+<p>Le gérant transfère un ou plusieurs actifs du fonds arrivé en fin de vie vers un véhicule nouveau, financé par des acheteurs de secondaire. Les LP existants reçoivent une élection : <strong>sortir</strong> au prix de la transaction, ou <strong>rouler</strong> dans le nouveau véhicule.</p>
+<p>Les motifs légitimes existent, et il faut les reconnaître pour ne pas tout traiter comme suspect : la durée du fonds expire alors que la thèse d'investissement n'est pas achevée ; l'actif a besoin de capital pour une acquisition que le fonds ne peut plus financer ; le marché des sorties est fermé et une vente forcée détruirait de la valeur. L'ILPA formule désormais cela comme une exigence : un véhicule de continuation doit être une <strong>solution délibérée, et non l'option de sortie par défaut</strong>.</p>
+<p>Les motifs moins avouables existent aussi : produire du DPI avant la levée du fonds suivant, conserver l'actif vitrine, et faire cristalliser du carried interest sur une cession dont on fixe soi-même le prix.</p>
+
+<h4>Les cinq points où le conflit se loge</h4>
+<p><strong>Le prix.</strong> Il est négocié par celui qui détermine aussi la valorisation de référence. Une transaction conclue à la NAV valide commodément la marque — raisonnement circulaire. La question utile n'est donc pas l'écart au dernier mark mais : <em>combien d'acheteurs tiers ont-ils réellement soumis un prix, et sur quelle information ?</em></p>
+<p><strong>La sélection de l'actif.</strong> Lecture en deux temps. Si le gérant déplace son meilleur actif, les LP sortants cèdent l'essentiel du potentiel restant. S'il déplace un actif en difficulté, les acheteurs héritent du problème. Dans les deux cas, le choix est un signal — et il est exploitable.</p>
+<p><strong>Le carried interest.</strong> Le point le plus matériel, et le moins discuté en public. Si le gérant encaisse son carry sur l'opération, il réalise une rémunération de performance sur une vente à lui-même. L'ILPA, dans la version finale d'octobre, recommande qu'une <strong>part significative et substantielle du carry cristallisé soit roulée</strong> dans le nouveau véhicule — formulation plus souple que le projet mis en consultation, qui demandait la totalité. L'assouplissement est lui-même une information sur le rapport de forces.</p>
+<p><strong>Les conditions du nouveau véhicule.</strong> Nouvelle base de frais, nouveau hurdle, parfois un carry en paliers, parfois un avantage tarifaire pour qui roule. L'ILPA maintient le principe de 2023 : les LP qui roulent doivent être <strong>économiquement pas plus mal traités</strong> que si l'opération n'avait pas eu lieu.</p>
+<p><strong>L'option par défaut.</strong> Décisif, et purement comportemental : que devient le LP qui ne répond pas ? L'ILPA tranche — il doit être <strong>traité comme vendeur, et ne jamais être contraint de rouler</strong>. Un défaut réglé sur le roll transformerait le silence en engagement.</p>
+
+<h4>Ce que la guidance d'octobre 2026 exige concrètement</h4>
+<p>C'est la partie opérationnelle, et c'est celle qui te servira si tu dois instruire un dossier.</p>
+<p>Le texte abandonne l'approche « se conformer ou expliquer » du projet au profit de bonnes pratiques fondées sur des principes. Il reste <strong>non contraignant</strong> — c'est de la doctrine d'association de LP, pas du droit — et son poids est celui d'une norme de marché : un gérant qui s'en écarte matériellement devra expliquer comment il a traité les préoccupations de ses LP. L'ILPA précise d'ailleurs qu'une opération ne suivant pas l'ensemble des pratiques n'est pas en soi le signe d'un processus défaillant.</p>
+<p>Les éléments chiffrés, qui sont ceux qu'on vérifie en premier :</p>
+<p><strong>Le délai d'examen</strong> : au moins <strong>20 jours ouvrés francs</strong> après réception du dossier d'élection final, davantage pour les opérations complexes. Un délai plus court est l'anomalie la plus facile à repérer dans un processus.</p>
+<p><strong>Le préavis au comité consultatif</strong> : au moins <strong>10 jours ouvrés</strong> avant la réunion formelle de levée des conflits, sauf renonciation mutuelle.</p>
+<p><strong>Le document d'information</strong> : le modèle de communication de l'ILPA, ou son équivalent, remis <em>avant</em> l'ouverture de la période d'élection, avec accès à une salle de données.</p>
+<p>Et les éléments qualitatifs : engagement précoce des LP, communication complète des conflits, <strong>validation indépendante du prix</strong>, standardisation de l'information d'élection, transparence sur les frais, les coûts et l'économie de l'opération.</p>
+<p>Sur la validation du prix, un rappel juridique utile. La SEC avait imposé, dans ses règles sur les conseillers de fonds privés adoptées en août 2023, l'obtention d'une opinion d'équité ou de valorisation pour toute opération secondaire menée par le gérant. La Cour d'appel du cinquième circuit a <strong>annulé ces règles dans leur intégralité le 5 juin 2024</strong>, pour excès de pouvoir réglementaire. L'obligation américaine n'existe donc plus ; la pratique a largement conservé l'opinion, mais par usage, pas par contrainte — et il faut garder en tête ce qu'une telle opinion est : un document commandé par la partie en conflit, qui conclut presque toujours que le prix se situe dans une fourchette acceptable.</p>
+
+<h4>Les questions à poser, dans l'ordre</h4>
+<p>Si tu dois instruire un dossier côté LP, voilà la séquence. Elle vaut mieux qu'une opinion.</p>
+<p><strong>Un. Pourquoi cet actif, et pourquoi maintenant ?</strong> Si la réponse est « la durée du fonds expire », le gérant t'a dit que c'est une sortie par défaut, ce que la guidance exclut.</p>
+<p><strong>Deux. Qui a fixé le prix, et contre quoi ?</strong> Combien de contreparties tierces sollicitées, combien ont remis une offre, et le processus a-t-il eu lieu avant ou après que le gérant a choisi de sponsoriser lui-même le véhicule.</p>
+<p><strong>Trois. Que devient le carry du fonds d'origine ?</strong> Cristallisé et encaissé, cristallisé et roulé, ou reporté. C'est la question qui mesure l'alignement, et la réponse tient en une phrase.</p>
+<p><strong>Quatre. Les conditions du roll sont-elles celles du statu quo ?</strong> Sinon, l'option « rouler » n'est pas la continuation de ton investissement, c'est un nouvel investissement présenté comme une continuation.</p>
+<p><strong>Cinq. Quel est le traitement du silence ?</strong></p>
+<p><strong>Six. Qu'advient-il du reste du fonds ?</strong> Un véhicule de continuation sur l'actif de qualité laisse aux LP sortants un portefeuille résiduel appauvri, et c'est rarement présenté ainsi.</p>
+
+<h4>L'argument favorable, dans sa meilleure version</h4>
+<p>Il faut le prendre au sérieux, sinon tu passeras pour un sceptique de principe en comité.</p>
+<p>Le véhicule de continuation résout un vrai défaut de conception du fonds fermé : une durée contractuelle arbitraire, décidée dix ans plus tôt, impose de vendre à une date qui n'a aucune raison de coïncider avec le moment optimal de cession. Le véhicule décorrèle l'horizon de l'actif de l'horizon du fonds, et offre en outre de la liquidité à un LP qui en a besoin sans contraindre celui qui n'en veut pas. Le choix est réel, et un LP qui roule à conditions inchangées n'a rien perdu.</p>
+<p>La réponse n'est pas de nier cela, mais de constater que <strong>tous ces bénéfices supposent un prix juste</strong>, et que le prix est fixé dans le seul segment du marché où l'acheteur et le vendeur ont le même conseil. C'est pourquoi l'intégralité du débat, et l'intégralité de la guidance, porte sur le processus plutôt que sur le principe. Le principe est défendable ; la vérification est tout.</p>
+`,
+question: "Un gérant te présente une continuation à la NAV, avec une opinion d'équité favorable, un délai d'élection de douze jours ouvrés et un carry cristallisé encaissé. Trois de ces quatre éléments s'écartent de la doctrine ILPA d'octobre 2026. Identifie-les, et dis lequel des trois tu soulèverais en premier en comité.",
+plus: "ILPA, <em>Continuation Vehicles: Advancing Alignment Through Best Practices</em> (20 octobre 2026) — le texte de référence, à lire en entier · ILPA, <em>Continuation Funds: Considerations for Limited Partners and General Partners</em> (mai 2023), pour mesurer ce qui a bougé · SEC Private Fund Adviser Rules (août 2023), annulées par le cinquième circuit le 5 juin 2024 · ILPA, guidance sur les facilités adossées à la NAV (2024), l'autre fabrique de DPI"
 }
 
 ];
