@@ -349,6 +349,15 @@ window.REGLES = [
 {id:"connexion", type:"regle", mot:"connexion, mais connecter", nat:"orthographe", reg:"courant",
  def:"Le nom s'écrit avec un <b>x</b> : connexion. Le verbe avec <b>ct</b> : connecter, déconnecter.",
  hist:"Le x du nom vient directement du latin <i>connexio</i> ; le verbe, lui, a été refait sur <i>connectere</i>. Même partage pour <b>réflexion</b> / <b>refléter</b> et <b>flexion</b> / <b>fléchir</b>.",
- ex:"Une <b>connexion</b> instable. · Il faut se <b>connecter</b>.<br>Une <b>réflexion</b> intéressante. · Cela <b>reflète</b> bien la situation."}
+ ex:"Une <b>connexion</b> instable. · Il faut se <b>connecter</b>.<br>Une <b>réflexion</b> intéressante. · Cela <b>reflète</b> bien la situation."},
+{id:"ancrer", type:"regle", mot:"ancrer ou encrer", nat:"orthographe", reg:"courant",
+ def:"<b>Ancrer</b> : fixer, enraciner — de l'ancre du navire. <b>Encrer</b> : enduire d'encre.",
+ hist:"Deux mots sans rapport, que seul l'oral confond. <b>Ancrer</b> vient de l'<i>ancre</i>, du latin <i>ancora</i> ; tous les sens figurés en dérivent — une conviction ancrée, un prix d'ancrage, l'ancrage d'une monnaie. <b>Encrer</b> vient de l'<i>encre</i>, du grec <i>enkauston</i>, et ne sort guère de l'imprimerie. Mnémotechnique : s'il n'y a pas d'encre dans la phrase, c'est un <b>a</b>.",
+ ex:"Une habitude solidement <b>ancrée</b>.<br>L'<b>ancrage</b> du taux de change sur le dollar.<br>Le rouleau est mal <b>encré</b>."},
+
+{id:"tempsautre", type:"regle", mot:"de temps à autre", nat:"expression", reg:"soutenu",
+ def:"S'écrit au <b>singulier</b> : « de temps à autre », sans s. La forme « de temps à autres » est fautive.",
+ hist:"<i>Autre</i> y est un pronom indéfini singulier reprenant <i>temps</i> : d'un temps à un autre temps. Le pluriel vient par contagion de <b>de temps en temps</b>, où le mot est répété, et de <b>d'autres fois</b>. Même logique pour <b>de part et d'autre</b> et <b>l'un et l'autre</b>, qui restent au singulier.",
+ ex:"Il relit ses notes <b>de temps à autre</b>.<br>Mais : <b>de temps en temps</b>, <b>par moments</b>, <b>à l'occasion</b>."}
 
 ];

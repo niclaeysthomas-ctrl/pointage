@@ -474,6 +474,154 @@ window.MOTS = [
 {id:"beotien", mot:"béotien", nat:"nom et adj.", reg:"soutenu",
  def:"Un profane, un esprit lourd et sans culture dans un domaine donné.",
  hist:"De la <b>Béotie</b>, région voisine de l'Attique. Les Athéniens en avaient fait le pays des rustres — on accusait l'air épais de la plaine d'alourdir les esprits. La Béotie a pourtant produit Hésiode, Pindare et Plutarque, soit un poids littéraire supérieur à celui de bien des cités moqueuses. Le mépris de voisinage ne s'embarrasse pas des faits.",
- ex:"Béotien en peinture, et prêt à l'admettre, ce qui est déjà la moitié du chemin."}
+ ex:"Béotien en peinture, et prêt à l'admettre, ce qui est déjà la moitié du chemin."},
+{id:"akrasia", mot:"akrasia", nat:"nom féminin", reg:"philosophie",
+ def:"L'état de celui qui agit contre son propre jugement : savoir ce qu'il faut faire, le vouloir, et faire autre chose.",
+ hist:"Du grec <i>ἀκρασία</i>, « absence de pouvoir sur soi », de <i>a-</i> privatif et <i>kratos</i>, la force. Platon, dans le <b>Protagoras</b>, nie que la chose soit possible : personne ne fait le mal volontairement, l'apparente faiblesse n'est qu'une ignorance du meilleur. Aristote lui répond au livre VII de l'<b>Éthique à Nicomaque</b> en distinguant savoir et savoir disponible : l'incontinent possède la bonne règle mais ne l'a pas sous la main au moment d'agir. Donald Davidson a relancé le problème en 1970 — comment un agent peut-il choisir ce qu'il juge pire ?",
+ ex:"Reporter la révision pour la quatrième fois n'est pas de la paresse, c'est un cas d'école d'akrasia."},
+
+{id:"neurasthenie", mot:"neurasthénie", nat:"nom féminin", reg:"philosophie",
+ def:"Épuisement nerveux : fatigue chronique, irritabilité, incapacité à soutenir un effort, sans lésion identifiée.",
+ hist:"Forgé en 1869 par le médecin américain <b>George Miller Beard</b>, qui en fit la maladie de la modernité dans <i>American Nervousness</i> (1881) : le télégraphe, les horaires et la presse épuisaient un capital nerveux limité. Diagnostic mondain pendant un demi-siècle, il disparaît du DSM américain en 1980, survit dans la classification internationale des maladies et reste longtemps un diagnostic courant en Chine sous le nom de <i>shenjing shuairuo</i>. Un cas d'école de maladie dont l'existence dépend de la culture qui la nomme.",
+ ex:"Il décrit un épuisement que son médecin aurait appelé neurasthénie en 1900 et burn-out aujourd'hui."},
+
+{id:"ataraxie", mot:"ataraxie", nat:"nom féminin", reg:"philosophie",
+ def:"Absence de trouble de l'âme : la tranquillité obtenue non par la satisfaction des désirs mais par leur extinction.",
+ hist:"Du grec <i>ataraxia</i>, de <i>a-</i> privatif et <i>tarassein</i>, troubler. C'est la fin suprême pour deux écoles opposées : les <b>épicuriens</b> y parviennent en supprimant les craintes sans objet — celle des dieux, celle de la mort ; les <b>sceptiques</b> de Pyrrhon en suspendant tout jugement, puisque c'est l'opinion, non la chose, qui agite. Épicure l'associe à l'<b>aponie</b>, l'absence de douleur du corps : les deux réunies suffisent au plaisir, qu'il définit donc par la soustraction.",
+ ex:"Une ataraxie de façade, qui tient jusqu'à ce que le téléphone sonne."},
+
+{id:"hubris", mot:"hubris", nat:"nom féminin", reg:"philosophie",
+ def:"La démesure de celui qui oublie sa condition : non l'orgueil intime, mais l'excès qui humilie autrui ou défie l'ordre.",
+ hist:"Du grec <i>ὕβρις</i>. À Athènes ce n'était pas une métaphore morale mais un <b>délit poursuivable</b> : la <i>graphē hybreōs</i> visait l'outrage délibéré infligé à autrui pour le rabaisser. La tragédie en fait le ressort des chutes, avec <b>némésis</b> pour contrepartie — le châtiment qui rétablit la mesure. Le mot a été repris par la finance et le management pour désigner le dirigeant que ses succès rendent sourd.",
+ ex:"L'hubris du troisième build-up, celui qu'on fait parce que les deux premiers ont marché."},
+
+{id:"maieutique", mot:"maïeutique", nat:"nom féminin", reg:"philosophie",
+ def:"L'art d'amener autrui à formuler lui-même ce qu'il savait sans le savoir, par le seul jeu des questions.",
+ hist:"Du grec <i>maieutikē</i>, « art de l'accouchement ». Socrate file la métaphore dans le <b>Théétète</b> : il n'enseigne rien, il délivre — et la tradition rapporte que sa mère Phénarète était sage-femme. L'image a un revers qu'on oublie : la sage-femme vérifie aussi que l'enfant est viable, et Socrate reconnaît qu'une partie de son travail consiste à faire constater des fausses couches. En français, le mot désigne aussi, tout simplement, l'obstétrique.",
+ ex:"Un entretien bien mené est maïeutique : le candidat s'entend dire ce qu'il n'avait pas prévu de dire."},
+
+{id:"anamnese", mot:"anamnèse", nat:"nom féminin", reg:"philosophie",
+ def:"Remémoration : chez Platon, la réminiscence d'un savoir que l'âme possédait avant de naître.",
+ hist:"Du grec <i>anamnēsis</i>, rappel du souvenir. Dans le <b>Ménon</b>, Socrate fait démontrer un théorème à un jeune esclave qui n'a jamais appris la géométrie, et en conclut qu'apprendre est se souvenir. L'argument est le pivot de la théorie des Idées, et il reste l'un des rares arguments platoniciens construits comme une expérience. Le mot a deux autres vies : liturgique, pour le rappel du sacrifice, et médicale, où l'anamnèse est l'histoire du patient recueillie avant l'examen.",
+ ex:"Il appelle intuition ce qui n'est qu'une anamnèse : il a lu la réponse il y a six mois."},
+
+{id:"epoche", mot:"épochè", nat:"nom féminin", reg:"philosophie",
+ def:"La suspension du jugement : ne pas conclure, délibérément, faute de raison décisive de pencher d'un côté.",
+ hist:"Du grec <i>epochē</i>, arrêt, halte. Pour les sceptiques, c'est la conséquence de l'équivalence des arguments contraires, et le chemin vers l'ataraxie. <b>Husserl</b> lui donne un second sens au XX<sup>e</sup> siècle : la mise entre parenthèses de la question de l'existence du monde, pour décrire ce qui apparaît sans trancher sur ce qui est. Deux gestes différents sous un même mot — l'un renonce à savoir, l'autre diffère la question pour mieux voir.",
+ ex:"Sur ce dossier, une épochè assumée vaut mieux qu'une conviction empruntée au dernier qui a parlé."},
+
+{id:"phronesis", mot:"phronèsis", nat:"nom féminin", reg:"philosophie",
+ def:"La sagesse pratique : la capacité de juger ce qu'il convient de faire ici, dans ce cas-ci, qu'aucune règle ne donne d'avance.",
+ hist:"Du grec <i>φρόνησις</i>, traduit en latin par <i>prudentia</i>. Aristote, au livre VI de l'<b>Éthique à Nicomaque</b>, la distingue soigneusement de la <i>sophia</i>, qui porte sur les choses nécessaires et invariables, et de la <i>technē</i>, qui sait fabriquer. La phronèsis porte sur le contingent, ne s'enseigne pas, et s'acquiert par l'expérience — ce qui explique qu'Aristote la refuse aux jeunes gens, même brillants. Gadamer l'a remise au centre pour penser le jugement là où le calcul ne suffit pas.",
+ ex:"Le modèle donne le prix ; la phronèsis dit s'il faut faire l'offre."},
+
+{id:"conatus", mot:"conatus", nat:"nom masculin", reg:"philosophie",
+ def:"L'effort par lequel chaque chose tend à persévérer dans son être.",
+ hist:"Du latin <i>conatus</i>, effort, de <i>conari</i>, s'efforcer. Présent chez Hobbes et Descartes, le terme devient central dans l'<b>Éthique</b> de Spinoza : toute chose, « autant qu'il est en elle », s'efforce de persévérer dans son existence, et cet effort constitue son essence actuelle. D'où une redéfinition du désir : il n'est pas manque mais puissance, et la vertu n'est rien d'autre que ce conatus bien compris. Nietzsche reprochera à Spinoza de s'être arrêté à la conservation là où il voyait de l'expansion.",
+ ex:"Le conatus d'une organisation, c'est ce qui fait qu'un comité créé pour six mois existe encore dix ans après."},
+
+{id:"qualia", mot:"qualia", nat:"nom masculin pluriel", reg:"philosophie",
+ def:"Les propriétés qualitatives vécues d'une expérience : l'effet que ça fait, et qu'aucune description physique ne semble capturer.",
+ hist:"Du latin <i>qualis</i>, « de quelle sorte ». Le terme est fixé dans ce sens par <b>C. I. Lewis</b> en 1929. Thomas Nagel en donne la formule canonique en 1974 — « quel effet cela fait-il d'être une chauve-souris ? » — et Chalmers en tire le <b>problème difficile</b> de la conscience : on peut expliquer toutes les fonctions cognitives et n'avoir toujours rien dit sur le vécu. Dennett tient au contraire le concept pour une illusion théorique, un reste de dualisme déguisé en donnée.",
+ ex:"Le modèle prédit son comportement sans rien dire de ses qualia, et c'est exactement l'objection."},
+
+{id:"supererogatoire", mot:"surérogatoire", nat:"adjectif", reg:"philosophie",
+ def:"Qui est bon sans être dû : l'acte qu'on loue de l'avoir fait, sans pouvoir reprocher de ne pas le faire.",
+ hist:"Du latin <i>supererogare</i>, « dépenser au-delà », verbe tiré de la parabole du bon Samaritain dans la Vulgate. La théologie catholique en avait fait les <b>œuvres de surérogation</b>, excédant le précepte et constituant un mérite — ce que la Réforme a rejeté avec force. Le concept rentre en philosophie morale par un article de <b>J. O. Urmson</b> en 1958, « Saints and Heroes », qui reproche aux théories reçues de ne connaître que l'obligatoire, le permis et l'interdit, sans place pour l'héroïsme.",
+ ex:"Relire le mémoire d'un camarade un dimanche soir est surérogatoire : méritoire, et nullement exigible."},
+
+{id:"acedie", mot:"acédie", nat:"nom féminin", reg:"philosophie",
+ def:"Le dégoût de ce qu'on a pourtant choisi : une torpeur sans tristesse franche, qui vide l'effort de son sens.",
+ hist:"Du grec <i>akēdia</i>, « absence de soin ». <b>Évagre le Pontique</b> la place parmi les huit pensées mauvaises des moines et la surnomme le <b>démon de midi</b>, d'après un verset des Psaumes : elle frappe à l'heure où la journée n'avance plus, pousse à regarder par la fenêtre et à trouver sa cellule insupportable. Cassien la transmet à l'Occident, où elle finit absorbée dans la paresse — une perte, car l'acédie n'a rien de l'oisiveté : c'est l'activité devenue indifférente.",
+ ex:"Ce n'est pas une démotivation, c'est une acédie : il continue d'ouvrir le fichier chaque matin."},
+
+{id:"aufhebung", mot:"Aufhebung", nat:"nom féminin", reg:"philosophie",
+ def:"Chez Hegel, l'opération qui supprime une contradiction, en conserve le contenu et l'élève à un niveau supérieur — les trois sens à la fois.",
+ hist:"De l'allemand <i>aufheben</i>, qui signifie en langue courante aussi bien « abolir » que « conserver » et « soulever ». Hegel exploite cette ambiguïté comme une preuve que la langue pense : le dépassement n'anéantit pas ce qu'il dépasse, il l'intègre comme moment. Les traducteurs français ont tout essayé — <b>suppression</b>, <b>dépassement</b>, <b>sursumption</b>, et la <b>relève</b> proposée par Derrida — sans jamais rendre les trois sens ensemble.",
+ ex:"Ni l'un ni l'autre des deux modèles : une Aufhebung, s'il faut être prétentieux, ou un compromis, s'il faut être clair."},
+
+{id:"dasein", mot:"Dasein", nat:"nom masculin", reg:"philosophie",
+ def:"Chez Heidegger, l'étant que nous sommes, caractérisé par le fait que son propre être lui est en question.",
+ hist:"De l'allemand <i>Dasein</i>, qui veut dire simplement « existence » dans la langue ordinaire, et que Heidegger relit littéralement : <i>da-sein</i>, être-le-là. <b>Être et Temps</b> (1927) refuse de partir de la conscience ou du sujet, parce que ces notions supposent déjà un rapport théorique au monde ; le Dasein est d'abord engagé dans des occupations, et c'est la panne, l'outil cassé, qui lui fait apparaître le monde comme tel.",
+ ex:"On traduit parfois le Dasein par « être-là », ce qui escamote le point : le là n'est pas un lieu où il se trouve, c'est sa manière d'être."},
+
+{id:"weltanschauung", mot:"Weltanschauung", nat:"nom féminin", reg:"philosophie",
+ def:"Vision du monde : l'ensemble cohérent de présupposés à partir desquels quelqu'un interprète tout le reste, et qu'il ne discute pas.",
+ hist:"Mot allemand composé de <i>Welt</i>, le monde, et <i>Anschauung</i>, l'intuition ou la vue. Il apparaît chez Kant dans un sens littéral de perception sensible du monde ; c'est au XIX<sup>e</sup> siècle qu'il prend son sens moderne, et <b>Dilthey</b> en fait un concept central en soutenant que les systèmes philosophiques sont l'expression de visions du monde irréductibles les unes aux autres. D'où une difficulté qui ne l'a jamais quitté : si tout est Weltanschauung, la thèse elle-même en est une.",
+ ex:"Vous ne divergez pas sur le taux d'actualisation, vous divergez de Weltanschauung — l'un pense que le risque se mesure, l'autre non."},
+
+{id:"solipsisme", mot:"solipsisme", nat:"nom masculin", reg:"philosophie",
+ def:"La thèse selon laquelle seul mon esprit existe avec certitude, le reste n'étant qu'un contenu de mes représentations.",
+ hist:"Du latin <i>solus ipse</i>, « moi seul ». Personne ne l'a jamais vraiment soutenu, et c'est tout son intérêt : c'est une position <b>irréfutable et inhabitable</b>, qui sert de borne aux théories de la connaissance. Toute philosophie partant du sujet doit expliquer comment elle en sort. Wittgenstein en fait le point aveugle du <i>Tractatus</i>, puis construit dans les <b>Recherches</b> un argument contre la possibilité d'un langage privé — une langue que je serais seul à comprendre ne serait pas une langue.",
+ ex:"Un solipsisme de salle de marché : le marché n'existe que dans la mesure où il confirme sa position."},
+
+{id:"eudemonisme", mot:"eudémonisme", nat:"nom masculin", reg:"philosophie",
+ def:"Doctrine qui fait du bonheur, entendu comme vie accomplie, la fin de l'action morale.",
+ hist:"Du grec <i>eudaimonia</i>, littéralement « avoir un bon démon », un bon génie tutélaire. La traduction par « bonheur » est la source d'un malentendu tenace : chez Aristote il ne s'agit pas d'un état agréable mais d'une <b>activité</b>, l'exercice accompli de ce qui nous est propre sur une vie entière — raison pour laquelle on ne peut juger personne heureux avant la fin. Les traducteurs anglais préfèrent désormais <i>flourishing</i>, et la distinction oppose l'eudémonisme à l'<b>hédonisme</b>, qui ne mesure que le plaisir éprouvé.",
+ ex:"Un poste bien payé qui n'exerce rien de ce qu'il sait faire : un problème eudémoniste, pas financier."},
+
+{id:"deontologie", mot:"déontologie", nat:"nom féminin", reg:"philosophie",
+ def:"Morale du devoir : ce qui rend un acte juste tient à sa conformité à une règle, non à ses conséquences.",
+ hist:"Du grec <i>to deon</i>, ce qui convient, ce qui est dû. Ironie de l'histoire des mots : le terme a été forgé par <b>Bentham</b>, le père de l'utilitarisme, dans un ouvrage posthume de 1834 — et dans un sens tout autre. C'est C. D. Broad qui fixe en 1930 l'opposition devenue standard entre théories <b>déontologiques</b> et <b>téléologiques</b>. En français, le mot a pris en outre un sens professionnel que l'anglais ne connaît pas : la déontologie est le code de conduite d'un métier.",
+ ex:"L'objection est déontologique : le résultat serait meilleur, et le moyen reste exclu."},
+
+{id:"hermeneutique", mot:"herméneutique", nat:"nom féminin", reg:"philosophie",
+ def:"La théorie de l'interprétation : non la recherche du sens caché, mais l'étude des conditions qui rendent la compréhension possible.",
+ hist:"Du grec <i>hermēneuein</i>, interpréter, traduire — que la tradition rapproche d'<b>Hermès</b>, messager des dieux, rapprochement que les linguistes tiennent pour incertain. D'abord technique d'exégèse des textes sacrés et juridiques, elle devient philosophie générale avec Schleiermacher, puis Dilthey, qui l'oppose à l'explication des sciences de la nature. <b>Gadamer</b> en tire en 1960 une thèse dérangeante : il n'y a pas de lecture sans préjugés, et c'est la tradition même qui rend la compréhension possible.",
+ ex:"Un désaccord herméneutique : vous lisez le même contrat et vous n'y voyez pas la même obligation."},
+
+{id:"enthymeme", mot:"enthymème", nat:"nom masculin", reg:"philosophie",
+ def:"Un raisonnement dont une prémisse reste tacite, parce que l'auditeur est censé la fournir lui-même.",
+ hist:"Du grec <i>enthymēma</i>, de <i>en thymō</i>, « dans l'esprit ». Aristote en fait, dans la <b>Rhétorique</b>, le syllogisme propre au discours public : il part du probable et laisse à l'auditoire le soin de combler le maillon manquant, ce qui le rend bien plus persuasif qu'une démonstration complète — on adhère mieux à ce qu'on a soi-même ajouté. C'est aussi pourquoi c'est l'outil favori de la mauvaise foi : la prémisse qu'on ne dit pas est celle qu'on n'aura pas à défendre.",
+ ex:"« Il a fait HEC, il saura gérer l'équipe » est un enthymème ; la prémisse implicite est fausse."},
+
+{id:"theodicee", mot:"théodicée", nat:"nom féminin", reg:"philosophie",
+ def:"La justification de Dieu : l'entreprise consistant à montrer que l'existence du mal est compatible avec celle d'un Dieu bon et tout-puissant.",
+ hist:"Mot fabriqué par <b>Leibniz</b> pour le titre de ses <i>Essais de théodicée</i> (1710), sur <i>theos</i>, Dieu, et <i>dikē</i>, la justice : il s'agit littéralement d'un procès où Dieu est défendu. La thèse — ce monde est le meilleur possible, le mal y étant la condition d'un bien supérieur — a été raillée par Voltaire après le tremblement de terre de Lisbonne. <b>Kant</b> a écrit en 1791 un texte sur l'échec de toutes les théodicées philosophiques, qui reste la critique la plus sèche du genre.",
+ ex:"Chaque restructuration produit sa théodicée interne : le mal était nécessaire, et le plan était bon."},
+
+{id:"apophatique", mot:"apophatique", nat:"adjectif", reg:"philosophie",
+ def:"Qui procède par négations : qui dit ce que son objet n'est pas, faute de pouvoir dire ce qu'il est.",
+ hist:"Du grec <i>apophasis</i>, négation. La <b>théologie négative</b>, dont le <i>Pseudo-Denys l'Aréopagite</i> est la source principale, soutient qu'aucun prédicat tiré du créé ne convient à Dieu : il n'est ni bon ni sage au sens où nous l'entendons, et le mieux qu'on puisse en dire est une suite de refus. Maïmonide tient la même position dans le judaïsme. L'opposé est la voie <b>cataphatique</b>, par affirmations — et la difficulté de l'apophatisme est de savoir ce qui reste quand on a tout retiré.",
+ ex:"Sa description du poste est purement apophatique : ni du conseil, ni de l'audit, ni vraiment de l'investissement."},
+
+{id:"paralogisme", mot:"paralogisme", nat:"nom masculin", reg:"philosophie",
+ def:"Un raisonnement faux commis de bonne foi — par opposition au sophisme, qui trompe à dessein.",
+ hist:"Du grec <i>paralogismos</i>, de <i>para-</i>, à côté, et <i>logos</i>, le raisonnement. La distinction ne porte pas sur la logique, identique dans les deux cas, mais sur l'<b>intention</b> : seul l'auteur sait de quel côté il est, ce qui rend l'accusation de sophisme toujours risquée. Kant donne au mot un sens technique en appelant <b>paralogismes de la raison pure</b> les illusions par lesquelles on croit démontrer l'existence de l'âme comme substance.",
+ ex:"Un paralogisme, probablement : il a confondu la corrélation et la cause sans chercher à tromper personne."},
+
+{id:"apodictique", mot:"apodictique", nat:"adjectif", reg:"philosophie",
+ def:"Qui est nécessairement vrai, et dont on peut établir qu'il ne pouvait pas être faux.",
+ hist:"Du grec <i>apodeixis</i>, démonstration. Kant classe les jugements selon trois modalités : <b>problématique</b> (il est possible que), <b>assertorique</b> (il est de fait que), <b>apodictique</b> (il est nécessaire que) — seule la troisième porte sur ce qui ne peut pas être autrement. Le mot s'emploie aussi, par glissement, pour un ton : parler de façon apodictique, c'est énoncer comme nécessaire ce qui n'est que probable.",
+ ex:"Un ton apodictique sur des hypothèses de croissance à cinq ans, ce qui est en soi un signal."},
+
+{id:"noumenal", mot:"nouménal", nat:"adjectif", reg:"philosophie",
+ def:"Qui relève de la chose telle qu'elle est en elle-même, indépendamment des conditions sous lesquelles nous pouvons la connaître.",
+ hist:"Du grec <i>nooumenon</i>, « ce qui est pensé ». Kant oppose le <b>phénomène</b>, l'objet tel qu'il nous apparaît dans l'espace, le temps et les catégories, au <b>noumène</b>, la chose en soi, dont nous devons admettre l'existence sans pouvoir rien en connaître. Le statut de cette notion a occupé un siècle de discussions : une chose dont on affirme l'existence tout en déclarant inconnaissable est-elle encore un concept utile, ou la trace d'une question mal posée ?",
+ ex:"Ce qui vaut vraiment l'entreprise reste nouménal ; ce qu'on observe est un prix."},
+
+{id:"teleologie", mot:"téléologie", nat:"nom féminin", reg:"philosophie",
+ def:"L'explication par la fin : rendre compte d'une chose par ce à quoi elle sert ou vers quoi elle tend.",
+ hist:"Forgé par <b>Christian Wolff</b> en 1728, sur le grec <i>telos</i>, la fin, le but. Aristote en faisait l'une des quatre causes, et la science moderne l'a bannie de la physique : une pierre ne tombe pas pour rejoindre le sol. Elle reste indispensable en biologie, où l'on ne peut rien dire du cœur sans dire à quoi il sert, et c'est le darwinisme qui a montré comment une apparente finalité peut résulter d'un processus sans intention. En morale, les théories téléologiques jugent les actes par leurs résultats.",
+ ex:"Une lecture téléologique de sa carrière : chaque étape prend l'air d'un plan, vue depuis l'arrivée."},
+
+{id:"reification", mot:"réification", nat:"nom féminin", reg:"philosophie",
+ def:"Le fait de traiter comme une chose ce qui est un rapport, un processus ou une abstraction.",
+ hist:"Du latin <i>res</i>, la chose. Marx en décrit le mécanisme sans le mot, avec le fétichisme de la marchandise : un rapport social entre producteurs prend l'apparence d'une propriété des objets échangés. <b>Lukács</b> en fait en 1923 le concept central de son analyse du capitalisme, sous le terme allemand <i>Verdinglichung</i>. L'opération est aussi un vice de raisonnement courant : parler du marché, de l'économie ou de l'État comme de sujets qui veulent et décident.",
+ ex:"« Le marché a sanctionné la publication » est une réification commode : quelques milliers d'ordres ont été passés."},
+{id:"immanent", mot:"immanent", nat:"adjectif", reg:"philosophie",
+ def:"Qui est contenu dans une chose et n'agit pas depuis l'extérieur — par opposition à transcendant.",
+ hist:"Du latin <i>immanere</i>, « demeurer dans ». Le couple structure toute la métaphysique occidentale : le Dieu de la tradition est transcendant, celui de <b>Spinoza</b> est immanent, puisqu'il se confond avec la nature — ce qui lui valut d'être lu comme athée. Le mot sert aussi hors théologie : une justice immanente est celle que la situation produit d'elle-même, sans juge, et une critique immanente juge une doctrine par ses propres principes au lieu de lui en opposer d'autres.",
+ ex:"Une critique immanente du modèle : on accepte ses hypothèses et on montre qu'il se contredit."},
+
+{id:"hypostase", mot:"hypostase", nat:"nom féminin", reg:"philosophie",
+ def:"Une réalité substantielle distincte ; par extension, l'opération qui transforme une abstraction en être autonome.",
+ hist:"Du grec <i>hypostasis</i>, « ce qui se tient dessous », le support. Le mot a été l'enjeu des conciles des IV<sup>e</sup> et V<sup>e</sup> siècles : la Trinité est dite <b>une substance en trois hypostases</b>, et l'imprécision du vocabulaire grec et latin sur ce point a produit des schismes durables. En usage philosophique courant, hypostasier est un reproche — tenir pour une chose ce qui n'est qu'un concept, erreur proche de la réification.",
+ ex:"Hypostasier « le consommateur » revient à prêter une volonté unique à soixante millions d'arbitrages."},
+
+{id:"performatif", mot:"performatif", nat:"adjectif", reg:"philosophie",
+ def:"Se dit d'un énoncé qui accomplit l'acte qu'il énonce au lieu de décrire un fait.",
+ hist:"Concept introduit par <b>J. L. Austin</b> dans <i>Quand dire, c'est faire</i> (1962) : « je promets », « la séance est ouverte », « je vous déclare unis » ne sont ni vrais ni faux, ils réussissent ou échouent — et leur réussite dépend de conditions institutionnelles, que les anglophones appellent <i>felicity conditions</i>. Celui qui déclare la séance ouverte doit en avoir le pouvoir. Le mot s'est banalisé au sens vague d'« autoréalisateur », qui n'est pas celui d'Austin.",
+ ex:"La signature est performative : elle ne constate pas l'engagement, elle le crée."}
 
 ];
