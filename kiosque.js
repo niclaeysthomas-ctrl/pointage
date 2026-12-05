@@ -51,7 +51,7 @@ const KIO_SITES=[
   {id:"philbites",r:"philo", nom:"Philosophy Bites",       u:"https://philosophybites.com/",               d:"15 minutes, un philosophe, une idée", l:"en", acc:"libre"},
   {id:"cairn",    r:"philo", nom:"Cairn.info",             u:"https://www.cairn.info/",                    d:"les revues françaises de sciences humaines", l:"fr", acc:"partiel"},
   {id:"philomag", r:"philo", nom:"Philosophie Magazine",   u:"https://www.philomag.com/",                  d:"la philo dans l'actualité, niveau grand public", l:"fr", acc:"partiel"},
-  {id:"chemins",  r:"philo", nom:"Les Chemins de la philo",u:"https://www.radiofrance.fr/franceculture/podcasts/les-chemins-de-la-philosophie", d:"France Culture — un auteur par semaine", l:"fr", acc:"libre"},
+  {id:"chemins",  r:"philo", nom:"Avec philosophie",       u:"https://www.radiofrance.fr/franceculture/podcasts/avec-philosophie", d:"France Culture, 4 émissions par semaine (ex-Chemins de la philosophie)", l:"fr", acc:"libre"},
 
   /* ---- 💼 finance, private equity, M&A ---- */
   {id:"cfnews",   r:"finance", nom:"CFNEWS",               u:"https://www.cfnews.net/",                    d:"les deals small et mid cap en France, au jour le jour", l:"fr", acc:"abonnement"},
