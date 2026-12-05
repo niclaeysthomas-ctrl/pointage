@@ -622,6 +622,145 @@ window.MOTS = [
 {id:"performatif", mot:"performatif", nat:"adjectif", reg:"philosophie",
  def:"Se dit d'un énoncé qui accomplit l'acte qu'il énonce au lieu de décrire un fait.",
  hist:"Concept introduit par <b>J. L. Austin</b> dans <i>Quand dire, c'est faire</i> (1962) : « je promets », « la séance est ouverte », « je vous déclare unis » ne sont ni vrais ni faux, ils réussissent ou échouent — et leur réussite dépend de conditions institutionnelles, que les anglophones appellent <i>felicity conditions</i>. Celui qui déclare la séance ouverte doit en avoir le pouvoir. Le mot s'est banalisé au sens vague d'« autoréalisateur », qui n'est pas celui d'Austin.",
- ex:"La signature est performative : elle ne constate pas l'engagement, elle le crée."}
+ ex:"La signature est performative : elle ne constate pas l'engagement, elle le crée."},
+{id:"agio", mot:"agio", nat:"nom masculin", reg:"métier",
+ def:"L'écart de prix entre deux monnaies ou deux valeurs ; au pluriel, les frais et intérêts prélevés par une banque sur un découvert.",
+ hist:"De l'italien <i>aggio</i>, « supplément », qui désignait la prime payée pour obtenir une monnaie contre une autre. Toute la langue de la banque est toscane : les changeurs florentins et vénitiens du XIV<sup>e</sup> siècle ont inventé les instruments et les mots en même temps, et le français les a repris tels quels trois siècles plus tard. L'<b>agiotage</b>, lui, a pris un sens péjoratif sous la Révolution : la spéculation sur les assignats.",
+ ex:"Deux jours de découvert, et les <b>agios</b> mangent le bénéfice de l'opération."},
+
+{id:"escompte", mot:"escompte", nat:"nom masculin", reg:"métier",
+ def:"L'achat d'une créance avant son échéance, moyennant une décote ; par extension, la remise accordée pour un paiement anticipé.",
+ hist:"De l'italien <i>sconto</i>, de <i>scontare</i>, « décompter ». L'opération est le fondement de la banque commerciale : acheter aujourd'hui, avec une retenue, un papier payable dans trois mois. Attention au faux ami — l'anglais <i>discount</i> traduit à la fois l'escompte et l'actualisation, et l'escompte <b>commercial</b> (remise) n'est pas l'escompte <b>d'effet</b> (achat de créance).",
+ ex:"Deux pour cent d'<b>escompte</b> à dix jours, soit un taux annualisé bien plus élevé qu'il n'y paraît."},
+
+{id:"aval", mot:"aval", nat:"nom masculin", reg:"juridique",
+ def:"L'engagement par lequel un tiers garantit le paiement d'un effet de commerce ; par extension, l'approbation donnée à une décision.",
+ hist:"De l'italien <i>avallo</i>, et au-delà l'origine est <b>discutée</b> : certains la rattachent à l'arabe <i>ḥawāla</i>, le transfert de dette, d'autres au latin <i>ad vallem</i>, « vers le bas », parce que la signature du garant se portait au bas de la lettre de change. Aucune des deux hypothèses n'est établie. Rien à voir, en tout cas, avec l'<i>aval</i> d'une rivière, qui vient bien de la vallée.",
+ ex:"Le dirigeant a donné son <b>aval</b> personnel, ce qui change entièrement l'analyse du risque."},
+
+{id:"banqueroute", mot:"banqueroute", nat:"nom féminin", reg:"juridique",
+ def:"La faillite aggravée par des manœuvres frauduleuses — en droit français, un délit, et non un simple échec commercial.",
+ hist:"De l'italien <i>banca rotta</i>, littéralement « banc rompu ». Le changeur insolvable était, dit la tradition, privé du banc sur lequel il tenait son comptoir — que l'on brisât réellement les bancs est <b>incertain</b>, mais l'expression est bien celle-là. La distinction juridique est essentielle : la <b>faillite</b> est un état, la <b>banqueroute</b> un comportement — détournement d'actif, comptabilité fictive, aggravation volontaire du passif.",
+ ex:"Parler de <b>banqueroute</b> au lieu de faillite n'est pas une nuance de style, c'est une accusation pénale."},
+
+{id:"faillite", mot:"faillite", nat:"nom féminin", reg:"juridique",
+ def:"L'impossibilité d'honorer ses engagements ; en droit français moderne, la procédure se nomme redressement ou liquidation judiciaire.",
+ hist:"De l'italien <i>fallita</i>, de <i>fallire</i>, du latin <i>fallere</i>, « tromper, faire défaut ». Le même radical a donné <b>faillir</b>, <b>faute</b>, <b>défaillir</b> et <b>infaillible</b> : la faute et la faillite sont étymologiquement un manquement, non un malheur. Le glissement de « tromper » à « manquer » s'est fait par le sens intermédiaire de « échapper à », que l'on entend encore dans « le cœur me faut ».",
+ ex:"Deux exercices de pertes, puis la <b>faillite</b> — personne n'a été trompé, tout le monde avait les comptes."},
+
+{id:"bourse", mot:"bourse", nat:"nom féminin", reg:"métier",
+ def:"Le marché organisé où s'échangent les valeurs mobilières.",
+ hist:"La bourse-sac vient du grec <i>byrsa</i>, le cuir. Pour la bourse-marché, la tradition l'attribue à la famille <b>Van der Beurze</b>, dont l'hôtel à Bruges servait de lieu de rencontre aux marchands, et dont les armes portaient trois bourses — coïncidence trop belle, et les historiens <b>débattent</b> de savoir laquelle des deux a nommé l'autre. L'anglais a préféré <i>exchange</i>, l'allemand a gardé <i>Börse</i>.",
+ ex:"Introduite en <b>Bourse</b> au plus haut du cycle, ce qui explique l'essentiel de la suite."},
+
+{id:"tontine", mot:"tontine", nat:"nom féminin", reg:"métier",
+ def:"Un groupement où chacun verse une somme, le capital revenant aux survivants au fur et à mesure des décès.",
+ hist:"De <b>Lorenzo Tonti</b>, banquier napolitain qui proposa le mécanisme à Mazarin vers 1653 pour financer l'État sans lever d'impôt : les rentes des défunts se redistribuaient aux vivants, ce qui rendait le placement d'autant plus attrayant qu'on se croyait robuste. Le mot survit en droit immobilier français — la clause de tontine, ou d'accroissement — et désigne par ailleurs en Afrique de l'Ouest des associations d'épargne rotative sans rapport avec la mortalité.",
+ ex:"Acheter en <b>tontine</b> plutôt qu'en indivision, pour des raisons strictement successorales."},
+
+{id:"lombard", mot:"lombard", nat:"adjectif et nom", reg:"métier",
+ def:"Se dit d'un crédit garanti par le nantissement de titres ou de valeurs.",
+ hist:"Des marchands de <b>Lombardie</b>, qui tenaient le prêt sur gage dans toute l'Europe médiévale, le droit canon interdisant l'intérêt aux chrétiens et la pratique s'accommodant d'exceptions bien placées. Ils ont laissé leur nom à <i>Lombard Street</i> à Londres, à la rue des Lombards à Paris, et au <b>mont-de-piété</b>, calque de l'italien <i>monte di pietà</i>, le « tas de charité ».",
+ ex:"Un crédit <b>lombard</b> adossé au portefeuille, pour éviter de céder au mauvais moment."},
+
+{id:"solde", mot:"solde", nat:"nom masculin et féminin", reg:"métier",
+ def:"Au masculin, le reliquat d'un compte. Au féminin, la rémunération d'un militaire.",
+ hist:"Les deux viennent du latin <i>solidus</i>, la pièce d'or du Bas-Empire, par deux chemins : la solde du soldat par l'italien <i>soldo</i>, la pièce, et le solde comptable par l'italien <i>saldo</i>, « ferme, arrêté ». Toute une famille en descend : le <b>sou</b>, le <b>soldat</b> — littéralement celui qu'on paie — et <b>solide</b>. Un soldat est donc, étymologiquement, un salarié.",
+ ex:"Le <b>solde</b> de tout compte, puis plus rien à se dire."},
+
+{id:"risque", mot:"risque", nat:"nom masculin", reg:"métier",
+ def:"L'exposition à une perte dont la probabilité est connue ou estimable — à distinguer de l'incertitude, où elle ne l'est pas.",
+ hist:"De l'italien <i>risco</i>, mot de marins, et son origine est l'une des plus <b>disputées</b> du lexique : on a proposé le latin <i>resecum</i>, « ce qui coupe », d'où l'écueil ; le grec <i>rhiza</i>, la racine ou le rocher ; l'arabe <i>rizq</i>, la part attribuée par le sort. Aucune ne fait consensus. La distinction entre risque et incertitude, elle, est due à Frank Knight en 1921, et c'est elle qui compte.",
+ ex:"Ce n'est pas un <b>risque</b>, c'est une incertitude : personne ne peut en estimer la probabilité."},
+
+{id:"zenith", mot:"zénith", nat:"nom masculin", reg:"courant",
+ def:"Le point du ciel situé à la verticale de l'observateur ; au figuré, le point culminant.",
+ hist:"Le mot est né d'une <b>faute de copiste</b>. L'arabe <i>samt ar-ra's</i>, « le chemin au-dessus de la tête », a été abrégé en <i>samt</i>, transcrit <i>senit</i> dans les manuscrits latins parce que le <b>m</b> de l'écriture gothique se lisait aisément <b>ni</b>. L'erreur est passée dans l'usage, puis dans toutes les langues d'Europe. Le même mot arabe, transmis correctement, a donné <b>azimut</b> : deux mots français pour un seul mot arabe, dont l'un est une coquille.",
+ ex:"Au <b>zénith</b> de sa carrière, ce qui en astronomie ne dure qu'un instant."},
+
+{id:"azimut", mot:"azimut", nat:"nom masculin", reg:"courant",
+ def:"L'angle horizontal entre une direction de référence et celle d'un objet observé.",
+ hist:"De l'arabe <i>as-sumūt</i>, pluriel de <i>samt</i>, « le chemin » — exactement le mot qui a produit <b>zénith</b> par mélecture. Celui-ci a été transmis sans accident, avec l'article agglutiné comme dans <i>alcool</i>, <i>algèbre</i> ou <i>alchimie</i>. L'expression « tous azimuts » vient du vocabulaire militaire français des années 1960 : une défense capable de riposter dans toutes les directions, et non vers un seul adversaire désigné.",
+ ex:"Une stratégie tous <b>azimuts</b>, ce qui est souvent une façon polie de dire qu'il n'y en a pas."},
+
+{id:"licorne", mot:"licorne", nat:"nom féminin", reg:"courant",
+ def:"L'animal fabuleux à corne unique ; en capital-risque, une société non cotée valorisée au-delà du milliard de dollars.",
+ hist:"Le mot a <b>avalé son article</b>. De l'unicorne on est passé à <i>l'icorne</i>, puis la coupure s'est déplacée et le <b>l</b> est resté collé au nom. Le français a plusieurs mots ainsi soudés : <b>lierre</b>, de <i>l'ierre</i> ; <b>loriot</b>, de <i>l'oriot</i> ; <b>luette</b>, de <i>l'uette</i>. Le sens financier date de 2013 et vient du capital-risque américain : l'image visait la rareté — ce qui, depuis, a mal vieilli.",
+ ex:"Trois <b>licornes</b> dans le portefeuille, et deux qui ont depuis été revalorisées à la baisse."},
+
+{id:"lierre", mot:"lierre", nat:"nom masculin", reg:"courant",
+ def:"La plante grimpante à feuilles persistantes qui s'accroche par des racines adventives.",
+ hist:"Du latin <i>hedera</i>, qui a donné l'ancien français <i>iere</i>. On disait <i>l'iere</i>, et l'article s'est agglutiné au nom, exactement comme dans <b>licorne</b> et <b>loriot</b>. Le phénomène s'appelle l'<b>agglutination</b> ; son inverse, la <b>déglutination</b>, explique <i>orange</i>, venu de l'arabe <i>nāranj</i> par l'italien, où le <b>n</b> initial a été pris pour celui de l'article et perdu en route.",
+ ex:"Un <b>lierre</b> qui ne tue pas l'arbre mais qu'on accuse toujours."},
+
+{id:"dinde", mot:"dinde", nat:"nom féminin", reg:"courant",
+ def:"Le gros gallinacé d'élevage, originaire d'Amérique du Nord.",
+ hist:"Contraction de <b>poule d'Inde</b> — les Indes désignant les Indes occidentales, c'est-à-dire l'Amérique. L'oiseau a été baptisé d'après une erreur de géographie qui remonte à Colomb, et chaque langue s'est trompée à sa façon : l'anglais dit <i>turkey</i>, le turc l'appelle <i>hindi</i>, le portugais <i>peru</i>. Personne ne le nomme d'après son pays réel. Le sens injurieux est attesté dès le XVII<sup>e</sup> siècle.",
+ ex:"La <b>dinde</b> est américaine, et quatre langues au moins la croient venue d'ailleurs."},
+
+{id:"forain", mot:"forain", nat:"adjectif et nom", reg:"courant",
+ def:"Qui est du dehors, étranger au lieu ; aujourd'hui, celui qui tient boutique sur les marchés et les fêtes.",
+ hist:"Du latin <i>foranus</i>, « du dehors », de <i>foris</i>, la porte — même racine que <b>forestier</b>, <b>hors</b> et <b>forclos</b>. Le mot n'a aucun rapport d'origine avec la <b>foire</b> (du latin <i>feria</i>, le jour de fête) : c'est l'usage qui les a rapprochés, parce que les marchands venus du dehors tenaient précisément les foires. Un cas net de <b>réétymologisation</b> — le sens actuel vient d'un rapprochement fautif entré dans l'usage.",
+ ex:"Un marchand <b>forain</b>, c'est-à-dire d'ailleurs, avant d'être quelqu'un de la fête."},
+
+{id:"enerve", mot:"énervé", nat:"adjectif", reg:"courant",
+ def:"Aujourd'hui : agacé, irrité. Autrefois : privé de force, amolli — soit l'inverse.",
+ hist:"Du latin <i>enervare</i>, « ôter les nerfs », les nerfs valant pour la vigueur. Un homme énervé était un homme sans ressort, et Bossuet pouvait parler d'un courage énervé. Le sens moderne est né d'un contresens sur ce que « avoir des nerfs » signifiait, et s'est imposé au XIX<sup>e</sup> siècle. Le mot est donc passé de « sans énergie » à « trop d'énergie » : c'est ce qu'on appelle une <b>énantiosémie</b>, quand un mot finit par désigner le contraire de son sens initial.",
+ ex:"Un style <b>énervé</b>, chez un auteur classique, signifie mou — et le contresens est garanti."},
+
+{id:"gener", mot:"gêner", nat:"verbe", reg:"courant",
+ def:"Causer une légère contrariété ou un embarras.",
+ hist:"Le mot vient de la <b>géhenne</b>, c'est-à-dire de l'enfer : <i>Gê-Hinnom</i>, la vallée de Hinnom près de Jérusalem, lieu de sacrifices d'enfants devenu l'image du châtiment éternel. En ancien français, <i>gehine</i> désignait la <b>torture judiciaire</b>, et <i>gehiner</i> c'était mettre à la question. De l'instrument de supplice à « cela vous gêne si j'ouvre la fenêtre », l'affaiblissement est l'un des plus spectaculaires de la langue.",
+ ex:"« Ne vous <b>gênez</b> pas » a donc voulu dire, littéralement, « ne vous torturez pas »."},
+
+{id:"rival", mot:"rival", nat:"nom et adjectif", reg:"courant",
+ def:"Celui qui dispute à un autre ce que tous deux veulent obtenir.",
+ hist:"Du latin <i>rivalis</i>, qui désignait les riverains se partageant le même <i>rivus</i>, le même cours d'eau. Le droit romain connaissait l'<i>actio aquae pluviae arcendae</i> et des querelles d'irrigation sans fin : les voisins du ruisseau étaient par position des adversaires, puisque l'eau prise en amont manquait en aval. La rivalité est donc née d'une <b>ressource partagée et insuffisante</b>, ce qui reste la définition économique du mot — un bien est dit rival quand la consommation de l'un prive l'autre.",
+ ex:"Deux fonds <b>rivaux</b> sur le même actif, au sens propre du terme : la ressource ne se partage pas."},
+
+{id:"etonner", mot:"étonner", nat:"verbe", reg:"courant",
+ def:"Surprendre, causer une légère stupeur.",
+ hist:"Du latin populaire <i>extonare</i>, « frapper du tonnerre ». Au XVI<sup>e</sup> siècle, être étonné c'était être <b>foudroyé</b>, assommé, et l'on disait d'un mur étonné qu'il était ébranlé jusqu'aux fondations — sens qui survit en maçonnerie. Le mot a suivi le sort de <b>terrible</b>, <b>formidable</b>, <b>affreux</b> et <b>épouvantable</b>, tous usés par l'emphase : l'hyperbole se dévalue à l'usage, et c'est un mécanisme général de la langue.",
+ ex:"Chez Pascal, un homme <b>étonné</b> est un homme terrassé, pas un homme intrigué."},
+
+{id:"ennuyer", mot:"ennuyer", nat:"verbe", reg:"courant",
+ def:"Causer de la lassitude ou une contrariété mineure.",
+ hist:"Du latin populaire <i>inodiare</i>, « rendre odieux », de la locution <i>in odio esse</i>, être en haine. L'<b>ennui</b> classique n'est pas la lassitude mais une détresse profonde : c'est en ce sens que Pascal et les moralistes du XVII<sup>e</sup> siècle l'emploient, et qu'il traduit l'<b>acédie</b> des moines. L'affadissement a été si complet que le français a dû réemprunter un mot pour l'état d'origine : le <i>spleen</i> anglais, puis l'angoisse.",
+ ex:"L'<b>ennui</b> chez Pascal est voisin du désespoir, pas d'une soirée ratée."},
+
+{id:"vilain", mot:"vilain", nat:"adjectif et nom", reg:"courant",
+ def:"Laid, moralement bas ; dans la langue féodale, le paysan libre.",
+ hist:"Du latin <i>villanus</i>, l'habitant de la <i>villa</i>, le domaine rural. Le mot désignait un statut, non un défaut : le vilain n'était pas serf, il était roturier. C'est le mépris de classe qui a fait le reste, et le français en a plusieurs exemples : <b>rustre</b> et <b>rustique</b> du paysan, <b>manant</b> de celui qui demeure, <b>goujat</b> du valet, <b>paysan</b> lui-même employé comme insulte. L'anglais a fait pire avec <i>villain</i>, qui désigne désormais le scélérat.",
+ ex:"« Vilain » a d'abord dit un rang, et la langue a transformé le rang en caractère."},
+
+{id:"cretin", mot:"crétin", nat:"nom et adjectif", reg:"courant",
+ def:"Un imbécile ; historiquement, une personne atteinte de l'affection due à la carence en iode.",
+ hist:"Du franco-provençal des Alpes <i>crétin</i>, c'est-à-dire <b>chrétien</b>. Les populations des vallées alpines, où l'eau manquait d'iode, présentaient des troubles du développement liés à l'hypothyroïdie ; les nommer chrétiens était une manière d'affirmer qu'ils demeuraient des hommes, et non des bêtes. Le mot le plus méprisant du français a donc commencé comme une <b>protestation d'humanité</b>. Même mouvement pour <b>benêt</b>, issu de <i>benedictus</i>, le béni.",
+ ex:"Le mot a été une défense avant d'être une injure, ce qui devrait suffire à le retirer de l'usage."},
+
+{id:"imbecile", mot:"imbécile", nat:"nom et adjectif", reg:"courant",
+ def:"Dépourvu d'intelligence.",
+ hist:"Du latin <i>imbecillus</i>, qui signifiait <b>faible de corps</b>, chétif, sans force. L'étymologie traditionnelle le décompose en <i>in-</i> privatif et <i>baculum</i>, le bâton — celui qui n'a pas d'appui — mais elle est <b>contestée</b>. Jusqu'au XVII<sup>e</sup> siècle, un vieillard imbécile était un vieillard affaibli. Le passage du physique au mental est le même que pour <b>débile</b>, du latin <i>debilis</i>, infirme, qui a suivi exactement la même pente.",
+ ex:"Chez Montaigne, l'<b>imbécillité</b> du corps n'a rien à voir avec celle de l'esprit."},
+
+{id:"idiot", mot:"idiot", nat:"nom et adjectif", reg:"courant",
+ def:"Sot, dépourvu de jugement.",
+ hist:"Du grec <i>idiôtês</i>, de <i>idios</i>, « propre, particulier » : l'idiot est d'abord le <b>simple particulier</b>, celui qui ne prend aucune part aux affaires publiques, puis le non-spécialiste, le profane. Le mot n'implique aucune déficience, seulement un retrait du commun — ce qui en dit long sur ce qu'une cité grecque pensait de la vie privée. Le même radical a donné <b>idiome</b>, la langue propre à un peuple, et <b>idiosyncrasie</b>.",
+ ex:"Étymologiquement, l'<b>idiot</b> est celui qui ne s'occupe que de ses affaires."},
+
+{id:"formidable", mot:"formidable", nat:"adjectif", reg:"courant",
+ def:"Aujourd'hui : excellent. Dans la langue classique : qui inspire la terreur.",
+ hist:"Du latin <i>formidabilis</i>, de <i>formido</i>, l'effroi. Une armée formidable était une armée <b>effrayante</b>, et c'est en ce sens que l'emploient Racine et Bossuet. Le basculement vers l'éloge est du XX<sup>e</sup> siècle et vient de l'emphase familière, par le même mécanisme qui a transformé <b>terrible</b>, <b>énorme</b> et <b>monstrueux</b> en compliments. L'anglais, lui, a gardé le sens d'origine : <i>a formidable opponent</i> n'est pas un adversaire sympathique.",
+ ex:"Un adversaire <b>formidable</b> en anglais est redoutable ; en français, il est charmant."},
+
+{id:"prosaique", mot:"prosaïque", nat:"adjectif", reg:"soutenu",
+ def:"Qui manque d'élévation ou de poésie ; terre à terre.",
+ hist:"Du latin <i>prosa</i>, la prose, elle-même issue de <i>prosa oratio</i>, le discours qui va <b>droit devant</b> — de <i>prorsus</i>, contraction de <i>proversus</i>, « tourné en avant ». Le vers, à l'inverse, vient de <i>versus</i>, le sillon qu'on retourne au bout du champ : le laboureur tourne, le poète revient à la ligne. Les deux mots viennent donc du labour, et la prose est la ligne qui ne tourne pas.",
+ ex:"Une objection <b>prosaïque</b> mais décisive : qui paie, et quand."},
+
+{id:"deliquescent", mot:"déliquescent", nat:"adjectif", reg:"soutenu",
+ def:"En décomposition, qui se délite ; en chimie, qui se liquéfie en absorbant l'humidité de l'air.",
+ hist:"Du latin <i>deliquescere</i>, « se fondre, se dissoudre », de <i>liquere</i>, être liquide — même famille que <b>liqueur</b>, <b>liquide</b> et <b>liquidation</b>. Le sens chimique est le sens propre : un sel déliquescent, comme le chlorure de calcium, se dissout dans l'eau qu'il capte dans l'air. Le sens figuré, apparu au XIX<sup>e</sup> siècle, en garde l'image juste — non pas une ruine qui s'effondre, mais une structure qui <b>perd sa tenue</b> sans qu'on touche à rien.",
+ ex:"Une gouvernance <b>déliquescente</b> : rien n'a cassé, tout a cessé de tenir."}
 
 ];
