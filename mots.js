@@ -761,6 +761,145 @@ window.MOTS = [
 {id:"deliquescent", mot:"déliquescent", nat:"adjectif", reg:"soutenu",
  def:"En décomposition, qui se délite ; en chimie, qui se liquéfie en absorbant l'humidité de l'air.",
  hist:"Du latin <i>deliquescere</i>, « se fondre, se dissoudre », de <i>liquere</i>, être liquide — même famille que <b>liqueur</b>, <b>liquide</b> et <b>liquidation</b>. Le sens chimique est le sens propre : un sel déliquescent, comme le chlorure de calcium, se dissout dans l'eau qu'il capte dans l'air. Le sens figuré, apparu au XIX<sup>e</sup> siècle, en garde l'image juste — non pas une ruine qui s'effondre, mais une structure qui <b>perd sa tenue</b> sans qu'on touche à rien.",
- ex:"Une gouvernance <b>déliquescente</b> : rien n'a cassé, tout a cessé de tenir."}
+ ex:"Une gouvernance <b>déliquescente</b> : rien n'a cassé, tout a cessé de tenir."},
+{id:"strategie", mot:"stratégie", nat:"nom féminin", reg:"courant",
+ def:"L'art de disposer l'ensemble des moyens en vue d'une fin — par opposition à la tactique, qui règle l'engagement local.",
+ hist:"Du grec <i>stratēgia</i>, de <i>stratēgos</i>, le général : <i>stratos</i>, l'armée, et <i>agein</i>, conduire. Le mot n'entre en français qu'au XIX<sup>e</sup> siècle, avec la théorie militaire allemande — avant cela on disait <b>stratagème</b>, qui n'est pas la même chose. La distinction grecque reste la seule définition sérieuse du mot, et elle est utile en conseil : une stratégie se juge sur l'allocation des moyens, pas sur l'énoncé d'une intention.",
+ ex:"Ce n'est pas une <b>stratégie</b>, c'est une liste de souhaits : rien n'y arbitre entre deux emplois du même euro."},
+
+{id:"tactique", mot:"tactique", nat:"nom féminin et adjectif", reg:"courant",
+ def:"L'art de disposer ses forces dans un engagement déterminé.",
+ hist:"Du grec <i>taktikē technē</i>, l'art de ranger, de <i>tassein</i>, mettre en ordre — même racine que <b>syntaxe</b>, l'ordre des mots, et <b>taxinomie</b>, l'ordre des espèces. La formule qui circule partout — la stratégie sans tactique est le chemin le plus lent vers la victoire, la tactique sans stratégie est le bruit avant la défaite — est prêtée à Sun Tzu, et ne figure <b>nulle part</b> dans <i>L'Art de la guerre</i> : c'est une reformulation moderne, bonne à retenir et mauvaise à citer.",
+ ex:"Excellente <b>tactique</b> de négociation, au service d'une position qu'il n'aurait pas fallu prendre."},
+
+{id:"logistique", mot:"logistique", nat:"nom féminin et adjectif", reg:"courant",
+ def:"L'organisation des moyens matériels d'une opération : transport, stockage, ravitaillement.",
+ hist:"Deux mots sans rapport se cachent sous celui-ci. La logistique militaire vient du français <b>loger</b>, par le <i>maréchal des logis</i>, l'officier chargé du cantonnement des troupes ; c'est Jomini qui en fait, en 1838, l'une des trois branches de l'art de la guerre. La logistique des mathématiciens, elle, vient du grec <i>logistikos</i>, « relatif au calcul ». Deux homonymes parfaits, et l'on confond régulièrement leurs étymologies.",
+ ex:"La thèse d'investissement était juste, la <b>logistique</b> de l'intégration ne l'était pas."},
+
+{id:"capituler", mot:"capituler", nat:"verbe", reg:"courant",
+ def:"Cesser le combat en acceptant des conditions ; par extension, renoncer.",
+ hist:"Du latin médiéval <i>capitulare</i>, « rédiger par chapitres », de <i>capitula</i>. Capituler, c'est d'abord <b>négocier les articles</b> d'une convention — l'acte suppose donc une discussion, et non une soumission pure. La reddition sans condition s'appelait précisément une reddition, pas une capitulation. Même famille que <b>chapitre</b>, <b>chapiteau</b>, <b>cheptel</b> et <b>capital</b>, tous de <i>caput</i>, la tête.",
+ ex:"Il n'a pas <b>capitulé</b>, au sens strict : il n'a obtenu aucun article en échange."},
+
+{id:"sabotage", mot:"sabotage", nat:"nom masculin", reg:"courant",
+ def:"La dégradation volontaire d'un matériel ou d'un travail en vue d'entraver une activité.",
+ hist:"De <b>saboter</b>, qui signifiait d'abord travailler grossièrement, bâcler — et faire du bruit avec ses sabots. La légende selon laquelle les ouvriers jetaient leurs sabots dans les machines est une <b>étymologie populaire</b> : rien ne l'atteste, et le sens attesté est celui de l'ouvrage mal fait. Le mot prend son sens militant dans le syndicalisme français de la fin du XIX<sup>e</sup> siècle, comme tactique de lutte alternative à la grève.",
+ ex:"Le mot ne vient pas du sabot jeté dans l'engrenage : il vient du travail bâclé."},
+
+{id:"debacle", mot:"débâcle", nat:"nom féminin", reg:"courant",
+ def:"Une déroute soudaine et complète ; au sens propre, la rupture des glaces d'un fleuve au printemps.",
+ hist:"De <b>débâcler</b>, « ôter la bâcle », la barre qui ferme une porte ou retient les bateaux dans un port. Le sens premier est fluvial : la débâcle est le moment où la glace cède et où tout part d'un coup en aval — image exacte de ce que le mot désigne au figuré, un effondrement qui n'est pas progressif mais libéré. L'<b>embâcle</b> est l'opération inverse, l'accumulation qui bloque.",
+ ex:"Trois mois d'embâcle, puis la <b>débâcle</b> en huit jours : c'est la forme habituelle de ces crises."},
+
+{id:"guerilla", mot:"guérilla", nat:"nom féminin", reg:"courant",
+ def:"Une guerre menée par petites unités irrégulières, par harcèlement plutôt que par bataille.",
+ hist:"De l'espagnol <i>guerrilla</i>, diminutif de <i>guerra</i> : littéralement la « petite guerre ». Le français l'emprunte pendant la guerre d'Espagne de 1808-1814, où les armées napoléoniennes en firent l'expérience. Détail savoureux : <i>guerra</i> et <b>guerre</b> ne sont pas latins mais germaniques, du francique <i>werra</i> — les langues romanes ont perdu le <i>bellum</i> latin, qui ne survit que dans <b>belliqueux</b>, <b>belligérant</b> et <b>rebelle</b>.",
+ ex:"Une <b>guérilla</b> procédurale : aucune bataille, et le dossier immobilisé deux ans."},
+
+{id:"embuche", mot:"embûche", nat:"nom féminin", reg:"soutenu",
+ def:"Un piège dressé sur le chemin de quelqu'un ; au pluriel, les difficultés d'une entreprise.",
+ hist:"De l'ancien français <i>embuschier</i>, se cacher dans le <i>bosc</i>, le bois — l'embûche est au sens propre l'attente en forêt. Le même radical a donné <b>embuscade</b>, passé par l'italien <i>imboscata</i>, et <b>débusquer</b>, faire sortir du bois. Noter l'accent circonflexe, qui signale le <i>s</i> disparu : <i>busche</i> est devenu <i>bûche</i>, comme <i>hostel</i> est devenu <b>hôtel</b>.",
+ ex:"Le montage ne présente pas de difficulté de principe, seulement des <b>embûches</b> fiscales."},
+
+{id:"pionnier", mot:"pionnier", nat:"nom masculin", reg:"courant",
+ def:"Celui qui ouvre la voie le premier.",
+ hist:"De <b>pion</b>, le fantassin, du bas latin <i>pedo</i>, de <i>pes</i>, le pied. Le pionnier était le soldat du génie envoyé en avant pour déblayer, construire les ponts et préparer le passage de l'armée : un terrassier, pas un héros. Le même <i>pion</i> a donné la pièce des échecs et, par le pédagogue qui surveille à pied, le surveillant des lycées. Le sens de défricheur de terres nouvelles nous est revenu de l'anglais <i>pioneer</i>.",
+ ex:"Les <b>pionniers</b> du secteur sont ceux qui ont déblayé, et rarement ceux qui ont encaissé."},
+
+{id:"arriver", mot:"arriver", nat:"verbe", reg:"fondamental",
+ def:"Parvenir au terme d'un trajet.",
+ hist:"Du latin populaire <i>arripare</i>, de <i>ad ripam</i> : « parvenir à la rive ». Le mot le plus banal du français est un terme de navigation — arriver, c'est <b>toucher la berge</b>, et l'on n'arrivait proprement que par eau. Le vocabulaire courant est plein de ces métaphores maritimes éteintes : <b>échouer</b>, <b>sombrer</b>, <b>dériver</b>, <b>être à flot</b>, <b>avoir le vent en poupe</b>, <b>naviguer à vue</b>.",
+ ex:"On n'<b>arrive</b>, étymologiquement, qu'en touchant la rive."},
+
+{id:"fret", mot:"fret", nat:"nom masculin", reg:"métier",
+ def:"Le prix du transport d'une marchandise ; par extension, la marchandise transportée elle-même.",
+ hist:"Du néerlandais <i>vracht</i>, la charge d'un navire. Tout le vocabulaire français du commerce maritime vient du nord : <b>bâbord</b> et <b>tribord</b> du néerlandais, <b>cargaison</b> de l'espagnol, <b>avarie</b> de l'arabe par l'italien. Le mot se prononce avec le <i>t</i> final, contrairement à l'usage général du français — vestige de son emprunt tardif. <b>Affréter</b> un navire, c'est en louer la capacité.",
+ ex:"Le <b>fret</b> a doublé, et la marge brute du contrat a disparu avec."},
+
+{id:"avarie", mot:"avarie", nat:"nom féminin", reg:"juridique",
+ def:"Un dommage subi par un navire ou sa cargaison ; en droit maritime, les frais et pertes d'une expédition.",
+ hist:"De l'italien <i>avaria</i>, de l'arabe <i>'awār</i>, le défaut, le dommage. Le mot porte l'une des plus vieilles règles du droit : l'<b>avarie commune</b>, héritée de la <i>lex Rhodia</i>, veut que le sacrifice délibéré d'une partie de la cargaison pour sauver le navire soit réparti entre tous les intéressés, et non supporté par le seul propriétaire des marchandises jetées. C'est une mutualisation du risque antérieure de deux millénaires à l'assurance.",
+ ex:"Jeter la cargaison pour sauver le navire relève de l'<b>avarie commune</b> : tout le monde contribue."},
+
+{id:"equiper", mot:"équiper", nat:"verbe", reg:"fondamental",
+ def:"Pourvoir du nécessaire pour une activité.",
+ hist:"Du vieux norrois <i>skipa</i>, « armer un navire », de <i>skip</i>, le navire — le même mot que l'anglais <i>ship</i>. Équiper, c'est donc littéralement <b>gréer un bateau</b>, et toute la famille en descend : l'<b>équipage</b> est d'abord l'armement d'un navire, puis son personnel, et l'<b>équipe</b> est une dérivation de celle-ci. Quand on parle d'une équipe de management, on parle sans le savoir d'un équipage.",
+ ex:"L'<b>équipe</b> et l'équipage sont le même mot : un groupe constitué pour une traversée."},
+
+{id:"corsaire", mot:"corsaire", nat:"nom masculin", reg:"juridique",
+ def:"Un armateur privé autorisé par son État à capturer les navires ennemis — à distinguer strictement du pirate.",
+ hist:"De l'italien <i>corsaro</i>, du latin <i>cursus</i>, la course, au sens de la razzia maritime. La distinction est <b>juridique et non morale</b> : le corsaire détient une lettre de course, agit pour un État en guerre, et doit faire juger ses prises par un tribunal ; le pirate n'a pas de commettant et relève, en droit international, de la compétence de tous. La course a été abolie par la déclaration de Paris de 1856.",
+ ex:"Surcouf était un <b>corsaire</b>, c'est-à-dire un entrepreneur sous licence d'État."},
+
+{id:"naufrage", mot:"naufrage", nat:"nom masculin", reg:"courant",
+ def:"La perte d'un navire ; au figuré, l'échec total d'une entreprise.",
+ hist:"Du latin <i>naufragium</i>, composé de <i>navis</i>, le navire, et <i>frangere</i>, briser — la <b>brisure du bateau</b>. Le second élément a donné <b>fragile</b>, <b>fraction</b>, <b>effraction</b> et <b>fragment</b>. Le droit a longtemps connu le <i>droit de bris</i>, qui attribuait au seigneur riverain les biens échoués, et c'est contre ce droit que se sont construites les premières règles d'assistance en mer.",
+ ex:"Un <b>naufrage</b> industriel, au sens propre : l'ensemble s'est brisé, pièce par pièce."},
+
+{id:"ecueil", mot:"écueil", nat:"nom masculin", reg:"soutenu",
+ def:"Un rocher à fleur d'eau dangereux pour la navigation ; au figuré, l'obstacle contre lequel une entreprise se brise.",
+ hist:"De l'ancien provençal <i>escueyll</i>, du latin <i>scopulus</i>, lui-même du grec <i>skopelos</i>, le rocher d'où l'on observe — même racine que <b>scope</b> et <b>épiscopal</b>, celui qui surveille. L'écueil est donc, à l'origine, un poste de guet : le même rocher sert à voir venir et à faire sombrer. C'est l'une des hypothèses retenues pour l'étymologie de <b>risque</b>, le <i>resecum</i>, l'écueil qui coupe.",
+ ex:"Le principal <b>écueil</b> n'est pas la valorisation, c'est la clause de sortie."},
+
+{id:"sillage", mot:"sillage", nat:"nom masculin", reg:"courant",
+ def:"La trace laissée derrière lui par un navire en mouvement ; au figuré, l'influence durable de quelqu'un.",
+ hist:"De <b>siller</b>, variante de <i>cingler</i>, « naviguer à bonne allure », que l'on rattache généralement au vieux norrois <i>sigla</i>, faire voile. Le mot a été rapproché du <b>sillon</b> du laboureur, et l'image a tenu : les deux sont une trace ouverte et refermée. On dit « dans le sillage de » exactement comme on dit « marcher dans les traces de » — à ceci près que le sillage s'efface.",
+ ex:"Trois fonds lancés dans le <b>sillage</b> du premier, et deux qui ont oublié pourquoi il avait marché."},
+
+{id:"tribord", mot:"tribord", nat:"nom masculin", reg:"métier",
+ def:"Le côté droit d'un navire quand on regarde vers l'avant. Bâbord est le côté gauche.",
+ hist:"Du néerlandais <i>stierboord</i>, « le bord de la barre » : avant le gouvernail d'étambot, on gouvernait avec un aviron placé à droite. <b>Bâbord</b> vient de <i>bakboord</i>, « le bord du dos », parce que l'homme de barre, tourné vers son aviron, avait l'autre flanc derrière lui. L'anglais a gardé <i>starboard</i> et remplacé <i>larboard</i> par <i>port</i>, trop proche à l'oreille. Mnémotechnique : bâbord et tribord sont dans l'ordre alphabétique, comme gauche puis droite quand on regarde vers l'avant.",
+ ex:"Les deux mots disent la position d'un rameur disparu depuis huit siècles."},
+
+{id:"aliener", mot:"aliéner", nat:"verbe", reg:"juridique",
+ def:"Transférer à autrui la propriété d'un bien ; rendre quelqu'un étranger à lui-même ou s'en faire un ennemi.",
+ hist:"Du latin <i>alienare</i>, « rendre autre », de <i>alius</i>. Le même mot sert au transfert de propriété et à la folie, et la logique est la même dans les deux cas : <b>ce qui était mien devient autre</b>. Le droit en tire l'<b>inaliénabilité</b> — un bien qu'on ne peut pas transférer — et la philosophie allemande en a tiré l'<i>Entfremdung</i> de Hegel et Marx, l'aliénation du travailleur devenu étranger au produit de son travail. Trois usages, une seule idée.",
+ ex:"Une clause d'in<b>aliénabilité</b> de cinq ans, ce qui réduit l'intérêt du titre pour un minoritaire."},
+
+{id:"emphyteotique", mot:"emphytéotique", nat:"adjectif", reg:"juridique",
+ def:"Se dit d'un bail de très longue durée — de dix-huit à quatre-vingt-dix-neuf ans en droit français — conférant au preneur un droit réel sur l'immeuble.",
+ hist:"Du grec <i>emphyteuein</i>, « planter dans », de <i>phyton</i>, la plante. Le nom dit tout de l'institution : un bail suffisamment long pour que le preneur puisse <b>planter des arbres</b> et en voir le fruit, donc pour qu'il ait intérêt à améliorer un fonds qui n'est pas le sien. L'invention est grecque, reprise par le droit romain tardif, et elle reste l'outil standard du financement immobilier public.",
+ ex:"Un bail <b>emphytéotique</b> de soixante-dix ans, ce qui change entièrement le calcul du preneur."},
+
+{id:"desherence", mot:"déshérence", nat:"nom féminin", reg:"juridique",
+ def:"L'état d'une succession sans héritier, dont les biens reviennent à l'État.",
+ hist:"De <b>déshériter</b>, avec le suffixe des noms d'état. Le mot désigne un vide juridique que le droit refuse : aucun bien ne peut rester sans maître, et l'État recueille par défaut — non comme héritier, en droit français, mais par un droit propre. L'expression <b>en déshérence</b> s'est étendue aux comptes bancaires et aux contrats d'assurance-vie oubliés, qui font l'objet d'un régime spécifique depuis 2014.",
+ ex:"Des titres <b>en déshérence</b> depuis douze ans, qu'il faudra traiter avant la cession."},
+
+{id:"soulte", mot:"soulte", nat:"nom féminin", reg:"juridique",
+ def:"La somme versée pour compenser une inégalité dans un échange ou un partage.",
+ hist:"De l'ancien français <i>solte</i>, participe passé de <i>soldre</i>, du latin <i>solvere</i>, payer, délier — même famille que <b>solution</b>, <b>solvable</b>, <b>absoudre</b> et <b>dissoudre</b>. Payer une soulte, c'est littéralement <b>délier</b> ce qui restait attaché. Le mot est indispensable en opérations mixtes : dans un échange de titres avec soulte, c'est elle qui détermine le traitement fiscal de l'ensemble.",
+ ex:"Échange de titres avec <b>soulte</b>, ce qui fait tomber une partie du report d'imposition."},
+
+{id:"nantissement", mot:"nantissement", nat:"nom masculin", reg:"juridique",
+ def:"L'affectation d'un bien incorporel en garantie d'une dette, sans dépossession du débiteur.",
+ hist:"De <b>nantir</b>, « donner un gage », mot d'origine germanique passé par le normand. La réforme française des sûretés a fixé le partage : le <b>gage</b> porte sur les meubles corporels, le <b>nantissement</b> sur les meubles incorporels — créances, parts sociales, fonds de commerce. D'où l'emploi courant en financement d'acquisition : on nantit les titres de la cible, et c'est généralement la première garantie que demande le prêteur.",
+ ex:"<b>Nantissement</b> des titres et des comptes bancaires, avec interdiction de distribuer."},
+
+{id:"usufruit", mot:"usufruit", nat:"nom masculin", reg:"juridique",
+ def:"Le droit d'utiliser un bien et d'en percevoir les revenus, sans pouvoir en disposer.",
+ hist:"Du latin <i>usus fructus</i>. Le droit romain décomposait la propriété en trois attributs : l'<i>usus</i>, l'usage ; le <i>fructus</i>, la perception des fruits ; l'<i>abusus</i>, le droit de disposer et de détruire. L'usufruitier a les deux premiers, le <b>nu-propriétaire</b> le troisième. C'est une décomposition analytique vieille de deux mille ans, et l'ingénierie patrimoniale contemporaine n'a toujours rien trouvé de mieux.",
+ ex:"Donation de la nue-propriété avec réserve d'<b>usufruit</b>, montage aussi vieux que le droit romain."},
+
+{id:"salaire", mot:"salaire", nat:"nom masculin", reg:"fondamental",
+ def:"La rémunération d'un travail subordonné.",
+ hist:"Du latin <i>salarium</i>, de <i>sal</i>, le sel : une indemnité versée pour <b>acheter du sel</b>. L'idée répandue selon laquelle les légionnaires étaient payés en sel n'est pas établie — les sources décrivent une allocation en monnaie, affectée à cette dépense. Le sel a néanmoins laissé d'autres traces : la <b>gabelle</b>, l'anglais <i>worth his salt</i>, et le mot <b>salade</b>, qui n'est rien d'autre que ce qui a été salé.",
+ ex:"Le mot vient du sel, mais le paiement en sel est une légende tenace."},
+
+{id:"anodin", mot:"anodin", nat:"adjectif", reg:"soutenu",
+ def:"Sans conséquence, insignifiant.",
+ hist:"Du grec <i>anōdunos</i>, « sans douleur », de <i>a-</i> privatif et <i>odunē</i>, la douleur. C'était un terme de pharmacie : un anodin est un remède qui calme la douleur sans s'attaquer à la cause — exactement ce que désigne aujourd'hui <b>palliatif</b>. Le glissement vers « sans importance » s'est fait par l'idée d'un remède faible, puis d'un propos sans effet. Même racine dans <b>anodyne</b> en anglais, qui a gardé les deux sens.",
+ ex:"Une clause d'apparence <b>anodine</b>, et qui porte tout le risque du contrat."},
+
+{id:"inopine", mot:"inopiné", nat:"adjectif", reg:"soutenu",
+ def:"Qui arrive sans qu'on l'ait prévu ni supposé possible.",
+ hist:"Du latin <i>inopinatus</i>, de <i>opinari</i>, supposer, conjecturer — même racine qu'<b>opinion</b>. L'inopiné n'est pas seulement l'imprévu : c'est ce dont on n'avait même pas formé l'hypothèse, nuance que l'usage courant perd. Un contrôle inopiné est précisément celui qu'aucun calendrier ne laissait attendre ; un contrôle imprévu pourrait n'être qu'un contrôle mal anticipé.",
+ ex:"Un contrôle <b>inopiné</b>, ce qui est tout le principe du contrôle."},
+
+{id:"intrepide", mot:"intrépide", nat:"adjectif", reg:"soutenu",
+ def:"Qui ne tremble pas devant le danger.",
+ hist:"Du latin <i>intrepidus</i>, de <i>trepidus</i>, « agité, tremblant » — même racine que <b>trépidation</b> et <b>trépider</b>. L'intrépide n'est donc pas celui qui n'a pas peur, c'est celui dont le corps ne s'agite pas : la définition est <b>comportementale</b>, non psychologique, ce qui en fait un mot plus exact que « courageux ». Les Romains distinguaient soigneusement la <i>fortitudo</i>, vertu délibérée, de l'absence physique de tremblement.",
+ ex:"Une présentation <b>intrépide</b> devant un comité hostile, ce qui n'est pas la même chose qu'une présentation bonne."}
 
 ];

@@ -382,6 +382,20 @@ window.REGLES = [
 {id:"eponyme", type:"regle", mot:"éponyme", nat:"vocabulaire", reg:"soutenu",
  def:"Est <b>éponyme</b> celui qui <b>donne</b> son nom, non celui qui le reçoit.",
  hist:"Du grec <i>epônumos</i>, « qui donne son nom », employé pour les magistrats d'Athènes dont le nom servait à dater l'année. Donc : le héros Romulus est éponyme de Rome, et Rome ne l'est pas de Romulus. L'usage courant a largement inversé la chose — « l'album éponyme du groupe » — et plusieurs dictionnaires l'enregistrent désormais ; mais devant un lecteur attentif, l'emploi strict reste le seul sûr.",
- ex:"Madame Bovary, <b>personnage éponyme</b> du roman.<br>Strictement fautif, bien que répandu : « le roman éponyme du personnage »."}
+ ex:"Madame Bovary, <b>personnage éponyme</b> du roman.<br>Strictement fautif, bien que répandu : « le roman éponyme du personnage »."},
+{id:"pregnant", type:"regle", mot:"prégnant", nat:"faux ami", reg:"soutenu",
+ def:"En français, <b>prégnant</b> qualifie ce qui s'impose à la perception ou à l'esprit. Il ne traduit pas l'anglais <i>pregnant with</i> (« gros de », « lourd de »), et n'a rien à voir avec la grossesse.",
+ hist:"Le mot est entré par la psychologie de la forme, où la <b>prégnance</b> désigne la propriété d'une structure à s'imposer d'emblée au regard. L'anglais <i>pregnant</i> vient du latin <i>praegnans</i>, « enceinte », et son emploi figuré — <i>a pregnant silence</i> — se rend en français par <b>lourd de</b>, <b>chargé de</b>, <b>gros de</b>.",
+ ex:"Une image très <b>prégnante</b>. (= qui s'impose aussitôt)<br>Un silence <b>lourd de</b> sous-entendus. — et non : un silence prégnant de sous-entendus."},
+
+{id:"oiseux", type:"regle", mot:"oiseux ou oisif", nat:"vocabulaire", reg:"soutenu",
+ def:"<b>Oiseux</b> se dit d'une chose vaine, sans objet. <b>Oisif</b> se dit d'une personne qui ne travaille pas.",
+ hist:"Les deux viennent du latin <i>otiosus</i>, de <i>otium</i>, le loisir — l'inverse du <i>negotium</i>, l'affaire, qui a donné <b>négoce</b>. Le français a tiré deux adjectifs du même mot et les a répartis : l'un pour les propos, l'autre pour les gens. Confondre les deux est fréquent et se remarque.",
+ ex:"Une discussion <b>oiseuse</b>, une question <b>oiseuse</b>.<br>Une vie <b>oisive</b>, une classe <b>oisive</b>."},
+
+{id:"emigrer", type:"regle", mot:"émigrer ou immigrer", nat:"vocabulaire", reg:"courant",
+ def:"On <b>émigre</b> du pays qu'on quitte, on <b>immigre</b> dans celui où l'on entre. C'est le même déplacement vu de deux endroits.",
+ hist:"Du latin <i>migrare</i>, avec <i>ex-</i>, hors de, et <i>in-</i>, dans. La même personne est donc un <b>émigré</b> pour son pays d'origine et un <b>immigré</b> pour son pays d'accueil, ce qui explique une bonne part des malentendus du débat public. <b>Migrant</b> ne prend parti pour aucun des deux points de vue, et c'est précisément la raison de son adoption récente.",
+ ex:"Il a <b>émigré</b> d'Espagne. · Il a <b>immigré</b> en France.<br>Les Espagnols <b>émigrés</b> sont les <b>immigrés</b> espagnols."}
 
 ];
