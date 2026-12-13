@@ -355,6 +355,61 @@
     font:400 16px/1.68 var(--serif);white-space:pre-wrap;margin:10px 0 4px}
   .fasrc{font-size:11px;font-weight:800;letter-spacing:.06em;text-transform:uppercase;color:var(--muted);margin-top:8px}
   .fahint{font-size:12.5px;line-height:1.5;color:var(--muted);font-weight:600;margin:4px 0 14px}
+
+  /* 🫁 LA PRÉSENCE — cinq leviers, une exposition. Pas de couleur de score :
+     la seule teinte « réussi » est celle des comportements lâchés et du
+     « je suis resté ». */
+  .kfai.prcard-on{border-color:var(--accent);background:linear-gradient(120deg,var(--accent-soft),transparent 55%),var(--card2)}
+  .prlist{margin-top:10px;display:flex;flex-direction:column;gap:8px}
+  .prrow{display:flex;gap:11px;align-items:flex-start;background:var(--card2);border:1px solid var(--line2);border-radius:14px;padding:11px 12px}
+  .prrow.on{border-color:color-mix(in srgb,var(--good) 45%,transparent);background:linear-gradient(120deg,var(--good-soft),transparent 60%),var(--card2)}
+  .prrow-obs{margin-top:8px}
+  .prck{flex:0 0 26px;height:26px;margin-top:2px;border-radius:9px;border:1.5px solid var(--line2);background:var(--card);
+    color:var(--good);font:800 14px var(--sans);cursor:pointer;padding:0}
+  .prrow.on .prck{border-color:var(--good);background:var(--good);color:var(--good-ink)}
+  .prtx{flex:1;min-width:0;border:none;background:none;padding:0;text-align:left;color:var(--ink);font-family:inherit;cursor:pointer}
+  .prtx.prtx-stat{cursor:default}
+  .prtx b{display:block;font-size:14.5px;font-weight:800;line-height:1.3}
+  .prtx small{display:block;color:var(--muted);font-size:12.5px;line-height:1.5;font-weight:600;margin-top:3px}
+  .prtx em{display:block;font-style:normal;color:var(--faint);font-size:11px;font-weight:700;margin-top:5px}
+  .prp{color:var(--muted);font-size:12.5px;line-height:1.55;margin:6px 0 10px}
+  .prtxt{font:400 15.5px/1.72 Georgia,serif;white-space:pre-wrap;color:var(--ink);margin:4px 0 0}
+  .prtxt-long{margin-top:14px}
+  .prex{background:var(--card2);border-left:3px solid var(--accent);border-radius:12px;padding:13px 15px;
+    font:400 15px/1.66 Georgia,serif;white-space:pre-wrap;margin:8px 0 0}
+  .prliens{margin-top:10px;border-radius:16px;background:var(--card);border:1px solid var(--line);padding:2px 14px}
+  .prliens button{display:flex;align-items:center;gap:11px;width:100%;min-height:50px;padding:9px 0;border:none;border-top:1px solid var(--line);
+    background:none;color:var(--ink);font:600 14px var(--sans);cursor:pointer;text-align:left;line-height:1.35}
+  .prliens button:first-child{border-top:none}
+  .prliens button span{font-size:17px} .prliens button i{margin-left:auto;font-style:normal;color:var(--faint)}
+  .prech{display:grid;grid-template-columns:repeat(11,1fr);gap:4px;margin:12px 0 4px}
+  .prech button{height:42px;border-radius:10px;border:1.5px solid var(--line2);background:var(--card2);color:var(--ink);
+    font:800 14px var(--sans);cursor:pointer;padding:0}
+  .prech button:active{transform:scale(.95);border-color:var(--accent)}
+  .prech-l{display:flex;justify-content:space-between;color:var(--faint);font-size:11px;font-weight:700}
+  .prnote{width:100%;min-height:72px;border-radius:12px;border:1px solid var(--line2);background:var(--card2);color:var(--ink);
+    font:400 14.5px/1.5 var(--sans);padding:11px 12px;margin-top:8px;resize:vertical;box-sizing:border-box}
+  .prpal{display:block;width:100%;text-align:left;background:var(--card2);border:1px solid var(--line2);border-radius:14px;
+    padding:12px 13px;color:var(--ink);font-family:inherit;cursor:pointer}
+  .prpal b{display:flex;gap:8px;align-items:baseline;font-size:15px;font-weight:800}
+  .prpal b em{margin-left:auto;font-style:normal;font-size:11px;font-weight:700;color:var(--faint)}
+  .prpal small{display:block;color:var(--muted);font-size:12.5px;line-height:1.5;font-weight:600;margin-top:4px}
+  .prpal i{display:block;font-style:normal;color:var(--faint);font-size:11.5px;line-height:1.45;margin-top:6px}
+  .prgraph{margin:10px 0 12px}
+  .prgraph svg{display:block;width:100%;height:58px;overflow:visible}
+  .prgraph-l{display:flex;gap:14px;margin-top:5px;color:var(--muted);font-size:11px;font-weight:700}
+  .prgraph-l span{display:inline-flex;align-items:center;gap:5px}
+  .prgraph-l .prleg{width:18px;height:4px;overflow:visible;flex:0 0 18px}
+  .prhisto{display:flex;flex-direction:column;gap:8px;margin-top:12px}
+  .prh{background:var(--card2);border:1px solid var(--line2);border-radius:14px;padding:11px 12px}
+  .prh.ok{border-left:3px solid var(--good)} .prh.ko{border-left:3px solid var(--line2)}
+  .prh-h{display:flex;gap:8px;align-items:baseline}
+  .prh-h b{font-size:14px;font-weight:800} .prh-h span{margin-left:auto;color:var(--faint);font-size:11px;font-weight:700}
+  .prh-a{color:var(--muted);font-size:12.5px;font-weight:700;margin-top:4px}
+  .prh-a i{font-style:normal;color:var(--faint)}
+  .prh p{color:var(--ink);font:400 13.5px/1.5 Georgia,serif;margin:6px 0 0}
+  .prh-x{border:none;background:none;color:var(--faint);font:700 11px var(--sans);cursor:pointer;padding:6px 0 0}
+  .prfoot{color:var(--faint);font-size:11.5px;line-height:1.5;font-weight:600;margin:14px 0 0}
   .faclock{float:right;font-family:var(--mono);font-size:13px;font-weight:800;color:var(--muted);
     background:var(--card2);border-radius:9px;padding:4px 9px}
   .faclock.over{color:var(--cal-todo)}
@@ -1720,6 +1775,7 @@
 <script src="mots.js"></script>
 <script src="regles.js"></script>
 <script src="failles.js"></script>
+<script src="presence.js"></script>
 <script src="biblio.js"></script>
 <script src="biblio-informatique.js"></script>
 <script src="kiosque.js"></script>
@@ -2931,6 +2987,22 @@ function briefAll(){
         "Aujourd'hui : "+it.src+".",
       a:[{l:"▶ Reconstruire", c:"go", f:"closeOv();faDrill('"+it.id+"')"},
          {l:"Voir", f:"closeOv();faSheet()"}]});
+  }
+
+  /* LA PRÉSENCE : une exposition ouverte doit se clore le jour même, sinon
+     la courbe ne veut rien dire. Le reste du module ne pousse pas : cocher
+     un levier n'est pas une tâche, c'est un constat en fin de journée. */
+  const prC=prEnCours();
+  if(prC){
+    const prP=prPalier(prC.p), prM=Math.max(0,Math.round((Date.now()-prC.t0)/60000));
+    add({k:"presence", score:72, e:"🫁", t:"Exposition en cours — "+prM+" min",
+      w:prP.n+". "+(prC.a0==null?"Note ton anxiété en entrant.":"Tu es entré à "+prC.a0+"/10. Reste jusqu'à ce que ça redescende, puis note en sortant — c'est la descente qui apprend quelque chose, pas la sortie."),
+      a:[{l:"Noter", c:"go", f:"closeOv();prExpoSheet()"}]});
+  }else if(H>=18 && !prFaitAuj()){
+    const prL=prLevDuJour();
+    if(prL) add({k:"presence", score:44, e:"🫁", t:"La présence — "+prL.court,
+      w:prL.geste+" Tu coches si c'est arrivé une fois dans la journée, et c'est tout.",
+      a:[{l:"Ouvrir", c:"go", f:"closeOv();prSheet()"}]});
   }
 
   const dort=B.inbox.filter(x=>x.c&&(Date.now()-x.c)>7*864e5).sort((a,b)=>a.c-b.c)[0];
@@ -7317,6 +7389,291 @@ function lecBilanProchain(){ const d=new Date(today()+"T12:00:00"), j=d.getDate(
 
 
 /* ═══════════════════════════════════════════════════════════════════
+   🫁 LA PRÉSENCE (13/12) — les cinq leviers + l'exposition.
+   Demandé par Thomas le 2026-12-13. Le corpus et les textes sont dans
+   presence.js ; ici, l'état et les écrans.
+
+   Pourquoi les deux dans le même module : surveiller ce qu'on dégage et
+   être présent à l'autre sont les deux sens du même curseur d'attention
+   (cf. le texte « Pourquoi ta peur et ton manque de présence sont le
+   même problème »). Séparer les deux aurait caché la seule chose qui
+   compte.
+
+   ⚠️ Aucun point, aucun grade, aucune chaîne ici, et ce n'est pas un
+   oubli : un score transformerait la présence en performance, donc en
+   armure. Pour la même raison, une exposition est réussie quand il est
+   RESTÉ, jamais quand l'anxiété a baissé.
+
+   L'état vit dans S.pres, donc dans la clé pointage_v1 : LE COFFRE le
+   sauvegarde déjà. Volontairement hors de syncPayload, comme LES MOTS
+   et LA FAILLE : un appareil resté sur une version plus ancienne
+   republierait le registre sans cette clé et effacerait le travail.
+   ═══════════════════════════════════════════════════════════════════ */
+function prs(){
+  if(!S.pres||typeof S.pres!=="object") S.pres={};
+  const P=S.pres;
+  if(!P.j||typeof P.j!=="object") P.j={};        // par jour : {lev:{id:1}, obs:1}
+  if(!Array.isArray(P.exp)) P.exp=[];            // les expositions closes
+  if(!P.cours||typeof P.cours!=="object") P.cours=null; // celle en cours
+  if(!P.sec||typeof P.sec!=="object") P.sec={};  // comportements lâchés
+  return P;
+}
+function prLevs(){ return Array.isArray(window.PRES_LEVIERS)?window.PRES_LEVIERS:[]; }
+function prLev(id){ return prLevs().find(l=>l.id===id)||null; }
+function prFonds(){ return Array.isArray(window.PRES_FOND)?window.PRES_FOND:[]; }
+function prFond(id){ return prFonds().find(f=>f.id===id)||null; }
+function prPaliers(){ return Array.isArray(window.PRES_PALIERS)?window.PRES_PALIERS:[]; }
+function prPalier(id){ return prPaliers().find(p=>p.id===id)||{id:id,n:"Situation",e:"📍",d:"—",quoi:"",compte:""}; }
+function prSecus(){ return Array.isArray(window.PRES_SECU)?window.PRES_SECU:[]; }
+function prId(){ return Date.now().toString(36)+Math.random().toString(36).slice(2,6); }
+
+/* ---- les leviers, jour par jour ---- */
+/* Lire un jour n'écrit RIEN : prLevStat balaie 30 jours à chaque rendu, et
+   créer l'entrée au passage remplirait la clé pointage_v1 — partagée par
+   toutes ses apps — de journées vides. prJ() (écriture) ne sert qu'au geste. */
+function prJLu(d){ const j=prs().j[d||today()]; return (j&&typeof j==="object")?j:{lev:{}}; }
+function prJ(){ const P=prs(), k=today(); if(!P.j[k]) P.j[k]={lev:{}}; if(!P.j[k].lev) P.j[k].lev={}; return P.j[k]; }
+function prLevFait(id,d){ return !!(prJLu(d).lev||{})[id]; }
+/* save() puis render() pour la carte dessous, puis prSheet() : sans ce dernier
+   le panneau resterait sur son ancien « 0/5 » alors que la coche a bien pris. */
+function prMaj(){ save(); render(); prSheet(); }
+function prLevToggle(id){ const j=prJ(); if(j.lev[id]) delete j.lev[id]; else j.lev[id]=1; prMaj(); }
+function prObsToggle(){ const j=prJ(); if(j.obs) delete j.obs; else j.obs=1; prMaj(); }
+/* Les journées restées vides (coche posée puis retirée) ne servent à rien. */
+function prPrune(){ const P=prs(); let n=0;
+  Object.keys(P.j).forEach(k=>{ const j=P.j[k]; if(j&&!j.obs&&!Object.keys(j.lev||{}).length){ delete P.j[k]; n++; } });
+  if(n) save0(); return n; }
+function prNbAuj(){ return Object.keys(prJLu().lev||{}).length; }
+function prFaitAuj(){ return prNbAuj()>0 || !!prJLu().obs; }
+function prJours(n){ const t=today(); return Array.from({length:n},(_,i)=>dayShift(t,-(n-1-i))); }
+/* combien de jours, sur 30, où ce levier a été coché */
+function prLevStat(id){ return prJours(30).filter(d=>prLevFait(id,d)).length; }
+/* le levier mis en avant : le moins travaillé sur 30 jours, à égalité le
+   premier de la liste (l'ordre des cinq n'est pas arbitraire). */
+function prLevDuJour(){
+  const L=prLevs(); if(!L.length) return null;
+  const fait=L.filter(l=>prLevFait(l.id));
+  if(fait.length && fait.length<L.length){
+    const reste=L.filter(l=>!prLevFait(l.id));
+    return reste.slice().sort((a,b)=>prLevStat(a.id)-prLevStat(b.id))[0];
+  }
+  return L.slice().sort((a,b)=>prLevStat(a.id)-prLevStat(b.id))[0];
+}
+function prStreak(){ let d=today(); if(!prFaitAuj()) d=dayShift(d,-1);
+  let n=0; while(Object.keys(prJLu(d).lev||{}).length||prJLu(d).obs){ n++; d=dayShift(d,-1); } return n; }
+
+/* ---- les expositions ---- */
+function prExpos(){ return prs().exp.filter(e=>!e.del).slice().sort((a,b)=>(b.t||0)-(a.t||0)); }
+function prEnCours(){ return prs().cours; }
+function prExpoStart(pid){
+  const P=prs(); P.cours={id:prId(), p:pid, t0:Date.now(), a0:null}; save();
+  prExpoSheet();
+}
+function prExpoA0(v){ const c=prEnCours(); if(!c) return; c.a0=v; save(); prExpoSheet(); }
+/* Une exposition se clôt en deux écrans et peut s'interrompre (« plus tard ») :
+   on ramasse la note à chaque sortie du champ, sinon elle est perdue. */
+function prNoteGarde(){ const el=document.getElementById("prNote"), c=prEnCours();
+  if(el&&c){ c.note=el.value||""; save0(); } }
+function prExpoAnnule(){ const P=prs(); P.cours=null; save(); prSheet(); }
+/* La clôture. `reste` = il n'est pas sorti. C'est LA variable qui compte :
+   on ne félicite jamais la baisse d'anxiété, on félicite d'être resté. */
+function prExpoClore(a1,reste){
+  const P=prs(), c=P.cours; if(!c) return;
+  /* la note a été saisie sur l'écran PRÉCÉDENT : #prNote n'existe plus ici.
+     La relire maintenant écrasait tout par du vide. */
+  prNoteGarde();
+  P.exp.push({ id:c.id, p:c.p, d:today(), t:c.t0, min:Math.max(1,Math.round((Date.now()-c.t0)/60000)),
+               a0:(c.a0==null?null:c.a0), a1:a1, reste:reste?1:0, note:(c.note||"").trim() });
+  P.cours=null; save();
+  toast(reste?"Tu es resté. C'est ça, la séance.":"Noté — et c'est déjà mieux que de ne pas l'avoir écrit.");
+  prSheet();
+}
+function prExpoSuppr(id){ const P=prs(); const e=P.exp.find(x=>x.id===id); if(e){ e.del=1; save(); prSheet(); } }
+function prRestes(){ const E=prExpos(); return { n:E.length, ok:E.filter(e=>e.reste).length }; }
+/* La courbe : pour chaque exposition où il est resté, le trait entre
+   l'anxiété d'entrée et celle de sortie. C'est le seul graphique qui
+   soigne quelque chose — voir de ses yeux que ça redescend. */
+function prCourbeSvg(){
+  const E=prExpos().filter(e=>e.a0!=null&&e.a1!=null).slice(0,12).reverse();
+  if(E.length<2) return "";
+  const W=100, H=46, pas=E.length>1?W/(E.length-1):W, y=v=>H-2-(v/10)*(H-6);
+  const pts=a=>E.map((e,i)=>(i*pas).toFixed(1)+","+y(e[a]).toFixed(1)).join(" ");
+  /* Le trait pointillé / plein porte l'information, pas la couleur : son thème
+     clair redéfinit --good et --bad en gris, et les deux courbes devenaient
+     indistinguables. La couleur n'est plus qu'un renfort. */
+  const trait=(a,c,d)=>`<polyline points="${pts(a)}" fill="none" stroke="${c}" stroke-width="1.8"
+    stroke-linejoin="round" stroke-linecap="round" vector-effect="non-scaling-stroke"${d?` stroke-dasharray="4 3"`:""}/>`;
+  const leg=(c,d)=>`<svg class="prleg" viewBox="0 0 18 4" aria-hidden="true"><line x1="1" y1="2" x2="17" y2="2"
+    stroke="${c}" stroke-width="2" stroke-linecap="round"${d?` stroke-dasharray="4 3"`:""}/></svg>`;
+  return `<div class="prgraph"><svg viewBox="0 0 ${W} ${H}" preserveAspectRatio="none" aria-hidden="true">
+      ${trait("a0","var(--bad)",1)}${trait("a1","var(--good)",0)}
+    </svg><div class="prgraph-l"><span>${leg("var(--bad)",1)}en entrant</span><span>${leg("var(--good)",0)}en sortant</span></div></div>`;
+}
+
+/* ---- les comportements de sécurité ---- */
+function prSecuEtat(id){ return prs().sec[id]||0; }
+function prSecuToggle(id){ const P=prs(); if(P.sec[id]) delete P.sec[id]; else P.sec[id]=Date.now(); save(); prSecuSheet(); }
+function prSecuLaches(){ return prSecus().filter(s=>prSecuEtat(s.id)).length; }
+
+/* ---- la carte, dans le cahier sous LA FAILLE ---- */
+function prCardHtml(){
+  const c=prEnCours(), n=prNbAuj(), L=prLevDuJour(), r=prRestes();
+  if(c){ const p=prPalier(c.p), min=Math.max(0,Math.round((Date.now()-c.t0)/60000));
+    return `<button class="kfai prcard-on" onclick="prExpoSheet()">
+      <i>🫁 La présence · exposition en cours</i>
+      <b>${p.e} ${esc(p.n)} — ${min} min</b>
+      <small>Tu es dedans. Reste jusqu'à ce que ça redescende, puis note en sortant.</small>
+      <span class="kfai-go">j'en sors</span></button>`; }
+  const fait=prFaitAuj();
+  const bas=[ prStreak()>1?"🔗 "+prStreak()+" jours":null,
+              n?n+"/5 aujourd'hui":null,
+              r.n?r.ok+"/"+r.n+" fois resté":null ].filter(Boolean).join(" · ");
+  return `<button class="kfai ${fait?"fait":""}" onclick="prSheet()">
+    <i>🫁 La présence${fait?" · "+n+"/5 aujourd'hui":" · 5 leviers"}</i>
+    <b>${fait?(bas||"Repasse quand tu veux."):(L?esc(L.n):"Les cinq leviers")}</b>
+    <small>${fait?"Les cinq sont des soustractions : rien à ajouter.":(L?esc(L.geste):"")}</small>
+    ${fait?"":`<span class="kfai-go">ouvrir</span>`}</button>`;
+}
+
+/* ---- l'écran d'accueil du module ---- */
+function prSheet(){
+  const L=prLevs(), r=prRestes(), st=prStreak(), lach=prSecuLaches();
+  sheet(`<h3>🫁 La présence</h3>
+    <div class="ksub" style="text-align:left">Cinq gestes, et une seule chose à comprendre : surveiller ce que tu dégages et être présent à quelqu'un occupent la même place. Tu ne peux pas faire les deux. Tout le module tient là-dedans.</div>
+
+    <div class="ksec"><h4>Aujourd'hui — ${prNbAuj()}/5${st>1?" · "+st+" jours d'affilée":""}</h4>
+      <div class="prlist">${L.map(l=>{ const f=prLevFait(l.id), s=prLevStat(l.id);
+        return `<div class="prrow ${f?"on":""}">
+          <button class="prck" onclick="prLevToggle('${l.id}')" aria-label="cocher">${f?"✓":""}</button>
+          <button class="prtx" onclick="prLevSheet('${l.id}')">
+            <b>${l.e} ${esc(l.n)}</b><small>${esc(l.geste)}</small>
+            <em>${s} jour${s>1?"s":""} sur 30 · touche pour le mécanisme ›</em></button></div>`; }).join("")}
+      </div>
+      <div class="prrow prrow-obs ${prJLu().obs?"on":""}">
+        <button class="prck" onclick="prObsToggle()" aria-label="cocher">${prJLu().obs?"✓":""}</button>
+        <button class="prtx" onclick="prFondSheet('attention')">
+          <b>🎯 L'observation externe</b><small>Dans une conversation : la couleur de ses yeux, le nombre de « je », le mot qu'il répète.</small>
+          <em>l'exercice qui fait les deux d'un coup ›</em></button></div>
+    </div>
+
+    <div class="ksec"><h4>L'exposition</h4>
+      <p class="prp">${r.n?`${r.ok} fois resté sur ${r.n}. ${r.ok===r.n&&r.n>2?"Aucune sortie. C'est exactement ça.":"Une exposition est réussie quand tu es resté — pas quand l'anxiété a baissé."}`:"Tu entres quelque part, tu notes ton anxiété sur 10, tu restes, tu notes en sortant. Huit à dix fois et tu verras la courbe toi-même."}</p>
+      ${prCourbeSvg()}
+      <button class="btn" onclick="prExpoNew()">＋ J'entre quelque part</button>
+      ${r.n?`<button class="btn ghost" onclick="prHistoSheet()">Mes ${r.n} exposition${r.n>1?"s":""} ›</button>`:""}
+    </div>
+
+    <div class="ksec"><h4>Les comportements de sécurité</h4>
+      <p class="prp">Chacun te soulage sur le moment et confirme à ton cerveau qu'il y avait un danger. ${lach?lach+" sur "+prSecus().length+" lâché"+(lach>1?"s":"")+".":"On ne supprime pas ce qu'on n'a pas écrit."}</p>
+      <button class="btn ghost" onclick="prSecuSheet()">Les nommer, un par semaine ›</button>
+    </div>
+
+    <div class="ksec"><h4>Ce qui se passe</h4>
+      <div class="prliens">${prFonds().map(f=>`<button onclick="prFondSheet('${f.id}')"><span>${f.e}</span>${esc(f.t)}<i>›</i></button>`).join("")}</div>
+    </div>
+    <p class="prfoot">Ce module est un carnet, pas un traitement. Le protocole dont il s'inspire — exposition graduée et arrêt des comportements de vérification — se conduit normalement avec un psychologue TCC, en huit à douze séances.</p>
+    <button class="btn ghost" onclick="closeOv();render()">Fermer</button>`);
+}
+
+/* ---- un levier en détail ---- */
+function prLevSheet(id){
+  const l=prLev(id); if(!l) return prSheet();
+  const f=prLevFait(id), s=prLevStat(id);
+  sheet(`<h3>${l.e} ${esc(l.n)}</h3>
+    <div class="ksub" style="text-align:left">${esc(l.geste)}</div>
+    <div class="ksec"><h4>Concrètement</h4><div class="prex">${esc(l.exemple)}</div></div>
+    <div class="ksec"><h4>Ce qui se passe</h4><p class="prtxt">${esc(l.mecanisme)}</p></div>
+    <div class="ksec"><h4>Ton travers sur celui-là</h4><p class="prtxt">${esc(l.travers)}</p></div>
+    <div class="ksec"><h4>Comment tu sais que c'est fait</h4><p class="prtxt">${esc(l.preuve)}</p>
+      <p class="prp">${s} jour${s>1?"s":""} coché${s>1?"s":""} sur les 30 derniers.</p></div>
+    <button class="btn ${f?"ghost":""}" onclick="prLevToggle('${id}')">${f?"✓ Coché aujourd'hui — décocher":"✓ Fait aujourd'hui"}</button>
+    <button class="btn ghost" onclick="prSheet()">‹ Les cinq leviers</button>`);
+}
+
+/* ---- un texte de fond ---- */
+function prFondSheet(id){
+  const f=prFond(id); if(!f) return prSheet();
+  sheet(`<h3>${f.e} ${esc(f.t)}</h3>
+    <div class="prtxt prtxt-long">${esc(f.txt)}</div>
+    <button class="btn ghost" onclick="prSheet()">‹ La présence</button>`);
+}
+
+/* ---- l'exposition : choisir le palier ---- */
+function prExpoNew(){
+  sheet(`<h3>Où est-ce que tu entres ?</h3>
+    <div class="ksub" style="text-align:left">Du plus facile au plus dur. Tu n'as rien à prouver : le bon palier est celui que tu peux tenir sans sortir.</div>
+    <div class="prlist">${prPaliers().map(p=>`<button class="prpal" onclick="prExpoStart('${p.id}')">
+      <b>${p.e} ${esc(p.n)}<em>${esc(p.d)}</em></b><small>${esc(p.quoi)}</small><i>${esc(p.compte)}</i></button>`).join("")}</div>
+    <button class="btn ghost" onclick="prSheet()">‹ Retour</button>`);
+}
+
+/* ---- l'exposition : en cours. Deux temps, séparés dans le temps réel :
+   l'anxiété en entrant, puis — plus tard — celle en sortant. ---- */
+function prExpoSheet(){
+  const c=prEnCours(); if(!c) return prExpoNew();
+  const p=prPalier(c.p), min=Math.max(0,Math.round((Date.now()-c.t0)/60000));
+  if(c.a0==null){
+    return sheet(`<h3>${p.e} ${esc(p.n)}</h3>
+      <div class="ksub" style="text-align:left">Ton anxiété, là, maintenant, en entrant. 0 = rien du tout, 10 = le pire que tu connaisses.</div>
+      ${prEchelle("prExpoA0")}
+      <p class="prp">${esc(p.compte)}</p>
+      <button class="btn ghost" onclick="prExpoAnnule()">Annuler</button>`);
+  }
+  sheet(`<h3>${p.e} ${esc(p.n)}</h3>
+    <div class="ksub" style="text-align:left">Tu es entré à ${c.a0}/10, il y a ${min} min. Reste jusqu'à ce que ça redescende : c'est la descente qui apprend quelque chose à ton cerveau, pas la sortie.</div>
+    <div class="ksec"><h4>En sortant, tu es à combien ?</h4>${prEchelle("prExpoFin")}</div>
+    <div class="ksec"><h4>Une ligne, si tu veux</h4>
+      <textarea id="prNote" class="prnote" placeholder="Ce que tu as remarqué. Pas obligatoire.">${esc(c.note||"")}</textarea></div>
+    <button class="btn ghost" onclick="prNoteGarde();closeOv();render()">Plus tard — je suis encore dedans</button>`);
+}
+function prEchelle(fn){
+  return `<div class="prech">${Array.from({length:11},(_,i)=>`<button onclick="${fn}(${i})">${i}</button>`).join("")}</div>
+    <div class="prech-l"><span>rien</span><span>le pire</span></div>`;
+}
+/* Le choix final : resté, ou sorti. On pose la question franchement —
+   mentir ici ne coûterait rien et ne servirait à rien. */
+function prExpoFin(a1){
+  const c=prEnCours(); if(!c) return prSheet();
+  prNoteGarde();
+  const P=prs(); P.cours.a1=a1; save();
+  sheet(`<h3>Tu es resté jusqu'au bout ?</h3>
+    <div class="ksub" style="text-align:left">${c.a0}/10 en entrant, ${a1}/10 en sortant. La seule question qui compte pour la suite : est-ce que tu es sorti avant la fin pour vérifier ou pour souffler ?</div>
+    <button class="btn" onclick="prExpoClore(${a1},true)">Je suis resté</button>
+    <button class="btn ghost" onclick="prExpoClore(${a1},false)">Je suis sorti avant</button>
+    <p class="prfoot">Sortir n'annule pas la séance : ça la rend juste moins efficace, et le noter honnêtement est ce qui rend la courbe lisible. Ne triche pas avec ton propre carnet.</p>`);
+}
+
+/* ---- l'historique ---- */
+function prHistoSheet(){
+  const E=prExpos();
+  sheet(`<h3>Mes expositions</h3>
+    <div class="ksub" style="text-align:left">${E.filter(e=>e.reste).length} fois resté sur ${E.length}.</div>
+    ${prCourbeSvg()}
+    <div class="prhisto">${E.map(e=>{ const p=prPalier(e.p);
+      return `<div class="prh ${e.reste?"ok":"ko"}">
+        <div class="prh-h"><b>${p.e} ${esc(p.n)}</b><span>${esc(e.d)} · ${e.min} min</span></div>
+        <div class="prh-a">${e.a0==null?"—":e.a0}/10 <i>→</i> ${e.a1==null?"—":e.a1}/10 · ${e.reste?"resté":"sorti avant"}</div>
+        ${e.note?`<p>${esc(e.note)}</p>`:""}
+        <button class="prh-x" onclick="prExpoSuppr('${e.id}')">supprimer</button></div>`; }).join("")}</div>
+    <button class="btn ghost" onclick="prSheet()">‹ La présence</button>`);
+}
+
+/* ---- les comportements de sécurité ---- */
+function prSecuSheet(){
+  const L=prSecus();
+  sheet(`<h3>Les comportements de sécurité</h3>
+    <div class="ksub" style="text-align:left">Coche celui que tu as décidé de lâcher. Un par semaine, en commençant par le plus coûteux — pas les six d'un coup.</div>
+    <div class="prlist">${L.map(s=>{ const on=prSecuEtat(s.id);
+      return `<div class="prrow ${on?"on":""}">
+        <button class="prck" onclick="prSecuToggle('${s.id}')" aria-label="cocher">${on?"✓":""}</button>
+        <div class="prtx prtx-stat"><b>${esc(s.n)}${s.cle?" · le plus coûteux":""}</b><small>${esc(s.pourquoi)}</small>
+        ${on?`<em>lâché depuis le ${new Date(prSecuEtat(s.id)).toLocaleDateString("fr-FR")}</em>`:""}</div></div>`; }).join("")}</div>
+    <p class="prfoot">Ton check objectif est déjà fait une fois : on te dit que tu sens bon, et tu l'as rangé dans « parfois ». Interdiction de re-vérifier — pas parce que la réponse est rassurante, parce que re-vérifier est le problème.</p>
+    <button class="btn ghost" onclick="prSheet()">‹ La présence</button>`);
+}
+
+
+/* ═══════════════════════════════════════════════════════════════════
    📓 LE CAHIER (26/10) — lire, puis écrire juste en dessous
    Trois vues : Aujourd'hui (la lecture du jour, ce que tu en penses, ta
    journée), Mes textes (tout ce que tu as écrit), À lire (lectures, livres,
@@ -7464,6 +7821,7 @@ function cahierHtml(){
       </div>
       ${jCardHtml()}
       ${faCardHtml()}
+      ${prCardHtml()}
       ${der.length?`<div class="cahbloc"><div class="cahbloc-h"><b>Tes derniers textes</b><a href="#" onclick="event.preventDefault();cahSeg('textes')">tous ›</a></div><div class="txliste">${der.map(txRow).join("")}</div></div>`:""}`;
   }
   return `<div class="cahier">${h}</div>`;
@@ -7548,7 +7906,7 @@ applyTheme();
 rollDay();
 chkPrune();
 cad(); acc(); cadPrune(); cfApply(); focusResume();
-domMigrate(); mandarinMigrate(); pupitreMigrate(); rebuildCats(); jpMigre();
+domMigrate(); mandarinMigrate(); pupitreMigrate(); rebuildCats(); jpMigre(); prPrune();
 render();
 syncSoon(900);
 /* lien direct : …/pointage/#candidatures ouvre le suivi */
