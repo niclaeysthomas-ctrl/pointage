@@ -436,6 +436,103 @@ corps: `
 <p>Alors la question à se poser devant chaque projet n'est pas « est-ce que ça redevient comme avant ? », mais : qu'est-ce qu'on accepte de ne plus décider ?</p>
 `,
 plus: "Pour creuser : Isabella Tree, <em>Wilding</em> (2018), le récit de Knepp par celle qui l'a fait · Daniel Pauly, « Anecdotes and the shifting baseline syndrome of fisheries » (1995), trois pages qui ont nommé le glissement des références · et pour l'envers du décor, les analyses des écologues de l'Oregon State University sur ce que les loups de Yellowstone ont réellement provoqué."
+},
+
+{
+id: "fitness",
+titre: "La sélection ne vise pas le vrai",
+sous: "Si ton cerveau a été fabriqué pour survivre, pourquoi croire ce qu'il te dit ?",
+note: "Commencer le raisonnement entier sur l'argument suivant : « l'évolution favorise the fittest », pas le vrai. Les deux vont tendre à se rejoindre.",
+src: "Ton carnet — Philo takes / Refs, septembre 2026",
+min: 9,
+corps: `
+<p>Tu marches dans la savane. L'herbe bouge à dix mètres. Deux de tes ancêtres sont là.</p>
+<p>Le premier pense : <em>c'est le vent</em>. Il a raison quatre-vingt-dix-neuf fois sur cent. Le second pense : <em>c'est un prédateur</em>. Il a tort quatre-vingt-dix-neuf fois sur cent, et il part en courant pour rien, tous les jours de sa vie.</p>
+<p>Le second a plus de descendants. Tu es son descendant.</p>
+<p>Voilà ton argument en une image, et il est bon. La sélection naturelle ne récompense pas les croyances vraies. Elle récompense les comportements qui laissent des enfants. Ce sont deux choses différentes, et rien ne garantit qu'elles coïncident.</p>
+
+<h4>La version forte : Plantinga</h4>
+<p>Ton intuition a une version philosophique très travaillée, et elle vient d'un endroit qui devrait t'intéresser : la philosophie de la religion. C'est l'argument évolutionniste contre le naturalisme d'Alvin Plantinga, posé en 1993 dans <em>Warrant and Proper Function</em>, repris en 2011 dans <em>Where the Conflict Really Lies</em>.</p>
+<p>Il se déroule en trois temps. Un : si le naturalisme est vrai (pas de Dieu, rien que la matière) et si l'évolution est vraie, alors nos facultés cognitives ont été façonnées par la seule sélection, c'est-à-dire par leur rendement comportemental. Deux : la probabilité que des facultés ainsi façonnées soient <em>fiables</em> — qu'elles produisent majoritairement des croyances vraies — est faible, ou bien impossible à évaluer. Trois : quiconque admet un et deux a une raison de douter de toutes ses croyances, y compris de sa croyance au naturalisme. Le naturalisme, couplé à l'évolution, se saborde.</p>
+<p>Note bien la forme de l'argument : ce n'est pas « l'évolution est fausse ». Plantinga accepte l'évolution. C'est « l'évolution plus l'athéisme est une position instable ». Ça n'a l'air de rien, mais c'est l'un des arguments les plus discutés de la philosophie analytique de la religion des trente dernières années.</p>
+<p>Pourquoi le deuxième temps ? Parce qu'un comportement adapté peut sortir de n'importe quelle croyance, pourvu que le désir aille avec. Plantinga prend l'exemple de Paul, qui fuit les tigres. Paul fuit peut-être parce qu'il croit que le tigre est dangereux. Mais il pourrait aussi croire que le tigre est une grosse peluche inoffensive, et désirer très fort caresser les peluches en prenant d'abord un élan de deux cents mètres dans la direction opposée. Comportement identique, croyance absurde. La sélection ne voit que le comportement.</p>
+
+<h4>La version perceptive : Hoffman</h4>
+<p>Le cognitiviste Donald Hoffman pousse la même idée d'un cran, du côté de la perception. Son théorème — surnommé <em>Fitness-Beats-Truth</em>, « la valeur adaptative bat la vérité » — compare dans des simulations deux stratégies : un organisme qui perçoit la structure réelle de son environnement, et un organisme qui ne perçoit que ce qui compte pour sa survie. Le second gagne, et pas de peu.</p>
+<p>Son image est celle du bureau d'ordinateur. L'icône d'un fichier est un petit rectangle bleu dans le coin de l'écran. Le fichier, lui, est un motif de tensions dans une mémoire. L'icône n'est pas une représentation fausse du fichier : elle n'est pas du tout une représentation du fichier. Elle est une poignée. Et c'est exactement parce qu'elle cache le circuit que tu peux travailler. Hoffman soutient que notre perception entière est de cette nature : une interface utile, pas une fenêtre.</p>
+
+<h4>Et maintenant ton objection — qui est la bonne</h4>
+<p>Ta note ne s'arrête pas là. Tu as écrit : <em>les deux vont tendre à se rejoindre</em>. Six mots, et c'est la réponse standard des philosophes naturalistes à Plantinga, celle d'Elliott Sober notamment. Tu as écrit l'objection sans savoir que c'était l'objection. Elle mérite d'être dépliée, parce que c'est là que tout se joue.</p>
+<p>L'idée est celle du coût. Pour que de fausses croyances produisent durablement le bon comportement, il faut que les erreurs soient <em>coordonnées</em> avec le monde. Reprends Paul et son tigre : il lui faut une croyance fausse sur le tigre (c'est une peluche), <em>plus</em> un désir compensatoire très spécifique (caresser les peluches en reculant), <em>plus</em> le même montage pour le serpent, le ravin, le champignon vénéneux, le cousin qui le trahit. Chaque situation demande son erreur sur mesure.</p>
+<p>Or une erreur sur mesure n'est possible que si quelque chose, dans le système, sait déjà ce qu'il faut faire — donc suit le monde. Tu n'as pas économisé la vérité : tu l'as déplacée, et tu as payé en plus le montage qui la masque. Un système qui suit simplement le monde est plus court. La sélection, qui est une machine à économiser, le préfère.</p>
+<p>Conclusion de l'objection : le vrai n'est pas visé, mais il est <em>souvent atteint</em>, parce qu'il est le chemin le moins cher vers l'efficace. Voilà pourquoi les deux tendent à se rejoindre, comme tu l'avais vu.</p>
+
+<h4>Alors où divergent-ils vraiment ?</h4>
+<p>C'est ici, et nulle part ailleurs, que ton sujet devient intéressant. Si l'argument général est désamorcé, les cas particuliers, eux, tiennent. Il y en a trois sortes, et elles sont solides.</p>
+<p><strong>Les erreurs asymétriques.</strong> Reviens au buisson. Confondre le vent avec un prédateur te coûte une minute de course. Confondre un prédateur avec le vent te coûte ta vie. Quand les deux erreurs n'ont pas le même prix, la sélection ne te donne pas un détecteur juste : elle te donne un détecteur <em>biaisé du côté le moins cher</em>. L'anthropologue Justin Barrett a baptisé le résultat le détecteur d'agents hypersensible, et il en tire une hypothèse sur l'origine des croyances religieuses : un appareil mental qui voit des intentions partout parce que le coût de ne pas en voir une était mortel. Remarque l'ironie : l'argument de Plantinga visait à défendre le théisme, et le même raisonnement sert ici à expliquer la croyance religieuse sans la supposer vraie. Les deux usages sont légitimes et ils ne se répondent pas, ce qui devrait te rendre prudent avec les deux.</p>
+<p><strong>Les illusions sur soi.</strong> Depuis Taylor et Brown en 1988, la psychologie documente que les gens en bonne santé mentale se surestiment : plus de contrôle qu'ils n'en ont, plus de chances que la moyenne, un avenir plus favorable. Les sujets dépressifs sont souvent plus exacts. Robert Trivers a proposé l'explication la plus dérangeante dans <em>The Folly of Fools</em> : on se trompe soi-même pour mieux tromper les autres, parce qu'un menteur qui croit son mensonge ne produit aucun des signaux du mensonge. Ici, la fausseté n'est pas un sous-produit, c'est la fonction.</p>
+<p><strong>La compression.</strong> Tu vois une octave de lumière sur un spectre immense, tu n'entends ni les ultrasons ni les infrasons, ta couleur est une construction à trois canaux. Mais attention, et c'est une distinction qu'il faut tenir fermement : tout ça est de l'<em>incomplétude</em>, pas de la <em>fausseté</em>. Une carte au 1/25 000 n'est pas un mensonge. Hoffman a besoin de bien plus que de la compression pour sa thèse, et c'est précisément ce que ses critiques — notamment en psychologie de la perception — lui reprochent : ses simulations montrent que la perception n'est pas une copie, ce que personne ne conteste, pas qu'elle se trompe sur la structure qui compte.</p>
+
+<h4>La limite honnête</h4>
+<p>L'argument de Plantinga a un défaut de construction dont tu dois te méfier, parce qu'il frappe aussi les arguments que tu aimeras : il prouve trop. Toute faculté dont on ne peut vérifier la fiabilité qu'en s'en servant est logiquement dans ce cercle — c'est le cercle de Descartes, et Thomas Reid y répondait déjà au XVIII<sup>e</sup> siècle que si l'on exige une garantie extérieure à toutes nos facultés, on n'en aura jamais aucune, y compris dans un univers créé. Un argument qui disqualifie toute connaissance ne disqualifie en particulier rien. Si tu veux voir la discussion au complet, le volume de réponses dirigé par James Beilby, <em>Naturalism Defeated?</em> (2002), rassemble les objections et la réplique de Plantinga.</p>
+
+<h4>Ce que ça change pour toi, concrètement</h4>
+<p>Oublie un instant la savane. Le raisonnement vaut pour n'importe quel processus de sélection, pas seulement la biologie. Partout où des croyances sont filtrées par leur <em>rendement</em> plutôt que par leur exactitude, tu dois t'attendre au même écart.</p>
+<p>Prends les marchés. Une intuition de trader est sélectionnée par un compte de résultat sur quelques années. Si un biais paie pendant vingt ans puis ruine la vingt-et-unième, il sera sélectionné pendant vingt ans. Les croyances qui survivent dans une salle de marché sont celles qui ont payé, ce qui n'est pas la même chose que celles qui décrivaient le monde.</p>
+<p>Prends les échecs, que tu connais mieux que moi. Ta reconnaissance de motifs a été entraînée par des parties gagnées, pas par des positions correctement évaluées. C'est pour ça que tu joues vite et bien les positions qui <em>ressemblent</em> à ce que tu connais — et que les gaffes arrivent précisément là, dans la position qui ressemble et qui n'est pas. Ton intuition n'est pas un organe de vérité. C'est un organe de rendement, qui atteint souvent la vérité parce que c'est le chemin le plus court, et qui te lâche exactement aux endroits où le chemin le plus court passe à côté.</p>
+`,
+question: "Trouve une croyance que tu tiens pour vraie et qui a été sélectionnée chez toi par son rendement — elle t'a fait gagner, réussir, tenir — plutôt que par une vérification. Quel serait le coût, pour toi, de découvrir qu'elle est fausse ? Si ce coût est élevé, tu viens de trouver une erreur asymétrique.",
+plus: "Alvin Plantinga, <em>Where the Conflict Really Lies</em> (2011), la version lisible de l'argument · James Beilby (dir.), <em>Naturalism Defeated?</em> (2002), pour les objections et la réponse · Donald Hoffman, <em>The Case Against Reality</em> (2019) · Robert Trivers, <em>The Folly of Fools</em> (2011) · Justin Barrett, <em>Why Would Anyone Believe in God?</em> (2004) pour le détecteur d'agents"
+},
+
+{
+id: "beaucombi",
+titre: "La combinaison est-elle belle ?",
+sous: "On ne prouve pas qu'une chose est belle, mais on peut apprendre à la voir",
+note: "On peut se convaincre que quelque chose est beau ? Une combinaison belle d'échecs.",
+src: "Ton carnet — Philo takes / Refs, septembre 2026",
+min: 7,
+corps: `
+<p>Londres, 1851. Anderssen contre Kieseritzky. Au fil de la partie, Anderssen donne un fou, puis ses deux tours, puis sa dame, et fait mat avec ses pièces mineures. On l'appelle depuis l'Immortelle.</p>
+<p>Montre la position finale à quelqu'un qui ne joue pas. Il voit des figurines en bois. Montre-la à un joueur à 1800 Elo : il la trouve belle, immédiatement, sans réfléchir, comme on trouve beau un visage.</p>
+<p>Rien n'a changé sur l'échiquier. Tout a changé dans celui qui regarde. C'est ta question, et elle est plus coriace qu'elle n'en a l'air : peut-on <em>se convaincre</em> que quelque chose est beau ?</p>
+
+<h4>Kant dit non, et il est catégorique</h4>
+<p>La <em>Critique de la faculté de juger</em> (1790) tient en grande partie sur un paradoxe que Kant assume. Quand tu dis « c'est beau », tu ne dis pas « ça me plaît » : tu prétends que les autres devraient être d'accord. Personne ne discute les goûts en matière de vin chaud ; tout le monde discute un film. Le jugement de goût réclame l'assentiment universel.</p>
+<p>Et pourtant, dit Kant, il n'existe aucune règle du beau. Aucun principe dont on déduirait qu'une chose est belle. Il va jusqu'à décrire la scène, au paragraphe 33 : si quelqu'un m'énumère tous les mérites d'un poème pour me prouver qu'il est beau, et que je ne sens rien, je me bouche les oreilles. Pas par entêtement — parce que la démonstration est hors sujet. Une raison ne peut pas me faire éprouver.</p>
+<p>D'où le mot de Kant : une universalité <em>subjective</em>. Je réclame ton accord, et je n'ai aucun moyen de te l'arracher.</p>
+
+<h4>Ton contre-exemple</h4>
+<p>Maintenant reviens à l'Immortelle. Le joueur de 1800 ne naît pas en la trouvant belle : il l'a appris. Et il l'a appris en partie par des <em>phrases</em>. Quelqu'un lui a dit : regarde, le fou noir est enfermé depuis dix coups, il ne participera jamais ; regarde, le roi n'a aucune case de fuite depuis le dix-huitième ; regarde, chaque sacrifice ferme une porte.</p>
+<p>Si le goût ne s'argumente pas, qu'est-ce que ces phrases ont fait ?</p>
+
+<h4>Sibley : on ne prouve pas, on fait voir</h4>
+<p>La sortie a été trouvée en 1959 par le philosophe anglais Frank Sibley, dans un article resté célèbre, « Aesthetic Concepts ». Sa thèse : les concepts esthétiques — élégant, poignant, équilibré, lourd — ne sont gouvernés par aucune condition. Aucune liste de propriétés non esthétiques (telles mesures, telles couleurs, tel nombre de coups) n'entraîne jamais « c'est élégant ». Kant a raison sur ce point.</p>
+<p>Mais Sibley observe ce que font réellement les critiques, et ce n'est pas démontrer. Ils pointent du doigt. Ils comparent avec autre chose. Ils emploient une métaphore. Ils répètent. Ils font reculer de trois mètres, ou rapprocher. Et parfois, chez l'autre, quelque chose bascule — et il voit. Sibley appelle ça une preuve <em>perceptive</em> : ce n'est pas un argument, mais ce n'est pas rien non plus, et ça s'enseigne.</p>
+<p>Donc Kant et ton exemple ne se contredisent pas. Les phrases du professeur d'échecs n'étaient pas des prémisses, c'étaient des <em>indications de regard</em>. Tu n'as pas été convaincu, tu as été conduit jusqu'à voir. La différence n'est pas un détail : une conclusion se transmet par la parole seule, une perception demande que tu sois devant la chose.</p>
+
+<h4>L'objection sérieuse, et elle est contre toi</h4>
+<p>Voici celle qu'il faut affronter, parce qu'elle est la plus économique. Et si la beauté d'une combinaison n'était que la reconnaissance entraînée de ce qui <em>gagne</em> ? Tu as passé des milliers d'heures à associer certaines configurations à la victoire ; le plaisir que tu éprouves devant l'Immortelle serait le signal de récompense d'un détecteur d'efficacité bien calibré. Pas de beauté là-dedans : de l'utilité intériorisée. Et au passage, le désintéressement de Kant s'effondre, puisque ton jugement serait du pur intérêt, simplement devenu automatique.</p>
+<p>L'objection est forte. Elle a un défaut, et ton exemple le fournit.</p>
+<p>Les moteurs d'échecs ont réexaminé les grandes parties du XIX<sup>e</sup> siècle, l'Immortelle comprise. Verdict : les sacrifices d'Anderssen ne sont pas objectivement forcés, Kieseritzky avait des défenses, et un ordinateur à deux mille Elo au-dessus des deux joueurs trouve mieux pour les deux camps.</p>
+<p>Et alors ? L'Immortelle est toujours belle. Personne, en 1985, n'a cessé de la trouver belle parce qu'un programme avait trouvé une défense. Si la beauté n'était qu'un détecteur d'efficacité, la réfutation devrait l'éteindre, exactement comme apprendre qu'un billet est faux éteint l'envie de l'empocher. Ça n'arrive pas. Le jugement esthétique survit à la réfutation du jugement pratique : ce sont donc bien deux choses.</p>
+<p>Mieux : dans ta propre pratique, les coups les plus beaux ne sont pas les meilleurs. Le sacrifice spectaculaire est souvent inférieur au coup tranquille qui améliore un fou. Tu le sais et tu continues à préférer le premier — en tant que spectacle, pas en tant que coup. C'est exactement ce que Kant voulait dire par désintéressé : ton plaisir ne dépend pas de ce que la chose te rapporte.</p>
+
+<h4>Ce qui complique quand même Kant</h4>
+<p>Un résultat empirique vient brouiller le tableau, et il faut le dire. Robert Zajonc, en 1968, a établi l'effet de simple exposition : à force de voir une forme, un visage, un motif, on l'aime davantage — sans aucune raison, sans même s'en souvenir. Une part de ton goût est donc une fonction quasi mécanique du nombre d'expositions.</p>
+<p>Si c'est vrai, alors la réponse à ta question est partiellement oui, mais pas comme tu l'imaginais. Tu ne peux pas te persuader par des raisons. Tu peux te placer dans les conditions : revenir, regarder encore, rester devant. On ne se convainc pas qu'une chose est belle, on s'y <em>expose</em> — et c'est une méthode, pas un hasard.</p>
+
+<h4>Là où ça te concerne vraiment</h4>
+<p>Le cas des échecs n'est pas isolé, il est le modèle d'une famille entière.</p>
+<p><strong>Les mathématiques.</strong> G. H. Hardy, dans <em>A Mathematician's Apology</em> (1940), soutient qu'un théorème laid n'a pas d'avenir, et que la beauté d'une démonstration — son économie, son inévitabilité — est un critère de travail, pas un ornement. Tu as fait de la prépa : tu sais reconnaître une démonstration élégante d'une démonstration qui marche. Tu ne savais pas le faire en seconde.</p>
+<p><strong>La musique, et c'est ton vrai sujet.</strong> Un accord que tu n'entends pas aujourd'hui, tu l'entendras. Une tension que tu ne perçois pas, quelqu'un peut te la faire percevoir — en jouant la résolution, puis en l'ôtant, puis en la rejouant. C'est le même geste que le professeur d'échecs : aucune démonstration, de l'attention dirigée. Tu places ton point faible musical dans l'oreille et non dans les doigts ; c'est précisément la bonne description, et c'est une bonne nouvelle. L'oreille est la faculté dont ce texte dit qu'elle s'éduque.</p>
+
+<h4>La limite honnête</h4>
+<p>Il faut finir par le cas qui résiste. Parfois, on a tout fait — pointé, comparé, répété, exposé — et l'autre ne voit rien. Il n'y a alors aucune instance supérieure. Pas de mesure, pas d'expérience qui tranche, pas de « regarde encore » qui ne soit déjà épuisé.</p>
+<p>C'est l'aveu que contient le paradoxe de Kant : l'universalité du beau n'est pas un fait constaté, c'est une <em>exigence</em> que nous adressons aux autres et que rien ne garantit. Nous disons « tu devrais voir », pas « tu vois forcément ». Et la question qui reste ouverte, celle qui vaut d'être posée : cette exigence est-elle une prétention injustifiée, ou le signe qu'on parle bien de quelque chose qui est dans l'objet ?</p>
+`,
+question: "Nomme une chose que tu as trouvée belle seulement après avoir appris à la voir — une ouverture, une démonstration, un accord. Puis nomme une chose que les autres trouvent belle et que tu ne vois toujours pas. À quoi ressemblerait, pour la seconde, quelqu'un qui te la ferait voir plutôt que te la prouver ?",
+plus: "Kant, <em>Critique de la faculté de juger</em> (1790), les paragraphes 1 à 9 et le 33 — courts et lisibles isolément · Frank Sibley, « Aesthetic Concepts » (1959) · G. H. Hardy, <em>A Mathematician's Apology</em> (1940) · la partie Anderssen–Kieseritzky, Londres 1851, à rejouer coup par coup"
 }
 ];
 
