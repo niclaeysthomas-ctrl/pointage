@@ -1771,6 +1771,7 @@
 <script src="lectures-closing.js"></script>
 <script src="lectures-ielts.js"></script>
 <script src="lectures-takes.js"></script>
+<script src="livres-notes.js"></script>
 <script src="cours.js"></script>
 <script src="mots.js"></script>
 <script src="regles.js"></script>
@@ -1830,7 +1831,7 @@ const CATALOGUE=[
     {n:"LUTÈCE",       e:"🕯️", u:"lutece/",    d:"carto souterraine"}]}
 ];
 /* ─── LES DOSSIERS ───
-   Cap sur le stage de janvier : trois priorités, chacune tous les jours.
+   Cap sur la campagne septembre 2027 : trois priorités, chacune tous les jours.
    Tout le reste vit dans « Le reste » : visible, cochable, mais hors compte. */
 const CATS0=[
   {id:"anglais",  nom:"Anglais",   e:"🇬🇧", rot:0},
@@ -1911,6 +1912,16 @@ function load(){
       s.apps.forEach(a=>{ if(!devant.includes(a)) a.cat=""; });
       s.apps=devant.concat(s.apps.filter(a=>!devant.includes(a)));
       s.mig="stage1"; s.appsMod=Date.now();
+      localStorage.setItem(KEY,JSON.stringify(s));
+    }
+  }catch(e){}
+  /* Altur signé (déc. 2026) : la cible n'est plus le stage de janvier mais la
+     fin de la fenêtre de candidature pour septembre 2027. On ne migre que si la
+     date stockée est l'ancienne — une date choisie à la main est respectée. */
+  try{
+    if(s.mig2!=="stage2"){
+      if(s.stageDate && s.stageDate<"2027-02-01") s.stageDate="2027-02-28";
+      s.mig2="stage2";
       localStorage.setItem(KEY,JSON.stringify(s));
     }
   }catch(e){}
@@ -2214,6 +2225,7 @@ function render(){
       </div><div class="col-r">
         ${candCardHtml()}
         ${workCardHtml()}
+        <details class="ktips"><summary><b>🎯 La campagne septembre 2027</b></summary>${campagneBody()}</details>
         <details class="ktips"><summary><b>💼 La méthode des 5 candidatures par jour</b></summary>${stageTipsBody()}</details>
       </div></div>`;
   else if(T==="cahier") corps=cahierHtml();
@@ -2944,7 +2956,7 @@ function briefAll(){
   if(cToday()<C_OBJ){
     const k=cToday(), m=C_OBJ-k, str=cStreak();
     add({k:"cands", score:90+Math.min(str,10), e:"📨", t:k?"Encore "+m+" candidature"+(m>1?"s":"")+" aujourd'hui":C_OBJ+" candidatures aujourd'hui",
-      w:(k?k+" envoyée"+(k>1?"s":"")+" sur "+C_OBJ+". ":"")+(str>0?"Tu tiens "+str+" jour"+(str>1?"s":"")+" d'affilée à "+C_OBJ+" ou plus — ne casse pas la série. ":"")+"Le stage de janvier se joue maintenant.",
+      w:(k?k+" envoyée"+(k>1?"s":"")+" sur "+C_OBJ+". ":"")+(str>0?"Tu tiens "+str+" jour"+(str>1?"s":"")+" d'affilée à "+C_OBJ+" ou plus — ne casse pas la série. ":"")+"La fenêtre de janvier-février se joue maintenant.",
       a:[{l:"＋1 candidature", c:"go", f:"closeOv();cPlus()"}]});
   }
   const fp=forgePlan();
@@ -4047,7 +4059,7 @@ function jCardHtml(){
 }
 
 /* ═══════════════════════════════════════════════════════════════════
-   LES CANDIDATURES — le compteur du stage de janvier.
+   LES CANDIDATURES — le compteur de la campagne septembre 2027.
    Chaque +1 est une ligne du tableau : le chiffre et le suivi ne peuvent
    donc jamais se contredire. Une ligne porte son heure de modif (`mod`)
    pour que la synchro tranche entre deux appareils.
@@ -4133,7 +4145,7 @@ function cEdit(id,neuf){
   cEditSt=c.st||"envoyee";
   sheet(`<h3>${neuf?"＋1 candidature 🎯":"📨 Candidature"}</h3>
     <div class="fld"><label>Entreprise</label><input id="cE" placeholder="Ex : Rothschild & Co"></div>
-    <div class="fld"><label>Poste</label><input id="cP" placeholder="Ex : Stage M&A — janvier"></div>
+    <div class="fld"><label>Poste</label><input id="cP" placeholder="Ex : Stage M&A — septembre 2027"></div>
     <div class="fld"><label>Lien de l'offre</label><input id="cL" type="url" inputmode="url" placeholder="https://…" autocapitalize="off" spellcheck="false"></div>
     <div class="fld"><label>Contact</label><input id="cC" placeholder="Ex : Paul Martin · paul.martin@lazard.com" autocapitalize="words"></div>
     <div class="fld"><label>Envoyée le</label><input id="cD" type="date"></div>
@@ -4264,7 +4276,7 @@ function cList(){
   }).join("");
 }
 /* ---- les statistiques ---- */
-function cStage(){ return S.stageDate||"2027-01-04"; }
+function cStage(){ return S.stageDate||"2027-02-28"; }
 function cJours(){ return Math.round((Date.parse(cStage()+"T12:00:00")-Date.parse(today()+"T12:00:00"))/864e5); }
 function cPct(a,b){ return b?Math.round(100*a/b)+" %":"—"; }
 function cStatsSheet(){
@@ -4283,7 +4295,7 @@ function cStatsSheet(){
   const reste=j>0?j*C_OBJ:0;
   sheet(`<h3>📊 Statistiques</h3>
     <div class="ccount">
-      <div><b>${j>0?"J-"+j:j===0?"Jour J":"Démarré"}</b><small>avant le stage · ${cDate(cStage())} ${cStage().slice(0,4)}</small></div>
+      <div><b>${j>0?"J-"+j:j===0?"Jour J":"Démarré"}</b><small>avant la fin de la fenêtre · ${cDate(cStage())} ${cStage().slice(0,4)}</small></div>
       <button class="crel" onclick="cStageEdit()">✎ Date</button>
     </div>
     ${j>0?`<div class="cr2" style="margin:-4px 2px 12px">Au rythme de ${C_OBJ} par jour, encore environ <b>${reste}</b> candidatures d'ici là.</div>`:""}
@@ -5163,7 +5175,7 @@ function openCadre(keep){
   sheet(`<h3>🛡️ Mon cadre</h3>
     <div class="ksub" style="text-align:left">Le Pointage tient le cadre, Temps d'écran tient le plafond. Les règles se durcissent tout de suite ; pour les assouplir, il faut attendre 48 h — le temps que l'envie passe.</div>
     <div class="ksec"><h4>💭 Mon pourquoi</h4><p>Écris-le un bon jour. Il s'affiche à la porte d'Instagram et les jours où ça flanche.</p>
-      <textarea id="cWhy" placeholder="Ex : décrocher mon stage en janvier, parler espagnol pour de vrai, être fier de mes soirées.">${esc(C.why)}</textarea></div>
+      <textarea id="cWhy" placeholder="Ex : décrocher mon stage de septembre 2027, parler espagnol pour de vrai, être fier de mes soirées.">${esc(C.why)}</textarea></div>
     <div class="ksec"><h4>🔗 La chaîne</h4><p>Un jour compte quand tes priorités sont faites. Un raté isolé est couvert par un joker (2 par mois) ; deux ratés de suite cassent la chaîne.</p>
       <div class="kstp"><div class="kl">Chaîne actuelle</div><div class="kv">${ch.n} j</div></div>
       <div class="kstp"><div class="kl">Jokers restants ce mois-ci</div><div class="kv">${ch.left}/2</div></div>
@@ -5631,7 +5643,7 @@ function claudeSnap(days){
   const t=today(), C=acc(), ch=chaine(), L=[], AC=catsActives();
   L.push("# Le Pointage → Claude");
   L.push(new Date().toLocaleDateString("fr-FR",{weekday:"long",day:"numeric",month:"long",year:"numeric"})+", "+hhmmOf(Date.now()));
-  L.push("Contexte : mon tableau de bord quotidien — priorités pour mon stage de janvier, apps d'entraînement, candidatures, garde-fous anti-scroll. Réponds-moi en français.");
+  L.push("Contexte : mon tableau de bord quotidien — priorités pour ma campagne de candidatures (stage de septembre 2027), apps d'entraînement, candidatures, garde-fous anti-scroll. Réponds-moi en français.");
   L.push("");
   L.push("## Aujourd'hui");
   L.push("- Priorités : "+(AC.length?AC.map(c=>c.nom+" "+(catDone(c.id)?"✓":"✗")).join(" · "):"aucune définie")+(C.minDay[t]?" (jour minimum)":""));
@@ -6105,7 +6117,7 @@ const CO_REACT={
   reveil:["Réveil fait. Le cœur tourne, la tête suit. La suite.","Neuf minutes que 95 % des gens ne font pas. Continue."],
   sport:["Séance faite. Personne ne te l'a demandé, tu l'as fait quand même. C'est ça, la discipline.","Coché. Tu viens de faire la chose la plus dure de la matinée. Le reste est plus facile."],
   ptidej:["Recharge faite. On passe au travail.","Mange, douche, et au boulot. Le matin, c'est là que tu gagnes."],
-  cands:["Cinq candidatures. Le stage de janvier se construit exactement comme ça : une par une.","Envoyé. Chaque candidature est un ticket de loterie que les autres n'achètent pas."],
+  cands:["Cinq candidatures. Le stage de septembre se construit exactement comme ça : une par une.","Envoyé. Chaque candidature est un ticket de loterie que les autres n'achètent pas."],
   soir:["Journée fermée honnêtement. C'est ce qui sépare ceux qui progressent de ceux qui se racontent des histoires."],
   tel:["Téléphone dehors. Ta nuit t'appartient. Bonne nuit."]
 };
@@ -6118,7 +6130,7 @@ function coLine(c){
   if(h>=23||h<5) return "Il est tard. Rien sur cet écran ne vaut une heure de sommeil avant l'IELTS. Pose le téléphone hors de la chambre.";
   if(c.allDone) return "Tout est coché. C'est comme ça qu'on devient quelqu'un de fiable : un jour après l'autre. Ferme la journée au rituel du soir, puis repos.";
   if(c.done===0&&h<11) return pick(["Debout. Un verre d'eau, puis on enchaîne. On ne négocie pas avec le lit.","Le lit est chaud. Tes objectifs ne sont pas dedans. Premier geste : l'eau.","La journée ne t'a pas encore battu. Ne la laisse pas commencer maintenant."]);
-  if(c.cours) return "Tu es en cours. Téléphone retourné, tu écoutes et tu prends des notes. Ce que tu apprends là, c'est ce que tu vendras en entretien en janvier.";
+  if(c.cours) return "Tu es en cours. Téléphone retourné, tu écoutes et tu prends des notes. Ce que tu apprends là, c'est ce que tu vendras en entretien cet hiver.";
   if(c.late>=2) return "Tu as "+c.late+" choses en retard sur le plan. Pas de drame, pas d'excuse non plus : je les ai replacées. On attaque la suivante, maintenant.";
   if(c.sosWin) return "Tu as battu l'envie de scroller "+c.sosWin+" fois aujourd'hui. Ça, c'est de la discipline, pas de la motivation.";
   if(h>=20) return "La journée se ferme bientôt. Ce qui n'est pas fait à 21 h 30, tu le notes honnêtement au rituel. Pas de rattrapage à minuit.";
@@ -6250,6 +6262,20 @@ function chainHtml(){
     <div class="kchain-d">${days.map(d=>`<i class="${dayOk(d)?"ok":""} ${d===t?"t":""}" title="${d}"></i>`).join("")}</div>
     <div class="kpts-f">14 derniers jours · un raté isolé est couvert par un joker, deux de suite cassent la chaîne</div></div>`;
 }
+/* LA CAMPAGNE SEPTEMBRE 2027 — le résumé de ce qu'il y a à faire.
+   Altur est signé (mars → fin août 2027, six mois pile, plafond légal).
+   Reste le stage de septembre 2027 : le dernier avant le diplôme 2028,
+   donc celui qui se transforme en offre. */
+function campagneBody(){ return campagneHtml().replace(/^<div class="ktips"><b>[^<]*<\/b>/,"").replace(/<\/div>\s*$/,""); }
+function campagneHtml(){
+  return `<div class="ktips"><b>🎯 La campagne septembre 2027</b>
+    <p><b>La fenêtre, c'est janvier et février.</b> À partir de mars tu es chez Altur et tu n'as plus la bande passante. Les stages de six mois qui démarrent en septembre se recrutent à Paris entre février et mai : les process se lancent maintenant.</p>
+    <p>1. <b>Viser le M&amp;A en banque d'abord.</b> C'est la case qui manque à ton profil — le PE français recrute des gens passés par là. Puis transaction services et due diligence financière. Big 4 <i>deals</i>, pas Big 4 <i>consulting</i>.<br>
+    2. <b>Relancer les sept cabinets de l'OP34</b> — EY-Parthenon, Bain, Roland Berger, Oliver Wyman, BCG, A.T. Kearney, Kéa. Ils t'ont vu travailler ; la signature Altur est le prétexte pour reprendre contact sans demander de faveur.<br>
+    3. <b>Combler le trou technique.</b> Ton CV ne prouve aucune valorisation : le seul gros livrable Excel est un cas de décarbonation. Un LBO et un DCF déroulés de tête avant les entretiens.<br>
+    4. <b>Se désister proprement</b> des process encore ouverts pour mars, par écrit et nommément. Le marché parisien junior est étroit.<br>
+    5. <b>Cinq candidatures par jour</b> — la méthode juste en dessous.</p></div>`;
+}
 function stageTipsBody(){ return stageTipsHtml().replace(/^<div class="ktips"><b>[^<]*<\/b>/,"").replace(/<\/div>\s*$/,""); }
 function stageTipsHtml(){
   return `<div class="ktips"><b>💼 La méthode des 5 par jour</b>
@@ -6298,7 +6324,7 @@ function coachDays(n){ return Array.from({length:n},(_,i)=>dayShift(today(),-i))
 function coachDoc(){
   const t=today(), w=(()=>{ try{ const x=ptsWeek(); return x+" pts sur 7 jours ("+ptsGrade(x).g[1]+")"; }catch(e){ return ""; } })();
   const E=ech(), ch=chaine();
-  const head=["# Le Pointage → Coach", "Contexte : Thomas, étudiant ESCP. Objectifs : IELTS"+(E?" le "+E.date+" (J-"+dDiff(t,E.date)+")":"")+", stage de 6 mois dès janvier 2027 (M&A, TS, conseil), sport quotidien, moins de scroll. Réponds en français.",
+  const head=["# Le Pointage → Coach", "Contexte : Thomas, étudiant ESCP. Stage de PE chez Altur Investissement de mars à août 2027, convention signée. Objectif en cours : décrocher le stage de 6 mois de septembre 2027 (M&A, transaction services, conseil) — la fenêtre de candidature est janvier-février. Sport quotidien, moins de scroll. Réponds en français.",
     "Chaîne : "+ch.n+" j · "+w+" · candidatures au total : "+cAll().length, ""].join("\n");
   const jours={}; coachDays(3).forEach(d=>{ jours[d]=dayReport(d); });
   return {head, jours};
@@ -6352,6 +6378,26 @@ function lecPos(id,v){ let P={}; try{ P=JSON.parse(localStorage.getItem(LIREPOS)
   if(v===undefined) return P[id]||0;
   P[id]=v; try{ localStorage.setItem(LIREPOS,JSON.stringify(P)); }catch(e){} }
 function lecNext(){ const L=lir(), A=lecs(); return A.find(a=>!L.lus[a.id])||null; }
+
+/* ---- 📖 le filtre de « Mes lectures » (14/12) ----
+   Les 74 textes tenaient dans une seule liste où les ✓ se mélangeaient aux ○ :
+   il ne voyait plus ce qui restait et croyait qu'il en manquait. Par défaut on
+   ne montre que ce qui reste à lire ; le compte complet est écrit au-dessus,
+   c'est lui qui répond à la question « il en manque ? ». */
+function lecFlt(){ const L=lir(); if(L.flec!=="lues"&&L.flec!=="tout") L.flec="reste"; return L.flec; }
+function lecEtat(a){ if(lir().lus[a.id]) return "lue"; return lecPos(a.id)>0.03?"encours":"alire"; }
+function lecCompte(){ const n={lue:0,encours:0,alire:0}; lecs().forEach(a=>n[lecEtat(a)]++);
+  n.tout=lecs().length; n.reste=n.alire+n.encours; return n; }
+function lecListe(){ const f=lecFlt();
+  return lecs().filter(a=>{ const e=lecEtat(a); return f==="tout"||(f==="lues"?e==="lue":e!=="lue"); }); }
+function lecFltSet(v,ou){ lir().flec=v; save(); if(ou==="sheet") lireSheet(); else render(); }
+function lecPillsHtml(ou){ const n=lecCompte(), f=lecFlt(),
+  p=(k,l)=>`<span class="${f===k?"on":""}" onclick="lecFltSet('${k}','${ou}')">${l}</span>`;
+  return `<div class="agpills">${p("reste","À lire "+n.reste)}${p("lues","Lues "+n.lue)}${p("tout","Tout "+n.tout)}</div>`; }
+function lecVideHtml(){ const f=lecFlt(), n=lecCompte();
+  if(f==="lues") return n.lue?"":`<div class="ksub">Aucun texte lu pour l'instant.</div>`;
+  if(f==="reste"&&!n.reste) return `<div class="ksub">Les ${n.tout} textes sont lus. Note tes idées : Claude en écrira d'autres.</div>`;
+  return ""; }
 function livresVivants(){ return lir().livres.filter(b=>!b.del); }
 function livreCourant(){ return livresVivants().filter(b=>!b.fini).sort((a,b)=>(b.mod||0)-(a.mod||0))[0]||null; }
 function lireMinJours(n){ const t=today(), from=dayShift(t,-(n-1)); return lir().ses.filter(s=>s.d>=from&&s.d<=t).reduce((a,s)=>a+(s.min||0),0); }
@@ -7124,11 +7170,16 @@ function lireSheet(go){
   const nonEnv=I.filter(x=>!x.env).length;
   sheet(`<h3>📖 Lire</h3>
     <div class="ksub" style="text-align:left">${fmtMin(lireMinJours(7))} de lecture sur 7 jours · ${fmtMin(lireMinJours(30))} sur 30. La lecture du jour compte dans ta journée : un texte fini, ou 10 minutes de livre.</div>
-    <div class="ksec"><h4>Mes lectures</h4><div class="krows">${A.map(a=>{ const lu=L.lus[a.id], p=lecPos(a.id);
-      return `<div class="krow" onclick="lireOpen('${a.id}')" style="cursor:pointer"><span class="ke">${lu?"✓":p>0.03?"◐":"○"}</span><div class="kn">${esc(a.titre)}<small style="display:block;color:var(--muted);font-weight:500">${lecMin(a)} min${lu?" · lu le "+new Date(lu+"T12:00:00").toLocaleDateString("fr-FR",{day:"numeric",month:"short"}):p>0.03?" · "+Math.round(p*100)+" %":""}</small></div><b>›</b></div>`; }).join("")}</div></div>
-    <div class="ksec"><h4>Mes livres</h4><div class="krows">${B.length?B.sort((a,b)=>(a.fini?1:0)-(b.fini?1:0)||(b.mod||0)-(a.mod||0)).map(b=>{ const m=L.ses.filter(s=>s.ref===b.id).reduce((x,s)=>x+s.min,0);
-      return `<div class="krow"><span class="ke">${b.fini?"✓":"📕"}</span><div class="kn" onclick="livreEdit('${b.id}')" style="cursor:pointer">${esc(b.titre)}<small style="display:block;color:var(--muted);font-weight:500">${b.auteur?esc(b.auteur)+" · ":""}${b.pages?"p. "+(b.page||0)+"/"+b.pages+" · ":""}${fmtMin(m)}</small></div>${b.fini?"":`<button class="klire-go" onclick="livreStart('${b.id}')">▶</button>`}</div>`; }).join(""):`<div class="ksub">Aucun livre pour l'instant.</div>`}</div>
+    <div class="ksec"><h4>Mes lectures</h4>
+      <p>${lecCompte().reste} à lire · ${lecCompte().lue} lues · ${A.length} en tout.</p>
+      ${lecPillsHtml("sheet")}
+      <div class="krows">${lecListe().map(a=>{ const lu=L.lus[a.id], p=lecPos(a.id);
+      return `<div class="krow" onclick="lireOpen('${a.id}')" style="cursor:pointer"><span class="ke">${lu?"✓":p>0.03?"◐":"○"}</span><div class="kn">${esc(a.titre)}<small style="display:block;color:var(--muted);font-weight:500">${lecMin(a)} min${lu?" · lu le "+new Date(lu+"T12:00:00").toLocaleDateString("fr-FR",{day:"numeric",month:"short"}):p>0.03?" · "+Math.round(p*100)+" %":""}</small></div><b>›</b></div>`; }).join("")}</div>
+      ${lecVideHtml()}</div>
+    <div class="ksec"><h4>Mes livres</h4><div class="krows">${B.length?B.sort((a,b)=>(a.fini?1:0)-(b.fini?1:0)||(b.mod||0)-(a.mod||0)).map(b=>{ const m=L.ses.filter(s=>s.ref===b.id).reduce((x,s)=>x+s.min,0), nn=livreNotes(b.id).length;
+      return `<div class="krow"><span class="ke">${b.fini?"✓":"📕"}</span><div class="kn" onclick="livreFiche('${b.id}')" style="cursor:pointer">${esc(b.titre)}<small style="display:block;color:var(--muted);font-weight:500">${b.auteur?esc(b.auteur)+" · ":""}${b.pages?"p. "+(b.page||0)+"/"+b.pages+" · ":""}${fmtMin(m)}${nn?" · "+nn+" note"+(nn>1?"s":""):""}</small></div>${b.fini?"":`<button class="klire-go" onclick="livreStart('${b.id}')">▶</button>`}</div>`; }).join(""):`<div class="ksub">Aucun livre pour l'instant.</div>`}</div>
       <button class="btn ghost" onclick="livreEdit('')">＋ Ajouter un livre</button></div>
+    ${typeof LIVRES_NOTES!=="undefined"?lvnKsecHtml():""}
     ${aeonSec()}
     <div class="ksec"><h4>Mon carnet d'idées</h4>
       <p>Une idée entendue dans un podcast, une question qui te résiste. Notée ici, elle peut devenir un texte.</p>
@@ -7235,9 +7286,8 @@ function livreEdit(id){
     <div class="fld"><label>Auteur (facultatif)</label><input id="lvA" value="${esc(b.auteur||"")}" placeholder="Carlo Rovelli"></div>
     <div style="display:flex;gap:10px"><div class="fld" style="flex:1"><label>Page actuelle</label><input id="lvP" type="number" inputmode="numeric" value="${b.page||""}" placeholder="0"></div>
     <div class="fld" style="flex:1"><label>Nombre de pages</label><input id="lvN" type="number" inputmode="numeric" value="${b.pages||""}" placeholder="250"></div></div>
-    ${id?(()=>{ const N=lir().notes.filter(n=>n.kind==="livre"&&n.ref===id&&!n.del).sort((a,b)=>(b.mod||0)-(a.mod||0));
-      return `<div class="ksec"><h4>Ce que j'en ai retenu</h4>${N.map(n=>`<div class="krow" onclick="retEditId('${n.id}')" style="cursor:pointer"><span class="ke">✍️</span><div class="kn">${esc(n.txt)}<small style="display:block;color:var(--muted);font-weight:500">${new Date(n.d+"T12:00:00").toLocaleDateString("fr-FR",{day:"numeric",month:"short"})}${n.p?" · p. "+n.p:""}</small></div></div>`).join("")}
-        <button class="btn ghost" onclick="retEdit('livre','${id}')">✍️ Ajouter ce que j'en retiens</button></div>`; })():""}
+    ${id?(()=>{ const n=livreNotes(id).length;
+      return `<button class="btn ghost" onclick="livreFiche('${id}')">📕 ${n?n+" note"+(n>1?"s":""):"Rien d'écrit encore"} ›</button>`; })():""}
     <button class="btn" onclick="livreSave('${id||""}')">Enregistrer</button>
     ${id?`<button class="btn ghost" onclick="livreFin('${id}')">${b.fini?"↺ Je le relis":"✓ Je l'ai fini"}</button><button class="btn danger" onclick="livreDel('${id}')">Retirer ce livre</button>`:""}
     <button class="btn ghost" onclick="lireSheet()">Retour</button>`);
@@ -7248,7 +7298,7 @@ function livreSave(id){
   const L=lir(); let b=L.livres.find(x=>x.id===id);
   if(!b){ b={id:lireId()}; L.livres.push(b); }
   b.titre=t; b.auteur=v("lvA"); b.page=Math.max(0,parseInt(v("lvP"))||0); b.pages=Math.max(0,parseInt(v("lvN"))||0); b.mod=Date.now();
-  save(); toast("📕 Livre enregistré"); lireSheet();
+  save(); toast("📕 Livre enregistré"); livreFiche(b.id);
 }
 function livreFin(id){ const b=lir().livres.find(x=>x.id===id); if(!b) return; b.fini=b.fini?0:today(); if(b.fini&&b.pages) b.page=b.pages; b.mod=Date.now(); save(); toast(b.fini?"🎉 Livre terminé !":"↺ De retour sur ta pile"); lireSheet(); }
 function livreDel(id){ if(!confirm("Retirer ce livre ? Ses minutes restent dans ton historique.")) return; const b=lir().livres.find(x=>x.id===id); if(b){ b.del=1; b.mod=Date.now(); save(); } lireSheet(); }
@@ -7284,6 +7334,85 @@ function livreStop(){
   toast(m>=1?"📕 "+fmtMin(Math.min(180,Math.round(m)))+" de lecture"+(ex.p1!=null&&ex.p1>ex.p0?" · "+(ex.p1-ex.p0)+" pages":""):"Moins d'une minute : rien de noté");
 }
 function livreCancel(){ if(!confirm("Annuler ce chrono sans rien noter ?")) return; delete lir().run; save0(); livreHide(); }
+
+/* ═══════════════════════════════════════════════════════════════════
+   📓 MES CARNETS DE LECTURE (14/12) — les onze livres d'avant le Pointage.
+   Importés de Notes (Mac) le 14/12/2026, tels qu'il les a écrits. Ils vivent
+   dans livres-notes.js, PAS dans l'état : 170 ko de texte qui ne changera
+   jamais n'ont rien à faire dans un localStorage de 5 Mo partagé par toutes
+   ses apps. Lecture seule, donc ; ce qu'il écrit aujourd'hui va dans la
+   fiche du livre (livreFiche), qui, elle, se synchronise.
+   Le carnet TENAILLON fait 240 entrées : sans la recherche il est illisible,
+   c'est pour lui qu'elle existe.
+   ═══════════════════════════════════════════════════════════════════ */
+function lvns(){ return Array.isArray(window.LIVRES_NOTES)?window.LIVRES_NOTES:[]; }
+function lvnGet(id){ return lvns().find(x=>x.id===id)||null; }
+function lvnDate(d){ try{ return new Date(d+"T12:00:00").toLocaleDateString("fr-FR",{month:"long",year:"numeric"}); }catch(e){ return d; } }
+function lvnLigne(c){
+  return `<div class="krow" onclick="lvnOpen('${c.id}')" style="cursor:pointer"><span class="ke">${c.statut==="fini"?"✓":"📓"}</span>
+    <div class="kn">${esc(c.titre)}<small style="display:block;color:var(--muted);font-weight:500">${c.auteur?esc(c.auteur)+" · ":""}${c.bloc.length} note${c.bloc.length>1?"s":""} · ${lvnDate(c.d)}</small></div><b>›</b></div>`; }
+function lvnSecHtml(){
+  const C=lvns(); if(!C.length) return "";
+  return `<div class="cahbloc"><div class="cahbloc-h"><b>📓 Mes carnets de lecture</b><span>${C.length} livres</span></div>
+    <p>Tes notes de 2024-2025, reprises de Notes sur le Mac. Elles ne sont pas modifiables ici : c'est l'archive. Ce que tu écris aujourd'hui va dans la fiche du livre.</p>
+    <div class="krows">${C.map(lvnLigne).join("")}</div></div>`; }
+function lvnKsecHtml(){
+  const C=lvns(); if(!C.length) return "";
+  return `<div class="ksec" id="ls-carnets"><h4>📓 Mes carnets de lecture</h4>
+    <p>Onze livres lus avant cette app, notés dans Notes entre janvier 2024 et mars 2025. Archive : on les relit, on n'y écrit plus.</p>
+    <div class="krows">${C.map(lvnLigne).join("")}</div></div>`; }
+
+let lvnCur=null, lvnQ="", lvnT0=0, lvnAcc=0;
+function lvnNorm(x){ return String(x==null?"":x).toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g,""); }
+function lvnCorps(c){
+  const q=lvnNorm(lvnQ.trim());
+  if(!q) return c.bloc.map(b=>b[0]==="h"?`<h3>${esc(b[1])}</h3>`:`<p>${esc(b[1])}</p>`).join("");
+  let titre="", out=[], n=0;
+  c.bloc.forEach(b=>{ if(b[0]==="h"){ titre=b[1]; return; }
+    if(lvnNorm(b[1]).includes(q)){ n++;
+      out.push(`<p>${titre?`<small style="display:block;color:var(--muted);font-weight:700">${esc(titre)}</small>`:""}${esc(b[1])}</p>`); } });
+  return `<p><b>${n} passage${n>1?"s":""}</b> sur « ${esc(lvnQ.trim())} »${n?"":" — rien trouvé."}</p>`+out.join("");
+}
+function lvnMaj(){ const el=document.getElementById("lvnC"); if(el&&lvnCur) el.innerHTML=lvnCorps(lvnGet(lvnCur)); }
+function lvnChercher(v){ lvnQ=v; lvnMaj(); }
+function lvnOpen(id){
+  const c=lvnGet(id); if(!c) return;
+  closeOv(); lvnCur=id; lvnQ=""; lvnT0=Date.now(); lvnAcc=0;
+  const el=lireEl();
+  el.innerHTML=`<div class="lr-top"><button onclick="lvnClose()" aria-label="Fermer">✕</button><div class="lr-t">${esc(c.titre)}</div>
+      <button onclick="lireFs(-1)" aria-label="Texte plus petit">A−</button><button onclick="lireFs(1)" aria-label="Texte plus grand">A+</button></div>
+    <article class="lr-art">
+      <div class="eyebrow">Ton carnet · ${c.bloc.length} notes · ${lvnDate(c.d)}${c.maj!==c.d?" → "+lvnDate(c.maj):""}</div>
+      <h1>${esc(c.titre)}</h1>
+      ${c.auteur?`<p class="lr-sous">${esc(c.auteur)}${c.statut==="fini"?" · tu l'as fini":""}</p>`:""}
+      ${c.sous?`<div class="lr-note"><b>Ce carnet</b>${esc(c.sous)}</div>`:""}
+      <div class="fld"><label>Chercher dans ce carnet</label><input type="search" autocomplete="off" oninput="lvnChercher(this.value)" placeholder="Un mot, un nom, un concept…"></div>
+      <div class="lr-corps" id="lvnC">${lvnCorps(c)}</div>
+      <div class="lr-q"><b>📕 Le reprendre ?</b>Si tu veux le relire ou continuer à le noter, ajoute-le à tes livres : les notes d'aujourd'hui, elles, se synchronisent entre tes appareils.</div>
+      <button class="btn" onclick="lvnSuivre('${c.id}')">＋ L'ajouter à mes livres</button>
+      <button class="btn ghost" onclick="lvnClose()">Fermer</button>
+    </article>`;
+  lireFs(0); el.classList.add("on"); document.body.style.overflow="hidden"; el.scrollTop=0;
+}
+function lvnClose(){
+  if(!lvnCur) return;
+  const id=lvnCur, m=Math.min(60,(lvnAcc+(lvnT0?Date.now()-lvnT0:0))/6e4); lvnCur=null; lvnT0=0; lvnAcc=0;
+  lireSes("carnet",id,m);
+  const el=document.getElementById("lire"); if(el){ el.classList.remove("on"); el.innerHTML=""; }
+  document.body.style.overflow=""; render(); if(m>=1) toast("📓 "+Math.round(m)+" min de relecture notées");
+}
+/* Le même garde-fou que la liseuse : écran éteint, le chrono s'arrête. */
+document.addEventListener("visibilitychange",()=>{
+  if(lvnCur){ if(document.hidden){ lvnAcc+=lvnT0?Date.now()-lvnT0:0; lvnT0=0; } else lvnT0=Date.now(); }
+});
+function lvnSuivre(id){
+  const c=lvnGet(id); if(!c) return;
+  const L=lir(), deja=livresVivants().find(b=>b.titre===c.titre);
+  if(deja){ lvnClose(); toast("Déjà dans tes livres"); return livreFiche(deja.id); }
+  const b={id:lireId(), titre:c.titre, auteur:c.auteur||"", page:0, pages:0, mod:Date.now()};
+  if(c.statut==="fini") b.fini=c.maj;
+  L.livres.push(b); save(); lvnClose(); toast("📕 Ajouté à tes livres"); livreFiche(b.id);
+}
 
 /* ---- le carnet d'idées ---- */
 function ideeAdd(id,from){
@@ -7336,21 +7465,67 @@ function retSet(kind,ref,titre,txt,quiet){
   n.dm=today(); n.mod=Date.now(); quiet?(save0(),syncSoon()):save();
 }
 let retCur=null;
-function retEdit(kind,ref){ retCur={kind,ref,id:null}; retSheet(kind==="livre"?"":((retGet(kind,ref)||{}).txt||""), retTitre(kind,ref)); }
-function retEditId(id){ const n=lir().notes.find(x=>x.id===id); if(!n) return; retCur={kind:n.kind,ref:n.ref,id}; retSheet(n.txt,n.titre); }
+/* Quatre sortes de notes de livre (14/12). Une citation, une objection et une
+   idée à soi ne se relisent pas de la même façon : sans l'étiquette, la fiche
+   d'un livre devient un bloc de texte où plus rien ne se retrouve. */
+const RET_T=[["idee","💡 Idée"],["cit","❝ Citation"],["contre","✗ Pas d'accord"],["q","❓ Question"]];
+function retTn(t){ const x=RET_T.find(a=>a[0]===t); return x?x[1]:"💡 Idée"; }
+function retEdit(kind,ref,t){ retCur={kind,ref,id:null,t:t||"idee",p:""}; retSheet(kind==="livre"?"":((retGet(kind,ref)||{}).txt||""), retTitre(kind,ref)); }
+function retEditId(id){ const n=lir().notes.find(x=>x.id===id); if(!n) return;
+  retCur={kind:n.kind,ref:n.ref,id,t:n.t||"idee",p:n.p||""}; retSheet(n.txt,n.titre); }
 function retSheet(txt,titre){
+  const c=retCur, liv=c.kind==="livre", b=liv?lir().livres.find(x=>x.id===c.ref):null;
   sheet(`<h3>✍️ Ce que j'en retiens</h3><div class="ksub" style="text-align:left"><b>${esc(titre)}</b></div>
+    ${liv?`<div class="agpills" id="rtK" style="margin-top:12px">${RET_T.map(([k,l])=>`<span data-t="${k}" class="${(c.t||"idee")===k?"on":""}">${l}</span>`).join("")}</div>`:""}
     <div class="fld" style="margin-top:12px"><textarea id="rtT" style="min-height:140px" placeholder="L'idée principale avec tes mots, ce qui t'a surpris, ce avec quoi tu n'es pas d'accord.">${esc(txt)}</textarea></div>
+    ${liv?`<div class="fld"><label>Page (facultatif)</label><input id="rtP" type="number" inputmode="numeric" value="${esc(String(c.p||""))}" placeholder="${b&&b.page?b.page:"123"}"></div>`:""}
     <button class="btn" onclick="retSave()">Enregistrer</button>
-    <button class="btn ghost" onclick="lireSheet(${retCur.kind==="aeon"?"'aeon'":""})">Retour</button>`);
+    ${c.id?`<button class="btn danger" onclick="retDel()">Supprimer cette note</button>`:""}
+    <button class="btn ghost" onclick="${liv?`livreFiche('${c.ref}')`:`lireSheet(${c.kind==="aeon"?"'aeon'":""})`}">Retour</button>`);
+  const k=document.getElementById("rtK");
+  if(k) k.addEventListener("click",e=>{ const sp=e.target.closest("[data-t]"); if(!sp) return;
+    retCur.t=sp.dataset.t; Array.prototype.forEach.call(k.children,c2=>c2.classList.toggle("on",c2===sp)); });
   setTimeout(()=>{ const x=document.getElementById("rtT"); if(x) x.focus(); },50);
 }
 function retSave(){
   const v=(document.getElementById("rtT").value||"").trim(), c=retCur; if(!c) return closeOv();
-  if(c.id){ const n=lir().notes.find(x=>x.id===c.id); if(n){ if(v){ n.txt=v; } else n.del=1; n.dm=today(); n.mod=Date.now(); save(); } }
-  else if(v||c.kind!=="livre") retSet(c.kind,c.ref,retTitre(c.kind,c.ref),v);
+  const pe=document.getElementById("rtP"), pg=pe?Math.max(0,parseInt(pe.value)||0):0;
+  if(c.id){ const n=lir().notes.find(x=>x.id===c.id);
+    if(n){ if(v){ n.txt=v; n.del=0; } else n.del=1; if(c.kind==="livre"){ n.t=c.t||"idee"; if(pg) n.p=pg; else delete n.p; }
+      n.dm=today(); n.mod=Date.now(); save(); } }
+  else if(c.kind==="livre"){ if(v){ const L=lir(), n={id:lireId(), kind:"livre", ref:c.ref, titre:retTitre("livre",c.ref),
+      t:c.t||"idee", d:today(), dm:today(), mod:Date.now(), txt:v}; if(pg) n.p=pg; L.notes.push(n); save(); } }
+  else retSet(c.kind,c.ref,retTitre(c.kind,c.ref),v);
   toast(v?"✍️ Noté":"Note retirée");
-  if(c.kind==="livre") livreEdit(c.ref); else lireSheet(c.kind==="aeon"?"aeon":"");
+  if(c.kind==="livre") livreFiche(c.ref); else lireSheet(c.kind==="aeon"?"aeon":"");
+}
+function retDel(){ const c=retCur; if(!c||!c.id) return;
+  const n=lir().notes.find(x=>x.id===c.id); if(n){ n.del=1; n.mod=Date.now(); save(); }
+  toast("Note retirée"); if(c.kind==="livre") livreFiche(c.ref); else lireSheet(c.kind==="aeon"?"aeon":"");
+}
+
+/* ---- 📕 la fiche d'un livre (14/12) ----
+   Avant, un livre n'avait qu'un formulaire (titre, auteur, page) avec ses notes
+   entassées dessous. Il a demandé à pouvoir « écrire des choses sur les livres,
+   pour garder une trace » : la fiche sépare les deux — ici on lit et on écrit,
+   dans livreEdit on corrige les champs. */
+function livreNotes(id){ return lir().notes.filter(n=>n.kind==="livre"&&n.ref===id&&!n.del)
+  .sort((a,b)=>(b.p||0)-(a.p||0)||(b.mod||0)-(a.mod||0)); }
+function livreFiche(id){
+  const b=livresVivants().find(x=>x.id===id); if(!b) return lireSheet();
+  const L=lir(), N=livreNotes(id), m=L.ses.filter(s=>s.ref===id).reduce((a,s)=>a+s.min,0),
+    pc=b.pages?Math.min(100,Math.round((b.page||0)/b.pages*100)):0;
+  sheet(`<h3>📕 ${esc(b.titre)}</h3>
+    <div class="ksub" style="text-align:left">${b.auteur?esc(b.auteur)+" · ":""}${b.pages?`p. ${b.page||0} sur ${b.pages} (${pc} %) · `:b.page?`p. ${b.page} · `:""}${fmtMin(m)} de lecture${b.fini?" · <b>fini</b>":""}</div>
+    ${b.fini?"":`<button class="btn" style="margin-top:12px" onclick="livreStart('${id}')">▶ Lire maintenant</button>`}
+    <div class="agpills" style="margin-top:12px">${RET_T.map(([k,l])=>`<span onclick="retEdit('livre','${id}','${k}')">＋ ${l}</span>`).join("")}</div>
+    <div class="ksec"><h4>${N.length?N.length+" note"+(N.length>1?"s":""):"Rien d'écrit"}</h4>
+      ${N.length?`<div class="krows">${N.map(n=>`<div class="krow" onclick="retEditId('${n.id}')" style="cursor:pointer;align-items:flex-start">
+        <span class="ke">${esc(retTn(n.t).slice(0,2).trim())}</span>
+        <div class="kn" style="white-space:pre-wrap">${esc(n.txt)}<small style="display:block;color:var(--muted);font-weight:500;margin-top:4px">${n.p?"p. "+n.p+" · ":""}${new Date((n.d||today())+"T12:00:00").toLocaleDateString("fr-FR",{day:"numeric",month:"short",year:"numeric"})}</small></div></div>`).join("")}</div>`
+        :`<p>Une citation que tu veux garder, une idée qui t'est venue, un passage avec lequel tu n'es pas d'accord. C'est ce qui reste d'un livre six mois après.</p>`}</div>
+    <button class="btn ghost" onclick="livreEdit('${id}')">✎ Titre, auteur, page…</button>
+    <button class="btn ghost" onclick="lireSheet()">Tous mes livres</button>`);
 }
 
 /* ---- 📚 le bilan lecture : déposé dans le gist à chaque synchro (fichier
@@ -7805,11 +7980,15 @@ function cahierHtml(){
   }else if(k==="lire"){
     const L=lir(), A=lecs(), b=livreCourant();
     h+=`<div class="cahbloc"><div class="cahbloc-h"><b>📖 Mes lectures</b><span>${A.filter(a=>L.lus[a.id]).length} sur ${A.length} lues</span></div>
-      <div class="krows">${A.map(a=>{ const lu=L.lus[a.id], p=lecPos(a.id);
-        return `<button class="txrow" onclick="lireOpen('${a.id}')"><span><em>${lu?"Lue":p>0.03?"Commencée":"À lire"}</em>${lecMin(a)} min</span><b>${esc(a.titre)}</b>${a.sous?`<small>${esc(a.sous)}</small>`:""}</button>`; }).join("")}</div></div>
+      ${lecPillsHtml("cah")}
+      <div class="krows">${lecListe().map(a=>{ const lu=L.lus[a.id], p=lecPos(a.id);
+        return `<button class="txrow" onclick="lireOpen('${a.id}')"><span><em>${lu?"Lue":p>0.03?"Commencée":"À lire"}</em>${lecMin(a)} min</span><b>${esc(a.titre)}</b>${a.sous?`<small>${esc(a.sous)}</small>`:""}</button>`; }).join("")}</div>
+      ${lecVideHtml()}</div>
       <div class="cahbloc"><div class="cahbloc-h"><b>📕 Mon livre</b><span>${fmtMin(lireMinJours(7))} sur 7 j</span></div>
-        ${b?`<button class="btn" onclick="livreStart('${b.id}')">▶ ${esc(b.titre)}${b.pages?` · p. ${b.page||0}/${b.pages}`:""}</button>`:`<button class="btn ghost" onclick="livreEdit('')">＋ Mon livre en cours</button>`}
+        ${b?`<button class="btn" onclick="livreStart('${b.id}')">▶ ${esc(b.titre)}${b.pages?` · p. ${b.page||0}/${b.pages}`:""}</button>
+        <button class="btn ghost" onclick="livreFiche('${b.id}')">✍️ Ce que j'en note${livreNotes(b.id).length?" · "+livreNotes(b.id).length:""} ›</button>`:`<button class="btn ghost" onclick="livreEdit('')">＋ Mon livre en cours</button>`}
         <button class="btn ghost" onclick="lireSheet()">Tous mes livres ›</button></div>
+      ${typeof LIVRES_NOTES!=="undefined"?lvnSecHtml():""}
       ${aeonSec()}`;
   }else{
     const lec=lecDuJour(), tj=txDuJour(), der=textes().filter(x=>x!==tj).slice(0,3);
