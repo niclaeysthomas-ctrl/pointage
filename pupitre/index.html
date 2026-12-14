@@ -74,6 +74,14 @@ p{margin:0}
 .sous{display:block;width:100%;margin-top:9px;padding:11px;border-radius:12px;
   background:transparent;border:1px solid var(--line);color:var(--dim);font-weight:700;font-size:13.5px;text-align:center}
 
+/* ─── les portes : des entrées directes dans une app, sans passer par l'accueil ─── */
+.portes{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:12px}
+.portes button{flex:1 1 220px;text-align:left;background:var(--bg2);border:1px solid var(--line);
+  border-left:3px solid var(--app,var(--line));border-radius:13px;padding:11px 13px}
+.portes button:active{background:var(--bg3)}
+.portes b{display:block;font-size:14px;font-weight:800}
+.portes i{display:block;font-style:normal;color:var(--dim);font-size:12px;margin-top:2px}
+
 /* journée faite */
 .carte.faite{background:var(--ok-fond);border-color:transparent}
 .carte.faite .oeil{color:var(--ok)}
@@ -169,7 +177,8 @@ const PT="pointage_v1";            /* la clé du Pointage, même origine */
    sert à la reconnaître dans Le Pointage. DISSONANCE ne garde pas de
    journal de séances : elle se coche à la main, au retour. */
 const APPS=[
-  {id:"shred",     nom:"SHRED",      e:"🎸", quoi:"guitare",            dossier:"shred",          cle:"shred2",   c:"#E8A13C"},
+  {id:"shred",     nom:"SHRED",      e:"🎸", quoi:"guitare",            dossier:"shred",          cle:"shred2",   c:"#E8A13C",
+   porte:{e:"🪵", t:"Le répertoire acoustique", s:"#/repertoire", quoi:"46 morceaux rangés par axe de progrès"}},
   {id:"piano",     nom:"Piano Dojo", e:"🎹", quoi:"piano & voix",       dossier:"piano-dojo",     cle:"pianodojo",c:"#EADFC8", cl:"#9A7B45"},
   {id:"lacle",     nom:"LA CLÉ",     e:"🎼", quoi:"théorie & impro",    dossier:"lacle",          cle:"lacle",    c:"#8AB8E8"},
   {id:"sideman",   nom:"SIDEMAN",    e:"🎷", quoi:"piano jazz",         dossier:"sideman",        cle:"sideman",  c:"#C9A0DC"},
@@ -314,13 +323,15 @@ function choix(){
 }
 
 /* ═══ ACTIONS ═══ */
-function ouvrir(id){
+function ouvrir(id,sous){
   const a=def(id); if(!a) return;
   if(a.id===AUTRE.id) return marquerAutre();
   /* on note la sortie : au retour, si l'app n'a laissé aucune trace,
      le pupitre demandera simplement si ça comptait. */
   S.ouvert={id:a.id, t:Date.now()}; save();
-  window.open("../../"+a.dossier+"/","_blank","noopener");
+  /* « sous » est une porte : un écran précis de l'app, pas son accueil.
+     Les valeurs viennent d'APPS (jamais d'une saisie), donc pas de quote à échapper. */
+  window.open("../../"+a.dossier+"/"+(sous||""),"_blank","noopener");
 }
 function marquerAutre(){
   const t=today();
@@ -365,6 +376,16 @@ function ligneHtml(a,opts){
       ? `<button class="mini plus" onclick="basculer('${a.id}')">+ rotation</button>`
       : `<button class="mini" onclick="basculer('${a.id}')" aria-label="Mettre ${esc(a.nom)} de côté">de côté</button>`}
   </div>`;
+}
+
+/* Les entrées directes des apps en rotation. Le pupitre pose UNE app par jour ;
+   une porte n'ajoute pas une app, elle raccourcit le chemin dans celle qui est déjà là. */
+function portesHtml(){
+  const L=APPS.filter(a=>a.porte&&dans(a.id));
+  if(!L.length) return "";
+  return `<div class="portes">${L.map(a=>`<button onclick="ouvrir('${a.id}','${a.porte.s}')"
+    style="--app:${coul(a)}" aria-label="Ouvrir ${esc(a.porte.t)} dans ${esc(a.nom)}">
+    <b>${a.porte.e} ${esc(a.porte.t)}</b><i>${esc(a.nom)} · ${esc(a.porte.quoi)}</i></button>`).join("")}</div>`;
 }
 
 function moisHtml(){
@@ -469,7 +490,7 @@ function rendre(){
       <button class="pill" onclick="bascTheme()" aria-label="Changer le thème">${theme()==="dark"?"☾":"☀"}</button>
     </div>
     <p class="date">${esc(dateTxt)} · une séance de musique par jour</p>
-    ${retour}${carte}${etagere}
+    ${retour}${carte}${portesHtml()}${etagere}
     ${moisHtml()}
     <p class="pied">Le pupitre lit l'XP et la dernière journée de chaque app : dès qu'une séance laisse
       une trace, la journée se valide ici et se coche dans <a href="../">Le Pointage</a>.
