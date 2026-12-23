@@ -2209,6 +2209,7 @@ function render(){
         ${lecBilanHtml()}
         ${rouleauJourHtml()}
         ${coachHtml()}
+        ${prEnCours()?prCardHtml():""}
         ${echHtml()}
         ${ritHtml()}
         ${choseHtml()}
@@ -5775,7 +5776,8 @@ function openPlus(){
   const B=[["🎯","Focus","openFocus()"],["✅","Tâche","agSheet()"],["🥊","FORGE","forgeOpen()"],["📨","+1 cand.","cPlus()"],
     ["✎","Mes apps","openManage()"],["🚀","Catalogue","openLauncher()"],["🗂️","Archives","openArchives()"],["💡","Le brief","openBrief()"],
     ["🎓",calGet().at?"Mes cours":"Importer cours",calGet().at?"openCal()":"calPaste()"],["🔗","Appareils","syncOpen()"],["💾","Sauver","bkSheet()"],["🛡️","Mon cadre","openCadre()"],
-    ["🚪","Porte","openPorte()"],["📱","Téléphone","openTel()"],["📅","Agenda","openCal()"],["✳️","Claude","openClaude()"]];
+    ["🚪","Porte","openPorte()"],["📱","Téléphone","openTel()"],["📅","Agenda","openCal()"],["✳️","Claude","openClaude()"],
+    ["🫁","La présence","prSheet()"]];
   const md=isStandalone()?"":modeHtml();
   sheet(`<h3>Réglages et outils</h3>${md}<div class="kgrid">${B.map(([e,l,f])=>`<button onclick="${f}"><span>${e}</span>${l}</button>`).join("")}</div>
     <button class="btn ghost" style="margin-top:18px" onclick="closeOv();render()">Fermer</button>`);
@@ -7687,7 +7689,9 @@ function prCourbeSvg(){
 
 /* ---- les comportements de sécurité ---- */
 function prSecuEtat(id){ return prs().sec[id]||0; }
-function prSecuToggle(id){ const P=prs(); if(P.sec[id]) delete P.sec[id]; else P.sec[id]=Date.now(); save(); prSecuSheet(); }
+function prSecuToggle(id){ const P=prs(); if(P.sec[id]) delete P.sec[id]; else P.sec[id]=Date.now(); save();
+  /* on rouvre l'écran d'où vient le geste, pas systématiquement la liste */
+  if(document.querySelector("#sheet .prtxt-long")) prSecuTexte(id); else prSecuSheet(); }
 function prSecuLaches(){ return prSecus().filter(s=>prSecuEtat(s.id)).length; }
 
 /* ---- la carte, dans le cahier sous LA FAILLE ---- */
@@ -7833,6 +7837,18 @@ function prHistoSheet(){
     <button class="btn ghost" onclick="prSheet()">‹ La présence</button>`);
 }
 
+/* ---- le texte long d'un comportement ---- */
+function prSecuTexte(id){
+  const c=prSecus().find(x=>x.id===id); if(!c) return prSecuSheet();
+  const on=prSecuEtat(id);
+  sheet(`<h3>${esc(c.n)}</h3>
+    <div class="ksub" style="text-align:left">${esc(c.pourquoi)}</div>
+    <div class="prtxt prtxt-long">${esc(c.txt||"")}</div>
+    <div class="ksec"><h4>Comment on le lâche</h4><div class="prex">${esc(c.lacher||"")}</div></div>
+    <button class="btn ${on?"ghost":""}" onclick="prSecuToggle('${id}')">${on?"✓ Lâché — annuler":"Je lâche celui-là"}</button>
+    <button class="btn ghost" onclick="prSecuSheet()">‹ Les six comportements</button>`);
+}
+
 /* ---- les comportements de sécurité ---- */
 function prSecuSheet(){
   const L=prSecus();
@@ -7841,8 +7857,8 @@ function prSecuSheet(){
     <div class="prlist">${L.map(s=>{ const on=prSecuEtat(s.id);
       return `<div class="prrow ${on?"on":""}">
         <button class="prck" onclick="prSecuToggle('${s.id}')" aria-label="cocher">${on?"✓":""}</button>
-        <div class="prtx prtx-stat"><b>${esc(s.n)}${s.cle?" · le plus coûteux":""}</b><small>${esc(s.pourquoi)}</small>
-        ${on?`<em>lâché depuis le ${new Date(prSecuEtat(s.id)).toLocaleDateString("fr-FR")}</em>`:""}</div></div>`; }).join("")}</div>
+        <button class="prtx" onclick="prSecuTexte('${s.id}')"><b>${esc(s.n)}${s.cle?" · le plus coûteux":""}</b><small>${esc(s.pourquoi)}</small>
+        <em>${on?"lâché depuis le "+new Date(prSecuEtat(s.id)).toLocaleDateString("fr-FR")+" · ":""}ce qui se passe ›</em></button></div>`; }).join("")}</div>
     <p class="prfoot">Ton check objectif est déjà fait une fois : on te dit que tu sens bon, et tu l'as rangé dans « parfois ». Interdiction de re-vérifier — pas parce que la réponse est rassurante, parce que re-vérifier est le problème.</p>
     <button class="btn ghost" onclick="prSheet()">‹ La présence</button>`);
 }
@@ -8090,6 +8106,7 @@ render();
 syncSoon(900);
 /* lien direct : …/pointage/#candidatures ouvre le suivi */
 function cHash(){ if(/^#(candidatures|suivi)$/i.test(location.hash)) cAllSheet();
+  else if(/^#(presence|présence)$/i.test(location.hash)) prSheet();
   else if(/^#porte$/i.test(location.hash)) openPorte();
   else if(/^#cadre$/i.test(location.hash)) openCadre();
   else if(/^#matin$/i.test(location.hash)) openMatin();
